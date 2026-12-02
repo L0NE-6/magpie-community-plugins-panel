@@ -380,7 +380,7 @@ An Enterprise account's period has no Cursor Models, Other Models or Total
 in `GetCurrentPeriodUsage`: Cursor reports its overall allowance through
 the website's `usage-summary` instead. Magpie shows that as Enterprise,
 for example `49.45 / 800 USD · 6.2% used`, or
-`750.55 / 800 USD · 93.8% left` with Magpie's Used / Left choice, reset at
+`750.55 / 800 USD · 93.8% left` with magpie's Used / Left choice, reset at
 the billing cycle's end. When the summary says team on-demand is enabled
 and unlimited or still has room, the Enterprise window is informational:
 reaching its included allowance doesn't count the account as used up.
@@ -395,8 +395,11 @@ come from the dashboard's usage events
 (`DashboardService/GetFilteredUsageEvents`, read page by page from the time
 magpie asks for): each event's id, time, model, tokens (input is the
 uncached part; cache reads and writes are apart) and cost in USD
-(`tokenUsage.totalCents`). Events are deduplicated by id across pages
-(keeping the larger token/cost snapshot). On a team, other members' events
+(`tokenUsage.totalCents`), plus `own: true` on the ones this plugin's own
+conversations served (below). Events are deduplicated by id across pages,
+keeping the copy with the larger token count and, when those tie, the
+larger cost; when both tie the later page's copy is kept. On a team, other
+members' events
 are left out (`owningUser` against `GetMe`'s `userId`). So are the events of
 the conversations this plugin ran itself, which magpie counted already: their
 ids are kept for 40 days in

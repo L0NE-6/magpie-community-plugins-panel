@@ -111,6 +111,41 @@ test("with own, this plugin's own conversations' events are listed, marked own",
   expect(truthy.calls.map((c) => c.rid)).toEqual(["ev-out"])
 })
 
+// Two copies of one event are deduplicated by the larger token count, and by
+// the larger cost when the tokens tie. What is left when both tie — the later
+// page's copy, the comparison being >= — was decided by no test, so a change to
+// it went unseen (#1896). This pins all three.
+test("the same event on two pages keeps the larger copy, and the later one when both tie", async () => {
+  const since = Date.now() - 86_400_000
+  // equal tokens throughout (10+5+7+3); only the cost and the conversation differ
+  const copy = (rid, at, conv, cents) =>
+    event(rid, at, conv, {
+      tokenUsage: { inputTokens: 10, outputTokens: 5, cacheReadTokens: 7, cacheWriteTokens: 3, totalCents: cents },
+      chargedCents: cents,
+    })
+  const filler = (prefix, n) => Array.from({ length: n }, (_, i) => copy(prefix + i, since + i * 1000, "conv-filler", 1))
+  const page1 = [
+    copy("tie-big-later", since + 10_000, "conv-first", 10),
+    copy("tie-big-earlier", since + 11_000, "conv-first", 50),
+    copy("tie-same", since + 12_000, "conv-first", 20),
+    ...filler("a", 97),
+  ]
+  const page2 = [
+    copy("tie-big-later", since + 10_000, "conv-second", 50),
+    copy("tie-big-earlier", since + 11_000, "conv-second", 10),
+    copy("tie-same", since + 12_000, "conv-second", 20),
+    ...filler("b", 97),
+  ]
+  serve([{ totalUsageEventsCount: 200, usageEventsDisplay: page1 }, { totalUsageEventsCount: 200, usageEventsDisplay: page2 }])
+  const { calls } = await (await CursorAuthPlugin()).auth.calls(async () => auth(), {}, { since })
+  const one = (rid) => calls.find((c) => c.rid === rid)
+  // the larger cost wins, whichever page it is on
+  expect([one("tie-big-later").cost, one("tie-big-later").session]).toEqual([0.5, "conv-second"])
+  expect([one("tie-big-earlier").cost, one("tie-big-earlier").session]).toEqual([0.5, "conv-first"])
+  // both tie: the later page's copy is the one kept
+  expect([one("tie-same").cost, one("tie-same").session]).toEqual([0.2, "conv-second"])
+})
+
 test("every page is read, up to the total", async () => {
   const since = Date.now() - 86_400_000
   const page = (from, n) => ({ totalUsageEventsCount: 150, usageEventsDisplay: Array.from({ length: n }, (_, i) => event("p" + (from + i), since + 10 + from + i, "c")) })
