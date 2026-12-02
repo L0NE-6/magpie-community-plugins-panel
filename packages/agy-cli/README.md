@@ -13,8 +13,13 @@ OpenCode、Claude Code 等客户端经由 Magpie 调用 agy 向本插件开放�
 流式响应。
 
 - 底层是真正的 agy CLI，走它自带的 ACP 通道。ACP 握手里的 `clientInfo` 是本插件自己的
-  包名和版本（`opencode-agy-cli-auth`），不冒充 Zed 或其它编辑器。插件自己不请求 Google 的接口：
-  额度也只经 agy 自己读（`agy -p /usage`，见「额度」），不拿 agy 存的登录令牌去直接查。
+  包名和版本（`opencode-agy-cli-auth`），不冒充 Zed 或其它编辑器。模型请求全部经 `agy acp`，
+  额度也只经 agy 自己读（`agy -p /usage`，见「额度」）。
+
+  插件**只请求一个** Google 接口：`signedInEmail`（`signin.mjs`）在 agy 存的登录里没写邮箱时，
+  用 agy 自己存的那个 access token 请求一次 `https://www.googleapis.com/oauth2/v2/userinfo`，
+  只为把账号显示成邮箱而不是「API key」。没有它就不发这个请求，令牌过期也不为它续期；
+  它不参与模型请求，也不读额度。
 - 客户端自己的工具（读写文件、执行命令等）通过 MCP 暴露给模型。工具由客户端执行，结果
   回传到同一轮 agy 对话里，模型看到的是原生工具调用。
 - 账号风险不由插件决定。Google 的使用政策变化时，插件无法替你保证账号不受限制。

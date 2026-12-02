@@ -17,9 +17,16 @@ response.
 
 - The work is done by the real agy CLI over the ACP channel it ships with. The
   ACP handshake's `clientInfo` is the plugin's own package name and version
-  (`opencode-agy-cli-auth`), not Zed or any other editor. The plugin calls
-  none of Google's endpoints itself: the quota too is read through agy alone
-  (`agy -p /usage`, see "Usage quota"), never with agy's stored token.
+  (`opencode-agy-cli-auth`), not Zed or any other editor. Model requests all go
+  through `agy acp`, and the quota too is read through agy alone
+  (`agy -p /usage`, see "Usage quota").
+
+  One Google endpoint is called: `signedInEmail` (`signin.mjs`), when agy's
+  stored sign-in doesn't name its email, asks
+  `https://www.googleapis.com/oauth2/v2/userinfo` once with the access token agy
+  itself stored, so the account is listed by its email rather than "API key".
+  With no such sign-in it makes no request, and an ended token is not renewed
+  for it. It takes no part in model requests and does not read the quota.
 - Tools that belong to the client, such as file reads, writes and shell commands,
   are exposed to the model over MCP. The client runs them and the results flow
   back into the same agy conversation, so the model sees ordinary native tool
