@@ -65,8 +65,12 @@ test("a second new conversation takes the warmed agy and skips agy's start", asy
     assert.equal(spawnsBefore, 2)
     // conversation 2 opened its session on the spare: spawn #1, not a new one
     assert.deepEqual(sessionsOn(kit).slice(0, 2), [0, 1])
-    // agy's start is gone from it; half the start is room for a loaded machine
-    assert.ok(second < first - INIT_MS / 2, `second ${second}ms, first ${first}ms`)
+    // The three lines above are the contract: a spare existed, this conversation
+    // opened on it, and no agy was started for it. The time it took is a
+    // consequence, and a wall-clock bound on it is the machine's noise: at load
+    // 35-39 the 1000ms start saved was under the variance of the 3000ms
+    // session/new both requests pay (second 3635ms against first 4067ms, 68ms
+    // over the bound; #1898). The numbers stay in the log above for a reader.
     // and another spare is warmed for the conversation after
     await until("the next spare", () => kit.acpSpawns.length === 3)
   })
