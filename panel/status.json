@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:53:35.866Z",
+  "generatedAt": "2026-12-04T20:46:52.817Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 490,
-    "pullCount": 209,
+    "issueCount": 497,
+    "pullCount": 211,
     "draftPullCount": 12,
-    "readyPullCount": 197,
+    "readyPullCount": 199,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 488
+        "P3": 495
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 209
+        "P3": 211
       }
     },
     "byComments": {
       "issues": {
-        "none": 97,
-        "light": 312,
-        "active": 63,
+        "none": 101,
+        "light": 314,
+        "active": 64,
         "hot": 18
       },
       "pulls": {
-        "none": 10,
-        "light": 154,
-        "active": 39,
+        "none": 12,
+        "light": 153,
+        "active": 40,
         "hot": 6
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 27,
-        "7d": 184,
-        "30d": 163,
-        "older": 116
+        "24h": 22,
+        "7d": 191,
+        "30d": 162,
+        "older": 122
       },
       "pulls": {
-        "24h": 17,
-        "7d": 177,
-        "30d": 13,
+        "24h": 14,
+        "7d": 63,
+        "30d": 132,
         "older": 2
       }
     },
     "byDraft": {
       "draft": 12,
-      "ready": 197
+      "ready": 199
     }
   },
   "issues": [
@@ -92,6 +92,261 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 2014,
+      "title": "agy-tui: support conversation branching/forking so side-channel forks (e.g. Hermes background_review, /btw, /rewind) don't consume the main session's cache",
+      "url": "https://github.com/magpie-community/plugins/issues/2014",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T19:20:04.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T15:51:04.000Z",
+      "labels": [],
+      "author": "yuchenfei"
+    },
+    {
+      "number": 1374,
+      "title": "agent-office re-walks every agent session directory every 1.5 s on the plugin host, keeping ~1 CPU core busy on Windows",
+      "url": "https://github.com/magpie-community/plugins/issues/1374",
+      "package": "@magpie-community/page-agent-office",
+      "packageDirectory": "agent-office",
+      "titlePrefix": "agent-office",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T18:34:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-11-19T18:27:45.000Z",
+      "labels": [],
+      "author": "eugene1003"
+    },
+    {
+      "number": 2019,
+      "title": "page-harnessweight: the queued-requests lock test bounds 30 requests at 1500ms and goes red under load",
+      "url": "https://github.com/magpie-community/plugins/issues/2019",
+      "package": "@magpie-community/page-harnessweight",
+      "packageDirectory": "page-harnessweight",
+      "titlePrefix": "page-harnessweight",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T18:04:54.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T18:04:54.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2016,
+      "title": "scripts/check.test.mjs: the undeclared-port test reads packages through URL.pathname, red in a path with a space",
+      "url": "https://github.com/magpie-community/plugins/issues/2016",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "scripts",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T16:40:49.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T16:40:49.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 1923,
+      "title": "agy-cli 0.1.199: DUE_FOR_RENEWAL permanently blocks quota-only accounts that aren't routed through magpie",
+      "url": "https://github.com/magpie-community/plugins/issues/1923",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 4,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-04T13:57:34.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-03T06:35:51.000Z",
+      "labels": [],
+      "author": "wangzhefawang"
+    },
+    {
+      "number": 2008,
+      "title": "opendesign video: last_frame is blocked though Open Design API supports it",
+      "url": "https://github.com/magpie-community/plugins/issues/2008",
+      "package": "@magpie-community/opencode-opendesign-auth",
+      "packageDirectory": "opendesign",
+      "titlePrefix": "opendesign",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T13:57:30.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T12:12:12.000Z",
+      "labels": [],
+      "author": "Fatchoy"
+    },
+    {
+      "number": 1824,
+      "title": "请核对 agy-cli 接入是否符合 Antigravity 更新后的第三方工具要求",
+      "url": "https://github.com/magpie-community/plugins/issues/1824",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "请核对 agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 13,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-04T13:23:42.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-01T16:20:55.000Z",
+      "labels": [],
+      "author": "0xPGOne"
+    },
+    {
+      "number": 2006,
+      "title": "kiro: an Identity Center region used up with its own bonus left is skipped by requests",
+      "url": "https://github.com/magpie-community/plugins/issues/2006",
+      "package": "@magpie-community/opencode-kiro-auth",
+      "packageDirectory": "kiro",
+      "titlePrefix": "kiro",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T11:55:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T11:55:38.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2005,
+      "title": "agy-tui: a message starting with / or ending with @ opens agy's picker and the turn times out",
+      "url": "https://github.com/magpie-community/plugins/issues/2005",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T11:46:30.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T11:46:30.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2001,
+      "title": "kiro: still renews a sign-in nothing uses — 6 refresh failures (ECONNRESET/timeout) in 4 days on an idle machine",
+      "url": "https://github.com/magpie-community/plugins/issues/2001",
+      "package": "@magpie-community/opencode-kiro-auth",
+      "packageDirectory": "kiro",
+      "titlePrefix": "kiro",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T11:39:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T11:22:24.000Z",
+      "labels": [],
+      "author": "AlanWu-lab"
+    },
+    {
+      "number": 1989,
+      "title": "trae-cn: enterprise plan metered in tokens — usage card shows only the aside Credits row, no Seat Usage window",
+      "url": "https://github.com/magpie-community/plugins/issues/1989",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T10:58:15.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T09:10:31.000Z",
+      "labels": [],
+      "author": "shufenl"
+    },
+    {
+      "number": 1990,
+      "title": "agy-tui: restore client-declared `toolSummary` on forwarded tool calls (parity with agy-cli #1174)",
+      "url": "https://github.com/magpie-community/plugins/issues/1990",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T10:58:13.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T09:15:41.000Z",
+      "labels": [],
+      "author": "pinguo-laihouxin"
+    },
+    {
+      "number": 1987,
+      "title": "Purge jsDelivr's registry.json when it changes on main",
+      "url": "https://github.com/magpie-community/plugins/issues/1987",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T08:34:18.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T08:34:18.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 1943,
+      "title": "agy-cli 插件仍然违反 Agy 用户协议，会导致封号。",
+      "url": "https://github.com/magpie-community/plugins/issues/1943",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 9,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-04T08:27:03.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-03T12:59:57.000Z",
+      "labels": [],
+      "author": "jiaoshifu"
+    },
+    {
+      "number": 1926,
+      "title": "qoder / qoder-cn: 免费账号自 2026-11-19 起不能再领每日 100 Credits，签到提示仍让用户安装客户端",
+      "url": "https://github.com/magpie-community/plugins/issues/1926",
+      "package": "@magpie-community/opencode-qoder-auth",
+      "packageDirectory": "qoder",
+      "titlePrefix": "qoder",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 6,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-04T08:12:45.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-03T07:00:20.000Z",
+      "labels": [],
+      "author": "ReneXiong"
     },
     {
       "number": 1968,
@@ -145,74 +400,6 @@
       "author": "yetone"
     },
     {
-      "number": 1926,
-      "title": "qoder / qoder-cn: 免费账号自 2026-11-19 起不能再领每日 100 Credits，签到提示仍让用户安装客户端",
-      "url": "https://github.com/magpie-community/plugins/issues/1926",
-      "package": "@magpie-community/opencode-qoder-auth",
-      "packageDirectory": "qoder",
-      "titlePrefix": "qoder",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 5,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-04T06:51:46.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T07:00:20.000Z",
-      "labels": [],
-      "author": "ReneXiong"
-    },
-    {
-      "number": 1824,
-      "title": "请核对 agy-cli 接入是否符合 Antigravity 更新后的第三方工具要求",
-      "url": "https://github.com/magpie-community/plugins/issues/1824",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "请核对 agy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 10,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-04T06:46:09.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-01T16:20:55.000Z",
-      "labels": [],
-      "author": "0xPGOne"
-    },
-    {
-      "number": 1943,
-      "title": "agy-cli 插件仍然违反 Agy 用户协议，会导致封号。",
-      "url": "https://github.com/magpie-community/plugins/issues/1943",
-      "package": "@magpie-community/opencode-agy-cli-auth",
-      "packageDirectory": "agy-cli",
-      "titlePrefix": "agy-cli",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 7,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-04T06:46:07.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T12:59:57.000Z",
-      "labels": [],
-      "author": "jiaoshifu"
-    },
-    {
-      "number": 1963,
-      "title": "agy-tui 缓存为 0%，额度消耗极快",
-      "url": "https://github.com/magpie-community/plugins/issues/1963",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "agy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-04T05:19:23.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-04T01:37:06.000Z",
-      "labels": [],
-      "author": "wizd"
-    },
-    {
       "number": 1971,
       "title": "agent-freehand: disconnect drops the user's model; profiles and non-shell launches",
       "url": "https://github.com/magpie-community/plugins/issues/1971",
@@ -264,23 +451,6 @@
       "author": "onezion12344"
     },
     {
-      "number": 1965,
-      "title": "agy-tui 无法附带文件 502 错误",
-      "url": "https://github.com/magpie-community/plugins/issues/1965",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "agy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-04T01:50:40.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-04T01:44:10.000Z",
-      "labels": [],
-      "author": "wizd"
-    },
-    {
       "number": 1961,
       "title": "agy-cli: late-result follow-up prompt after streamed text concatenates two replies into one SSE response",
       "url": "https://github.com/magpie-community/plugins/issues/1961",
@@ -309,7 +479,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T19:10:34.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T18:55:37.000Z",
       "labels": [],
       "author": "lwj19959632901-alt"
@@ -326,7 +496,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T18:53:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T18:53:15.000Z",
       "labels": [],
       "author": "yetone"
@@ -343,7 +513,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T17:46:08.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T17:46:08.000Z",
       "labels": [],
       "author": "yetone"
@@ -360,7 +530,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T16:53:58.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T16:53:58.000Z",
       "labels": [],
       "author": "yetone"
@@ -377,7 +547,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T16:53:28.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T16:53:28.000Z",
       "labels": [],
       "author": "yetone"
@@ -394,7 +564,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T16:19:17.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-11-09T15:30:36.000Z",
       "labels": [],
       "author": "yetone"
@@ -411,27 +581,10 @@
       "comments": 15,
       "commentBucket": "hot",
       "updatedAt": "2026-12-03T15:45:19.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-02T12:55:10.000Z",
       "labels": [],
       "author": "qikairo7"
-    },
-    {
-      "number": 1948,
-      "title": "gumloop: the stale-lock regression test bounds a chat at 200ms and went red at 283ms on CI",
-      "url": "https://github.com/magpie-community/plugins/issues/1948",
-      "package": "@magpie-community/opencode-gumloop-auth",
-      "packageDirectory": "gumloop",
-      "titlePrefix": "gumloop",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-03T15:39:10.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T15:39:04.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 1947,
@@ -445,7 +598,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T14:59:08.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T14:58:51.000Z",
       "labels": [],
       "author": "yetone"
@@ -462,7 +615,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T10:02:57.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T09:14:04.000Z",
       "labels": [],
       "author": "yetone"
@@ -479,7 +632,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T09:48:01.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T08:00:27.000Z",
       "labels": [],
       "author": "yetone"
@@ -496,27 +649,10 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T09:37:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T04:32:54.000Z",
       "labels": [],
       "author": "Fartown"
-    },
-    {
-      "number": 1923,
-      "title": "agy-cli 0.1.199: DUE_FOR_RENEWAL permanently blocks quota-only accounts that aren't routed through magpie",
-      "url": "https://github.com/magpie-community/plugins/issues/1923",
-      "package": "@magpie-community/opencode-agy-cli-auth",
-      "packageDirectory": "agy-cli",
-      "titlePrefix": "agy-cli",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-03T09:29:42.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T06:35:51.000Z",
-      "labels": [],
-      "author": "wangzhefawang"
     },
     {
       "number": 1934,
@@ -530,7 +666,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-03T09:17:40.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T09:17:40.000Z",
       "labels": [],
       "author": "yetone"
@@ -547,7 +683,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T09:16:50.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T07:52:20.000Z",
       "labels": [],
       "author": "578438807"
@@ -3137,23 +3273,6 @@
       "author": "nullburn"
     },
     {
-      "number": 1374,
-      "title": "agent-office re-walks every agent session directory every 1.5 s on the plugin host, keeping ~1 CPU core busy on Windows",
-      "url": "https://github.com/magpie-community/plugins/issues/1374",
-      "package": "@magpie-community/page-agent-office",
-      "packageDirectory": "agent-office",
-      "titlePrefix": "agent-office",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-11-28T00:14:28.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-11-19T18:27:45.000Z",
-      "labels": [],
-      "author": "eugene1003"
-    },
-    {
       "number": 1364,
       "title": "agent-console: 新建终端中文乱码（PTY 未继承 locale）+ 终端字号/字体未跟随 Magpie 主体（硬编码 13px）",
       "url": "https://github.com/magpie-community/plugins/issues/1364",
@@ -3573,7 +3692,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T16:11:50.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T12:53:04.000Z",
       "labels": [],
       "author": "yetone"
@@ -3590,7 +3709,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-11-27T15:22:08.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-27T15:22:08.000Z",
       "labels": [],
       "author": "yetone"
@@ -3607,7 +3726,7 @@
       "comments": 29,
       "commentBucket": "hot",
       "updatedAt": "2026-11-27T14:48:03.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-24T02:26:06.000Z",
       "labels": [],
       "author": "qian-123456"
@@ -3624,7 +3743,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:22:28.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-27T09:19:46.000Z",
       "labels": [],
       "author": "jifeng-9527"
@@ -3641,7 +3760,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:10:30.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-27T08:54:46.000Z",
       "labels": [],
       "author": "lshen1120"
@@ -6329,7 +6448,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-11-04T17:49:48.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-04T17:49:48.000Z",
       "labels": [],
       "author": "yetone"
@@ -6346,7 +6465,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-04T17:45:24.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-03T11:58:42.000Z",
       "labels": [],
       "author": "jinpy666"
@@ -6363,7 +6482,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-04T17:00:53.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-04T16:12:27.000Z",
       "labels": [],
       "author": "Yezike-yyy"
@@ -6380,7 +6499,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-04T16:59:04.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-04T16:12:50.000Z",
       "labels": [],
       "author": "tlerbao"
@@ -6397,7 +6516,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-04T15:41:41.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-10-30T08:05:23.000Z",
       "labels": [],
       "author": "MYCF711"
@@ -6414,7 +6533,7 @@
       "comments": 7,
       "commentBucket": "active",
       "updatedAt": "2026-11-04T15:40:02.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-10-25T11:39:58.000Z",
       "labels": [],
       "author": "MYCF711"
@@ -8406,7 +8525,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:04:33.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-27T11:50:33.000Z",
       "labels": [],
       "author": "cat-xierluo"
@@ -8442,10 +8561,28 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T20:05:12.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-23T11:09:54.000Z",
       "labels": [],
       "author": "FrancisCheng777"
+    },
+    {
+      "number": 1437,
+      "title": "Add a browser-select prompt to the port-mode browser sign-ins (agnes, gemini-web, inkstone, sensenova)",
+      "url": "https://github.com/magpie-community/plugins/pull/1437",
+      "draft": true,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Add a browser",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T08:19:33.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-11-21T12:42:09.000Z",
+      "labels": [],
+      "author": "takomitkm"
     },
     {
       "number": 294,
@@ -8478,26 +8615,26 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:08:46.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-08T15:30:36.000Z",
       "labels": [],
       "author": "wang48"
     },
     {
-      "number": 1437,
-      "title": "Add a browser-select prompt to the port-mode browser sign-ins (agnes, gemini-web, inkstone, sensenova)",
-      "url": "https://github.com/magpie-community/plugins/pull/1437",
+      "number": 1432,
+      "title": "browser sign-in: let the user pick which browser opens (pipe-mode plugins)",
+      "url": "https://github.com/magpie-community/plugins/pull/1432",
       "draft": true,
       "package": null,
       "packageDirectory": null,
-      "titlePrefix": "Add a browser",
+      "titlePrefix": "browser sign",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 2,
       "commentBucket": "light",
-      "updatedAt": "2026-12-03T23:34:07.000Z",
+      "updatedAt": "2026-12-04T08:19:31.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-11-21T12:42:09.000Z",
+      "createdAt": "2026-11-21T10:31:37.000Z",
       "labels": [],
       "author": "takomitkm"
     },
@@ -8532,7 +8669,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:59:34.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-21T17:59:04.000Z",
       "labels": [],
       "author": "Xuanwo"
@@ -8550,28 +8687,10 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:49:49.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-24T14:10:47.000Z",
       "labels": [],
       "author": "cat-xierluo"
-    },
-    {
-      "number": 1432,
-      "title": "browser sign-in: let the user pick which browser opens (pipe-mode plugins)",
-      "url": "https://github.com/magpie-community/plugins/pull/1432",
-      "draft": true,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "browser sign",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-03T23:59:04.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-11-21T10:31:37.000Z",
-      "labels": [],
-      "author": "takomitkm"
     },
     {
       "number": 647,
@@ -8604,7 +8723,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:17:55.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T07:39:51.000Z",
       "labels": [],
       "author": "yetone"
@@ -8622,7 +8741,7 @@
       "comments": 17,
       "commentBucket": "hot",
       "updatedAt": "2026-11-27T18:59:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T01:08:12.000Z",
       "labels": [],
       "author": "liuzq1103"
@@ -8712,7 +8831,7 @@
       "comments": 10,
       "commentBucket": "hot",
       "updatedAt": "2026-11-27T17:16:18.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T04:32:44.000Z",
       "labels": [],
       "author": "MisonL"
@@ -8748,10 +8867,28 @@
       "comments": 9,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:37:48.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-11T13:28:02.000Z",
       "labels": [],
       "author": "InvisibleGuardian007"
+    },
+    {
+      "number": 1988,
+      "title": "council 0.1.0: the multi-model debate page moves here from magpie-council-plugin",
+      "url": "https://github.com/magpie-community/plugins/pull/1988",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "council 0.1.0",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 8,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-04T17:30:25.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T08:36:05.000Z",
+      "labels": [],
+      "author": "JohnWangggg"
     },
     {
       "number": 1101,
@@ -8802,7 +8939,7 @@
       "comments": 8,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T17:08:50.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T02:49:21.000Z",
       "labels": [],
       "author": "cty1735"
@@ -8838,7 +8975,7 @@
       "comments": 7,
       "commentBucket": "active",
       "updatedAt": "2026-12-03T16:41:11.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-11-24T15:33:45.000Z",
       "labels": [],
       "author": "pzjyyds666"
@@ -8910,7 +9047,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T17:42:42.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T17:26:36.000Z",
       "labels": [],
       "author": "Lucentio-Huang"
@@ -8928,7 +9065,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T17:30:29.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T09:08:27.000Z",
       "labels": [],
       "author": "polang233"
@@ -9054,7 +9191,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T20:14:32.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-20T10:21:58.000Z",
       "labels": [],
       "author": "Euraxluo"
@@ -9072,7 +9209,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:14:06.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-11T11:27:02.000Z",
       "labels": [],
       "author": "OS-Lihua"
@@ -9090,7 +9227,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:08:49.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-07T17:03:06.000Z",
       "labels": [],
       "author": "shangkouyou"
@@ -9108,7 +9245,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:04:51.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-08T14:29:38.000Z",
       "labels": [],
       "author": "hg552"
@@ -9126,7 +9263,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-03T10:24:13.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-11-23T02:30:16.000Z",
       "labels": [],
       "author": "takomitkm"
@@ -9198,7 +9335,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:54:56.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-03T05:26:15.000Z",
       "labels": [],
       "author": "kongtou20070406"
@@ -9216,7 +9353,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:20:21.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T04:24:29.000Z",
       "labels": [],
       "author": "reshdh"
@@ -9234,7 +9371,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T19:14:07.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T19:29:44.000Z",
       "labels": [],
       "author": "ZASENJC"
@@ -9252,7 +9389,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T18:53:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-01T14:13:05.000Z",
       "labels": [],
       "author": "TeioStar"
@@ -9270,7 +9407,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T18:41:27.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T16:49:37.000Z",
       "labels": [],
       "author": "aibot88"
@@ -9288,7 +9425,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T17:49:49.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-08T08:27:38.000Z",
       "labels": [],
       "author": "wahaha1024"
@@ -9306,7 +9443,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T17:22:21.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T08:01:35.000Z",
       "labels": [],
       "author": "MuLiuSaMa"
@@ -9324,7 +9461,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T13:06:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T20:57:31.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -9342,7 +9479,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:06:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-04T07:59:08.000Z",
       "labels": [],
       "author": "xurenlu"
@@ -9366,24 +9503,6 @@
       "author": "frankdzh"
     },
     {
-      "number": 1944,
-      "title": "session-title 0.2.0: multi-harness support (Claude Code, Codex, DSH), settings page, reply sanitization & custom icon",
-      "url": "https://github.com/magpie-community/plugins/pull/1944",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "session",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 3,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-04T01:07:17.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T13:32:23.000Z",
-      "labels": [],
-      "author": "lixiaoshuang79"
-    },
-    {
       "number": 1827,
       "title": "rhino9-ai 1.0.0: update Magpie-Rhino to MikiRhino thin bridge (Rhino 8.20+ & 9)",
       "url": "https://github.com/magpie-community/plugins/pull/1827",
@@ -9396,7 +9515,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T15:38:51.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-02T00:30:10.000Z",
       "labels": [],
       "author": "mikidaren"
@@ -9414,7 +9533,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T08:08:54.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-11-16T16:14:06.000Z",
       "labels": [],
       "author": "YE4IM"
@@ -9648,7 +9767,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:01:06.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-06T15:33:57.000Z",
       "labels": [],
       "author": "sean17782-ai"
@@ -9666,7 +9785,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:48:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T14:07:17.000Z",
       "labels": [],
       "author": "lmy414"
@@ -9684,7 +9803,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:44:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-06T05:41:16.000Z",
       "labels": [],
       "author": "YHonc"
@@ -9702,7 +9821,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:52:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-11T00:54:57.000Z",
       "labels": [],
       "author": "jinpy666"
@@ -9720,7 +9839,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:08:47.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T08:05:58.000Z",
       "labels": [],
       "author": "yancanny"
@@ -9738,7 +9857,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:33:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-25T05:44:55.000Z",
       "labels": [],
       "author": "zhaobomin"
@@ -9756,7 +9875,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:31:09.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T06:37:14.000Z",
       "labels": [],
       "author": "jdt177"
@@ -9774,28 +9893,10 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:07:31.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T02:45:09.000Z",
       "labels": [],
       "author": "hubo1989"
-    },
-    {
-      "number": 1978,
-      "title": "Exclude expired Vercel v0 Gift grants from the total",
-      "url": "https://github.com/magpie-community/plugins/pull/1978",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-04T06:50:55.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-04T05:31:13.000Z",
-      "labels": [],
-      "author": "yidianyiko"
     },
     {
       "number": 1869,
@@ -10026,7 +10127,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:09:08.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-23T15:55:53.000Z",
       "labels": [],
       "author": "moxuanchen"
@@ -10044,7 +10145,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:36:14.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T07:57:32.000Z",
       "labels": [],
       "author": "wwenc6621"
@@ -10062,7 +10163,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:26:12.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-09T09:50:11.000Z",
       "labels": [],
       "author": "ct-jyjntc"
@@ -10080,7 +10181,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:25:01.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T06:24:00.000Z",
       "labels": [],
       "author": "R227BOUT"
@@ -10098,7 +10199,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:20:21.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-16T10:40:30.000Z",
       "labels": [],
       "author": "violin321"
@@ -10116,7 +10217,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:15:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-31T16:09:33.000Z",
       "labels": [],
       "author": "Zeppeli777"
@@ -10134,7 +10235,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:03:34.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T22:33:43.000Z",
       "labels": [],
       "author": "lsjlyy"
@@ -10152,7 +10253,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:02:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T12:18:06.000Z",
       "labels": [],
       "author": "Subway-chenyan"
@@ -10170,7 +10271,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:01:05.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T09:29:25.000Z",
       "labels": [],
       "author": "HeatDeathOfUniverse"
@@ -10188,7 +10289,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:51:34.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T17:22:26.000Z",
       "labels": [],
       "author": "zysicyj"
@@ -10206,7 +10307,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:50:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T22:45:02.000Z",
       "labels": [],
       "author": "maxlee"
@@ -10224,7 +10325,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:39:51.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-15T03:38:40.000Z",
       "labels": [],
       "author": "QLNPLUS"
@@ -10242,7 +10343,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:35:47.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-13T07:12:32.000Z",
       "labels": [],
       "author": "duchanghexuhe"
@@ -10260,7 +10361,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:04:25.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T05:51:09.000Z",
       "labels": [],
       "author": "lkyxuan"
@@ -10278,7 +10379,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:49:50.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-10T08:10:39.000Z",
       "labels": [],
       "author": "sonder-albert"
@@ -10296,7 +10397,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:46:12.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-24T16:52:29.000Z",
       "labels": [],
       "author": "Relightstar"
@@ -10314,7 +10415,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:46:10.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-15T18:01:31.000Z",
       "labels": [],
       "author": "cpufreestyle"
@@ -10332,7 +10433,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:22:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T15:44:08.000Z",
       "labels": [],
       "author": "Beyfish"
@@ -10350,7 +10451,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:38.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T11:48:19.000Z",
       "labels": [],
       "author": "hahhforest"
@@ -10368,7 +10469,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:37.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-14T17:56:48.000Z",
       "labels": [],
       "author": "MarioZZJ"
@@ -10386,7 +10487,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:36.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-16T01:36:13.000Z",
       "labels": [],
       "author": "WongLoki"
@@ -10404,7 +10505,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:35.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-16T12:09:18.000Z",
       "labels": [],
       "author": "ffy6511"
@@ -10422,7 +10523,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:32.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T10:22:43.000Z",
       "labels": [],
       "author": "ruoxhub"
@@ -10440,7 +10541,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:08:32.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-03T02:44:50.000Z",
       "labels": [],
       "author": "MDX-Tom"
@@ -10458,7 +10559,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T14:09:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T04:47:14.000Z",
       "labels": [],
       "author": "light-cheng"
@@ -10476,7 +10577,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:28:30.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-27T02:38:24.000Z",
       "labels": [],
       "author": "cloudonly"
@@ -10494,7 +10595,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:17:28.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T13:26:08.000Z",
       "labels": [],
       "author": "aqiu817"
@@ -10512,7 +10613,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:09:06.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T15:37:33.000Z",
       "labels": [],
       "author": "wulixiangyangaobai"
@@ -10530,7 +10631,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:29:47.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T07:53:11.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -10548,7 +10649,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:04:10.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-08T14:27:37.000Z",
       "labels": [],
       "author": "aqiu817"
@@ -10570,6 +10671,60 @@
       "createdAt": "2026-11-12T14:48:01.000Z",
       "labels": [],
       "author": "orinsid"
+    },
+    {
+      "number": 2017,
+      "title": "service-tier 0.1.0: Sub2API's OpenAI Fast/Flex policy (pass, filter, block, force) as gateway middleware",
+      "url": "https://github.com/magpie-community/plugins/pull/2017",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "service",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T18:11:17.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T16:45:10.000Z",
+      "labels": [],
+      "author": "handsomezhuzhu"
+    },
+    {
+      "number": 2015,
+      "title": "agy-cli 0.1.213: a client's expanded batch round is folded to the bridge's call, not 409",
+      "url": "https://github.com/magpie-community/plugins/pull/2015",
+      "draft": false,
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T17:31:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T16:22:30.000Z",
+      "labels": [],
+      "author": "lumiai101"
+    },
+    {
+      "number": 1960,
+      "title": "agent-nooma 0.1.0: Nooma on magpie's Agents page",
+      "url": "https://github.com/magpie-community/plugins/pull/1960",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agent",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-04T17:30:23.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-03T19:48:53.000Z",
+      "labels": [],
+      "author": "SunhyWanLing"
     },
     {
       "number": 1982,
@@ -10608,24 +10763,6 @@
       "author": "Retamonaurora"
     },
     {
-      "number": 1972,
-      "title": "free-tokens 0.1.5: an honest per-instance User-Agent that AIHOT accepts (fixes 567)",
-      "url": "https://github.com/magpie-community/plugins/pull/1972",
-      "draft": false,
-      "package": "@magpie-community/page-free-tokens",
-      "packageDirectory": "free-tokens",
-      "titlePrefix": "free-tokens",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-04T03:57:06.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-04T03:42:32.000Z",
-      "labels": [],
-      "author": "sljdxde"
-    },
-    {
       "number": 1775,
       "title": "List Turn Guard 0.2.1 middleware with opt-in Codex compaction",
       "url": "https://github.com/magpie-community/plugins/pull/1775",
@@ -10644,24 +10781,6 @@
       "author": "cduyzh"
     },
     {
-      "number": 1960,
-      "title": "agent-nooma 0.1.0: Nooma on magpie's Agents page",
-      "url": "https://github.com/magpie-community/plugins/pull/1960",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "agent",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-03T20:23:27.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-03T19:48:53.000Z",
-      "labels": [],
-      "author": "SunhyWanLing"
-    },
-    {
       "number": 1940,
       "title": "agy-tui 0.1.13: import Antigravity refresh tokens",
       "url": "https://github.com/magpie-community/plugins/pull/1940",
@@ -10674,7 +10793,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-03T16:22:28.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-03T12:11:13.000Z",
       "labels": [],
       "author": "yee94"
@@ -10908,7 +11027,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:11:36.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-05T01:10:49.000Z",
       "labels": [],
       "author": "chary1n"
@@ -10926,7 +11045,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:11:11.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T13:53:12.000Z",
       "labels": [],
       "author": "edifierx666"
@@ -10944,7 +11063,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:08:26.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T10:52:48.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -10962,7 +11081,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:05:12.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-23T15:08:36.000Z",
       "labels": [],
       "author": "HiJizo"
@@ -10980,7 +11099,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:03:57.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-20T04:31:05.000Z",
       "labels": [],
       "author": "nierainbow"
@@ -10998,7 +11117,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T20:00:29.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-18T15:57:10.000Z",
       "labels": [],
       "author": "wjzhangq"
@@ -11016,7 +11135,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:49:29.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T11:37:42.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11034,7 +11153,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:48:47.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T03:44:14.000Z",
       "labels": [],
       "author": "Laokashouji"
@@ -11052,7 +11171,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:17:03.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T08:03:08.000Z",
       "labels": [],
       "author": "ilioner"
@@ -11070,7 +11189,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:17:02.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-02T16:15:58.000Z",
       "labels": [],
       "author": "zhousun55-byte"
@@ -11088,7 +11207,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:15:18.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-06T05:13:47.000Z",
       "labels": [],
       "author": "ethanfly"
@@ -11106,7 +11225,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:11:08.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T12:41:39.000Z",
       "labels": [],
       "author": "bdhwrsh"
@@ -11124,7 +11243,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:06:40.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T02:23:24.000Z",
       "labels": [],
       "author": "karleraess"
@@ -11142,7 +11261,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T19:03:33.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T03:05:39.000Z",
       "labels": [],
       "author": "lclalalalala"
@@ -11160,7 +11279,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:54:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T14:53:08.000Z",
       "labels": [],
       "author": "wolfvoid"
@@ -11178,7 +11297,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:50:42.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-31T02:19:16.000Z",
       "labels": [],
       "author": "huangchanghuan"
@@ -11196,7 +11315,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:47:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T13:46:08.000Z",
       "labels": [],
       "author": "hjdddzaa"
@@ -11214,7 +11333,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:47:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T04:46:37.000Z",
       "labels": [],
       "author": "poorjackman"
@@ -11232,7 +11351,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:42:48.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-10T16:54:01.000Z",
       "labels": [],
       "author": "Molaison"
@@ -11250,7 +11369,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:41:28.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-12T03:38:20.000Z",
       "labels": [],
       "author": "PLUSLEE"
@@ -11268,7 +11387,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:37:33.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-08T13:59:12.000Z",
       "labels": [],
       "author": "crafthei"
@@ -11286,7 +11405,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:32:21.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T17:26:44.000Z",
       "labels": [],
       "author": "wangbingnan136"
@@ -11304,7 +11423,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:32:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T17:26:42.000Z",
       "labels": [],
       "author": "wangbingnan136"
@@ -11322,7 +11441,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:25:02.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T16:31:45.000Z",
       "labels": [],
       "author": "lilongsky"
@@ -11340,7 +11459,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:25:01.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-10-25T16:18:47.000Z",
       "labels": [],
       "author": "Watchyourback"
@@ -11358,7 +11477,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:22:27.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T15:04:10.000Z",
       "labels": [],
       "author": "teddyztd"
@@ -11376,7 +11495,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:17:56.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T17:26:38.000Z",
       "labels": [],
       "author": "wangbingnan136"
@@ -11394,7 +11513,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:04:27.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-16T20:08:34.000Z",
       "labels": [],
       "author": "Hi-Jiajun"
@@ -11412,7 +11531,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:04:26.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T04:58:30.000Z",
       "labels": [],
       "author": "misinics"
@@ -11430,7 +11549,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:02:39.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T05:25:05.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11448,7 +11567,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T18:02:38.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T16:35:59.000Z",
       "labels": [],
       "author": "x1051445024"
@@ -11466,7 +11585,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:59:27.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T04:52:32.000Z",
       "labels": [],
       "author": "nicegui"
@@ -11484,7 +11603,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:59:26.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T18:27:15.000Z",
       "labels": [],
       "author": "garyhedgeme"
@@ -11502,7 +11621,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:54:40.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T02:17:25.000Z",
       "labels": [],
       "author": "CueBeiXing"
@@ -11520,7 +11639,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:54:01.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T14:13:51.000Z",
       "labels": [],
       "author": "isdoge"
@@ -11538,7 +11657,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:54:00.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T14:10:12.000Z",
       "labels": [],
       "author": "isdoge"
@@ -11556,7 +11675,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:42:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T15:40:01.000Z",
       "labels": [],
       "author": "nicegui"
@@ -11574,7 +11693,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:22:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T07:40:25.000Z",
       "labels": [],
       "author": "zylbeyondlimits"
@@ -11592,7 +11711,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:33.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-17T17:36:45.000Z",
       "labels": [],
       "author": "aqiu817"
@@ -11610,7 +11729,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:31.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T08:07:42.000Z",
       "labels": [],
       "author": "ilioner"
@@ -11628,7 +11747,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:30.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T08:09:42.000Z",
       "labels": [],
       "author": "tianpeng-dev"
@@ -11646,7 +11765,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:14:29.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T09:55:10.000Z",
       "labels": [],
       "author": "fengcyborg"
@@ -11664,7 +11783,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:03:12.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-18T14:49:51.000Z",
       "labels": [],
       "author": "fisherjdjdj"
@@ -11682,7 +11801,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T17:02:37.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T05:26:49.000Z",
       "labels": [],
       "author": "kogekiplay"
@@ -11700,7 +11819,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T16:50:17.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T15:19:40.000Z",
       "labels": [],
       "author": "Evander-8"
@@ -11718,7 +11837,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T16:50:15.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T16:06:57.000Z",
       "labels": [],
       "author": "Huye19"
@@ -11736,7 +11855,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T15:03:40.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-27T13:51:47.000Z",
       "labels": [],
       "author": "lshen1120"
@@ -11754,7 +11873,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:46:58.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-23T01:47:59.000Z",
       "labels": [],
       "author": "wangbingnan136"
@@ -11772,7 +11891,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:39:31.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T22:45:15.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11790,7 +11909,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:38:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T22:42:48.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11808,7 +11927,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:37:35.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T02:03:17.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11826,7 +11945,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:36:01.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T01:25:19.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11844,7 +11963,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:34:56.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T19:54:34.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11862,7 +11981,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:19:03.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T14:31:34.000Z",
       "labels": [],
       "author": "YeWen0130"
@@ -11880,7 +11999,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T13:18:09.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-19T14:03:39.000Z",
       "labels": [],
       "author": "LosEcher"
@@ -11898,7 +12017,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:12:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T07:57:30.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -11976,9 +12095,9 @@
       "author": "hzy9738"
     },
     {
-      "number": 1984,
-      "title": "agy-tui 0.1.22: a carried-on turn reads a cleanly closed store, not every reply before it",
-      "url": "https://github.com/magpie-community/plugins/pull/1984",
+      "number": 1994,
+      "title": "agy-tui 0.1.29: classify Antigravity quota and warning banners instead of raw 502",
+      "url": "https://github.com/magpie-community/plugins/pull/1994",
       "draft": false,
       "package": null,
       "packageDirectory": null,
@@ -11987,29 +12106,65 @@
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-04T07:38:10.000Z",
+      "updatedAt": "2026-12-04T17:32:27.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-04T07:38:10.000Z",
-      "labels": [],
-      "author": "vashone"
-    },
-    {
-      "number": 1975,
-      "title": "agy-tui 0.1.19: go on from a chat that ends on the assistant's words",
-      "url": "https://github.com/magpie-community/plugins/pull/1975",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "agy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-04T03:59:09.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-04T03:59:09.000Z",
+      "createdAt": "2026-12-04T09:57:36.000Z",
       "labels": [],
       "author": "xiaohei-info"
+    },
+    {
+      "number": 2010,
+      "title": "doubao-work 0.1.25: a model whose brief_list tags lose their 倍率 has none, not the old one (#1798)",
+      "url": "https://github.com/magpie-community/plugins/pull/2010",
+      "draft": false,
+      "package": "@magpie-community/opencode-doubao-work-auth",
+      "packageDirectory": "doubao-work",
+      "titlePrefix": "doubao-work",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T17:22:58.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T13:01:33.000Z",
+      "labels": [],
+      "author": "lly835"
+    },
+    {
+      "number": 2013,
+      "title": "registry: add WorkBuddy Tasks (magpie-workbuddy-tasks)",
+      "url": "https://github.com/magpie-community/plugins/pull/2013",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "registry",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T15:49:52.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T15:27:22.000Z",
+      "labels": [],
+      "author": "jichie"
+    },
+    {
+      "number": 2009,
+      "title": "gcp-ai: pause credits polling and back off Chrome failures",
+      "url": "https://github.com/magpie-community/plugins/pull/2009",
+      "draft": false,
+      "package": "@magpie-community/opencode-gcp-ai-auth",
+      "packageDirectory": "gcp-ai",
+      "titlePrefix": "gcp-ai",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-04T12:43:58.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-04T12:13:08.000Z",
+      "labels": [],
+      "author": "int8259"
     },
     {
       "number": 1852,
