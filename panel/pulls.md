@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-10T22:36:25.046Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-11T15:00:02.232Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **239**
-- Draft: **12**, ready: **227**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **239**
-- Comments: none **15**, light **168**, active **48**, hot **8**
-- Updated: 24h **11**, 7d **45**, 30d **181**, older **2**
+- Open pull requests: **243**
+- Draft: **13**, ready: **230**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **243**
+- Comments: none **16**, light **172**, active **47**, hot **8**
+- Updated: 24h **12**, 7d **47**, 30d **182**, older **2**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -24,7 +24,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | draft | 18 (hot) | 2026-12-07T03:06:58.000Z | 7d | `@magpie-community/opencode-sensenova-auth` | [#2088 sensenova: plugin-local context guard before the ambiguous 400](https://github.com/magpie-community/plugins/pull/2088) |
+| P3 | draft | 21 (hot) | 2026-12-11T14:22:11.000Z | 24h | `@magpie-community/opencode-sensenova-auth` | [#2088 sensenova: 400 Inference request is invalid](https://github.com/magpie-community/plugins/pull/2088) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
 
@@ -44,6 +44,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | draft | 1 (light) | 2026-12-11T10:20:03.000Z | 24h | _unmapped_ | [#2350 List Magpie Agent Arena as a community page](https://github.com/magpie-community/plugins/pull/2350) |
 | P3 | draft | 0 (none) | 2026-12-09T16:00:41.000Z | 7d | _unmapped_ | [#2261 Add a Bamboo Agent setup preview](https://github.com/magpie-community/plugins/pull/2261) |
 
 ### Package: `unmapped:List opencode`
@@ -115,6 +116,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 4 (active) | 2026-11-27T17:49:49.000Z | 30d | `@magpie-community/middleware-system-prompt` | [#863 system-prompt: the prompt goes after the agent's last system message](https://github.com/magpie-community/plugins/pull/863) |
+| P3 | ready | 2 (light) | 2026-12-11T13:13:16.000Z | 24h | `@magpie-community/middleware-system-prompt` | [#2355 system-prompt: a rules option, several prompts in one options object](https://github.com/magpie-community/plugins/pull/2355) |
 
 ### Package: `@magpie-community/opencode-agy-cli-auth`
 
@@ -173,6 +175,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 1 (light) | 2026-12-11T08:42:16.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2349 catpaw: report the credit balance as a balance window, not 100% remaining](https://github.com/magpie-community/plugins/pull/2349) |
 | P3 | ready | 1 (light) | 2026-12-06T17:17:38.000Z | 7d | `@magpie-community/opencode-catpaw-auth` | [#2026 catpaw: support image input (upload to S3, attach to the turn message)](https://github.com/magpie-community/plugins/pull/2026) |
 | P3 | ready | 0 (none) | 2026-12-07T14:05:47.000Z | 7d | `@magpie-community/opencode-catpaw-auth` | [#2153 catpaw 0.2.10: a tool call written in broken JSON still reaches the agent as a call](https://github.com/magpie-community/plugins/pull/2153) |
 
@@ -234,7 +237,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 4 (active) | 2026-12-10T05:30:56.000Z | 24h | `@magpie-community/opencode-joycode-auth` | [#2237 joycode 0.2.12: a Responses event name wrapped by JoyCode is joined to its data](https://github.com/magpie-community/plugins/pull/2237) |
+| P3 | ready | 4 (active) | 2026-12-10T05:30:56.000Z | 7d | `@magpie-community/opencode-joycode-auth` | [#2237 joycode 0.2.12: a Responses event name wrapped by JoyCode is joined to its data](https://github.com/magpie-community/plugins/pull/2237) |
 
 ### Package: `@magpie-community/opencode-kimi-work-auth`
 
@@ -274,7 +277,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 2 (light) | 2026-12-10T10:44:34.000Z | 24h | `@magpie-community/opencode-orcaterm-auth` | [#1368 orcaterm 0.1.11: a tool action envelope written as the reply is refused, not relayed](https://github.com/magpie-community/plugins/pull/1368) |
+| P3 | ready | 2 (light) | 2026-12-10T10:44:34.000Z | 7d | `@magpie-community/opencode-orcaterm-auth` | [#1368 orcaterm 0.1.11: a tool action envelope written as the reply is refused, not relayed](https://github.com/magpie-community/plugins/pull/1368) |
 
 ### Package: `@magpie-community/opencode-sap-aicore-auth`
 
@@ -307,7 +310,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 3 (light) | 2026-12-10T14:39:17.000Z | 24h | `@magpie-community/opencode-zen-free-auth` | [#1443 zen-free: cache the 2.6 MB catalog instead of downloading it on every model-list call](https://github.com/magpie-community/plugins/pull/1443) |
+| P3 | ready | 3 (light) | 2026-12-10T14:39:17.000Z | 7d | `@magpie-community/opencode-zen-free-auth` | [#1443 zen-free: cache the 2.6 MB catalog instead of downloading it on every model-list call](https://github.com/magpie-community/plugins/pull/1443) |
 | P3 | ready | 1 (light) | 2026-11-27T17:54:40.000Z | 30d | `@magpie-community/opencode-zen-free-auth` | [#1243 zen-free: ZCode 3.18's capitalized Edit and Read go as text_replace and file_view](https://github.com/magpie-community/plugins/pull/1243) |
 | P3 | ready | 0 (none) | 2026-12-07T05:18:30.000Z | 7d | `@magpie-community/opencode-zen-free-auth` | [#2138 zen-free: normalize replayed Responses tool output](https://github.com/magpie-community/plugins/pull/2138) |
 
@@ -353,14 +356,13 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 5 (active) | 2026-12-01T14:19:11.000Z | 30d | _unmapped_ | [#1184 List the LoongPass desktop companion plugin](https://github.com/magpie-community/plugins/pull/1184) |
 | P3 | ready | 4 (active) | 2026-11-28T11:48:40.000Z | 30d | _unmapped_ | [#111 List Gemini Web provider plugin](https://github.com/magpie-community/plugins/pull/111) |
 | P3 | ready | 4 (active) | 2026-11-27T12:06:19.000Z | 30d | _unmapped_ | [#717 Add WillDeep Desktop and WillDeep CLI agents](https://github.com/magpie-community/plugins/pull/717) |
+| P3 | ready | 3 (light) | 2026-12-11T06:51:27.000Z | 24h | _unmapped_ | [#1606 Add a Factory Droid CLI provider over ACP](https://github.com/magpie-community/plugins/pull/1606) |
 | P3 | ready | 3 (light) | 2026-11-28T02:21:07.000Z | 30d | _unmapped_ | [#713 Add DeepSeek MaaS to GCP AI](https://github.com/magpie-community/plugins/pull/713) |
 | P3 | ready | 3 (light) | 2026-11-27T13:33:19.000Z | 30d | _unmapped_ | [#1539 Add CAM context attachment gateway plugin](https://github.com/magpie-community/plugins/pull/1539) |
 | P3 | ready | 2 (light) | 2026-12-09T11:04:29.000Z | 7d | _unmapped_ | [#2238 Add Quality Ops page plugin](https://github.com/magpie-community/plugins/pull/2238) |
 | P3 | ready | 2 (light) | 2026-12-02T15:59:53.000Z | 30d | _unmapped_ | [#1869 Add DuMate Agent API provider bridge](https://github.com/magpie-community/plugins/pull/1869) |
 | P3 | ready | 2 (light) | 2026-11-28T10:04:32.000Z | 30d | _unmapped_ | [#1130 Add OpenCode Console and Go browser account providers](https://github.com/magpie-community/plugins/pull/1130) |
 | P3 | ready | 2 (light) | 2026-11-28T03:46:21.000Z | 30d | _unmapped_ | [#1288 Add Credit Balance & Tokens page](https://github.com/magpie-community/plugins/pull/1288) |
-| P3 | ready | 2 (light) | 2026-11-27T13:28:30.000Z | 30d | _unmapped_ | [#1606 Add a Factory Droid CLI provider over ACP](https://github.com/magpie-community/plugins/pull/1606) |
-| P3 | ready | 1 (light) | 2026-12-08T16:39:27.000Z | 7d | _unmapped_ | [#2201 Document Magpie Mobile subscription quota sharing and forecasts](https://github.com/magpie-community/plugins/pull/2201) |
 | P3 | ready | 1 (light) | 2026-12-08T08:49:48.000Z | 7d | _unmapped_ | [#2176 Add Call Compact (轮次压缩) to the plugin market](https://github.com/magpie-community/plugins/pull/2176) |
 | P3 | ready | 1 (light) | 2026-11-29T22:41:04.000Z | 30d | _unmapped_ | [#1734 Add EverOS and EverMe gateway hooks](https://github.com/magpie-community/plugins/pull/1734) |
 | P3 | ready | 1 (light) | 2026-11-27T20:05:12.000Z | 30d | _unmapped_ | [#342 Add Craft Agents integration and market entry](https://github.com/magpie-community/plugins/pull/342) |
@@ -400,7 +402,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 2 (light) | 2026-12-10T10:12:46.000Z | 24h | _unmapped_ (`Add Light Decision MCP (light`) | [#1383 Add Light Decision MCP (light-decision-mcp) to registry](https://github.com/magpie-community/plugins/pull/1383) |
+| P3 | ready | 2 (light) | 2026-12-10T10:12:46.000Z | 7d | _unmapped_ (`Add Light Decision MCP (light`) | [#1383 Add Light Decision MCP (light-decision-mcp) to registry](https://github.com/magpie-community/plugins/pull/1383) |
 
 ### Package: `unmapped:Add Magpie`
 
@@ -436,7 +438,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-10T10:07:59.000Z | 24h | _unmapped_ (`Add WorkRally provider plugin (packages`) | [#2300 Add WorkRally provider plugin (packages/workrally)](https://github.com/magpie-community/plugins/pull/2300) |
+| P3 | ready | 1 (light) | 2026-12-11T02:54:01.000Z | 24h | _unmapped_ (`Add WorkRally provider plugin (packages`) | [#2300 Add WorkRally provider plugin (packages/workrally)](https://github.com/magpie-community/plugins/pull/2300) |
 
 ### Package: `unmapped:Add ccx`
 
@@ -448,7 +450,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-10T03:00:53.000Z | 24h | _unmapped_ (`Add codeplan`) | [#2277 Add codeplan-usage page plugin to registry](https://github.com/magpie-community/plugins/pull/2277) |
+| P3 | ready | 1 (light) | 2026-12-10T03:00:53.000Z | 7d | _unmapped_ (`Add codeplan`) | [#2277 Add codeplan-usage page plugin to registry](https://github.com/magpie-community/plugins/pull/2277) |
 
 ### Package: `unmapped:Add magpie`
 
@@ -511,6 +513,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-12-01T10:10:31.000Z | 30d | _unmapped_ (`QuWork 0.1.4`) | [#1321 QuWork 0.1.4: official browser sign-in and model key fallback](https://github.com/magpie-community/plugins/pull/1321) |
 
+### Package: `unmapped:Reduce redundant Codex image history transmission with turn`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-11T10:19:29.000Z | 24h | _unmapped_ (`Reduce redundant Codex image history transmission with turn`) | [#2353 Reduce redundant Codex image history transmission with turn-aware middleware](https://github.com/magpie-community/plugins/pull/2353) |
+
 ### Package: `unmapped:add @magpie`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -539,6 +547,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 2 (light) | 2026-12-11T13:32:19.000Z | 24h | _unmapped_ (`agy`) | [#2356 agy-tui 0.1.59: fix orphan conversation leaks, periodic sweep, log pruning, and summary DB compaction](https://github.com/magpie-community/plugins/pull/2356) |
 | P3 | ready | 1 (light) | 2026-12-09T05:34:57.000Z | 7d | _unmapped_ (`agy`) | [#2229 agy-tui 0.1.46: a text or code file is typed in, and a file agy can't take or magpie could only name is told of, not refused (#2177)](https://github.com/magpie-community/plugins/pull/2229) |
 | P3 | ready | 1 (light) | 2026-12-05T11:52:13.000Z | 7d | _unmapped_ (`agy`) | [#2068 agy-tui 0.1.34: run the prompt through agy-cli's cloak (#1874)](https://github.com/magpie-community/plugins/pull/2068) |
 | P3 | ready | 1 (light) | 2026-12-03T16:22:28.000Z | 30d | _unmapped_ (`agy`) | [#1940 agy-tui 0.1.13: import Antigravity refresh tokens](https://github.com/magpie-community/plugins/pull/1940) |
@@ -553,7 +562,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 3 (light) | 2026-12-10T20:42:35.000Z | 24h | _unmapped_ (`browser sign`) | [#1432 browser sign-in: let the user pick which browser opens (pipe-mode plugins)](https://github.com/magpie-community/plugins/pull/1432) |
+| P3 | ready | 3 (light) | 2026-12-11T14:57:57.000Z | 24h | _unmapped_ (`browser sign`) | [#1432 browser sign-in: let the user pick which browser opens (pipe-mode plugins)](https://github.com/magpie-community/plugins/pull/1432) |
 
 ### Package: `unmapped:capy`
 
@@ -627,12 +636,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-11-28T11:46:28.000Z | 30d | _unmapped_ (`docs(workbuddy)`) | [#228 docs(workbuddy): clarify international activity rewards](https://github.com/magpie-community/plugins/pull/228) |
 
-### Package: `unmapped:dots`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 5 (active) | 2026-12-10T18:30:38.000Z | 24h | _unmapped_ (`dots`) | [#2269 dots-search 0.1.0: Xiaohongshu Dots as a search source and note tools](https://github.com/magpie-community/plugins/pull/2269) |
-
 ### Package: `unmapped:doubao`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -691,7 +694,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 9 (active) | 2026-12-10T08:27:16.000Z | 24h | _unmapped_ (`feat(page`) | [#2191 feat(page-model-pricing): complete catalogs and grouped change panel](https://github.com/magpie-community/plugins/pull/2191) |
+| P3 | ready | 9 (active) | 2026-12-10T08:27:16.000Z | 7d | _unmapped_ (`feat(page`) | [#2191 feat(page-model-pricing): complete catalogs and grouped change panel](https://github.com/magpie-community/plugins/pull/2191) |
 | P3 | ready | 1 (light) | 2026-12-02T00:45:52.000Z | 30d | _unmapped_ (`feat(page`) | [#1756 feat(page-context-window): add Context Window real-time gauge page plugin](https://github.com/magpie-community/plugins/pull/1756) |
 
 ### Package: `unmapped:feat(qwencloud)`
@@ -708,7 +711,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 3 (light) | 2026-11-30T08:19:09.000Z | 30d | _unmapped_ (`feat(registry)`) | [#1269 feat(registry): add magpie-prompt-guard](https://github.com/magpie-community/plugins/pull/1269) |
 | P3 | ready | 2 (light) | 2026-11-27T17:14:35.000Z | 30d | _unmapped_ (`feat(registry)`) | [#1225 feat(registry): add Kago project skill workspaces](https://github.com/magpie-community/plugins/pull/1225) |
 | P3 | ready | 2 (light) | 2026-11-27T17:08:32.000Z | 30d | _unmapped_ (`feat(registry)`) | [#655 feat(registry): 添加 magpie-antigravity-effort 网关中间件](https://github.com/magpie-community/plugins/pull/655) |
-| P3 | ready | 1 (light) | 2026-12-04T07:22:07.000Z | 7d | _unmapped_ (`feat(registry)`) | [#1981 feat(registry): list magpie-quota-4col](https://github.com/magpie-community/plugins/pull/1981) |
+| P3 | ready | 1 (light) | 2026-12-04T07:22:07.000Z | 30d | _unmapped_ (`feat(registry)`) | [#1981 feat(registry): list magpie-quota-4col](https://github.com/magpie-community/plugins/pull/1981) |
 
 ### Package: `unmapped:feat(zhihu)`
 
@@ -781,6 +784,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 6 (active) | 2026-12-08T04:56:40.000Z | 7d | _unmapped_ (`memorysql 0.7.2`) | [#1403 memorysql 0.7.2: cross-agent session archive, memory activity, tidy undo and project summaries](https://github.com/magpie-community/plugins/pull/1403) |
 
+### Package: `unmapped:mobook 0.9.3`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 2 (light) | 2026-12-11T14:58:58.000Z | 24h | _unmapped_ (`mobook 0.9.3`) | [#2325 mobook 0.9.3: 余额接口与上下文窗口校正](https://github.com/magpie-community/plugins/pull/2325) |
+
 ### Package: `unmapped:multi`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -826,11 +835,11 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 13 (hot) | 2026-12-06T20:27:06.000Z | 7d | _unmapped_ (`registry`) | [#2090 registry: add magpie-today-ai-web-auth (Today AI Web)](https://github.com/magpie-community/plugins/pull/2090) |
 | P3 | ready | 5 (active) | 2026-12-07T06:39:21.000Z | 7d | _unmapped_ (`registry`) | [#2079 registry: add magpie-freepi-bridge (FreePi)](https://github.com/magpie-community/plugins/pull/2079) |
-| P3 | ready | 5 (active) | 2026-12-04T07:47:20.000Z | 7d | _unmapped_ (`registry`) | [#1085 registry: add AMD Cloud (magpie-amd-cloud)](https://github.com/magpie-community/plugins/pull/1085) |
-| P3 | ready | 3 (light) | 2026-12-10T17:18:59.000Z | 24h | _unmapped_ (`registry`) | [#2307 registry: list magpie-aws-quick-native (native client tools for aws-quick)](https://github.com/magpie-community/plugins/pull/2307) |
+| P3 | ready | 5 (active) | 2026-12-04T07:47:20.000Z | 30d | _unmapped_ (`registry`) | [#1085 registry: add AMD Cloud (magpie-amd-cloud)](https://github.com/magpie-community/plugins/pull/1085) |
 | P3 | ready | 3 (light) | 2026-12-03T08:08:54.000Z | 30d | _unmapped_ (`registry`) | [#1232 registry: add Ducoro agent plugin](https://github.com/magpie-community/plugins/pull/1232) |
 | P3 | ready | 3 (light) | 2026-11-30T09:26:21.000Z | 30d | _unmapped_ (`registry`) | [#1144 registry: list @godwit/magpie-agent (Godwit)](https://github.com/magpie-community/plugins/pull/1144) |
 | P3 | ready | 3 (light) | 2026-11-27T17:08:47.000Z | 30d | _unmapped_ (`registry`) | [#1045 registry: add Melete Magpie](https://github.com/magpie-community/plugins/pull/1045) |
+| P3 | ready | 2 (light) | 2026-12-11T05:00:01.000Z | 24h | _unmapped_ (`registry`) | [#2335 registry: add gemini-mcp-bridge](https://github.com/magpie-community/plugins/pull/2335) |
 | P3 | ready | 2 (light) | 2026-11-27T17:14:38.000Z | 30d | _unmapped_ (`registry`) | [#1149 registry: add magpie-kilo-auth (Kilo Gateway provider plugin)](https://github.com/magpie-community/plugins/pull/1149) |
 | P3 | ready | 2 (light) | 2026-11-27T17:14:32.000Z | 30d | _unmapped_ (`registry`) | [#1320 registry: magpie-traecode (Trae CN / Global, rebuilt on llm-api's trae channel)](https://github.com/magpie-community/plugins/pull/1320) |
 | P3 | ready | 2 (light) | 2026-11-27T11:04:10.000Z | 30d | _unmapped_ (`registry`) | [#870 registry: add Mask Context (magpie-mask-context)](https://github.com/magpie-community/plugins/pull/870) |
