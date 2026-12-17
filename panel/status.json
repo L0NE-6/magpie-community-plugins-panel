@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:28.559Z",
+  "generatedAt": "2026-12-17T22:01:45.906Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 640,
-    "pullCount": 243,
+    "issueCount": 642,
+    "pullCount": 236,
     "draftPullCount": 12,
-    "readyPullCount": 231,
+    "readyPullCount": 224,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 638
+        "P3": 640
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 243
+        "P3": 236
       }
     },
     "byComments": {
       "issues": {
-        "none": 138,
-        "light": 392,
+        "none": 139,
+        "light": 393,
         "active": 89,
         "hot": 21
       },
       "pulls": {
-        "none": 19,
-        "light": 171,
+        "none": 13,
+        "light": 170,
         "active": 46,
         "hot": 7
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 14,
-        "7d": 97,
-        "30d": 328,
-        "older": 201
+        "24h": 17,
+        "7d": 91,
+        "30d": 331,
+        "older": 203
       },
       "pulls": {
-        "24h": 18,
+        "24h": 10,
         "7d": 15,
-        "30d": 202,
+        "30d": 203,
         "older": 8
       }
     },
     "byDraft": {
       "draft": 12,
-      "ready": 231
+      "ready": 224
     }
   },
   "issues": [
@@ -92,6 +92,57 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 2678,
+      "title": "agy-tui: \"5-hour third-party usage limit reached\" 429 rests the whole account, so Gemini is blocked too",
+      "url": "https://github.com/magpie-community/plugins/issues/2678",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T13:54:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T13:54:38.000Z",
+      "labels": [],
+      "author": "dghd7639-netizen"
+    },
+    {
+      "number": 2674,
+      "title": "inkstone: Browser sign-in 窗口 7–8 秒就被关掉——waitForConsoleWindow 把登录首页的「书生·端砚 Intern InkStone」标题误判为登录完成",
+      "url": "https://github.com/magpie-community/plugins/issues/2674",
+      "package": "@magpie-community/opencode-inkstone-auth",
+      "packageDirectory": "inkstone",
+      "titlePrefix": "inkstone",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T13:27:09.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T13:07:05.000Z",
+      "labels": [],
+      "author": "nnljl2003"
+    },
+    {
+      "number": 2677,
+      "title": "raccoon: opt-in external daily-claim hook for the manual-claim captcha flow",
+      "url": "https://github.com/magpie-community/plugins/issues/2677",
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T13:19:18.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T13:19:18.000Z",
+      "labels": [],
+      "author": "Emilelu"
     },
     {
       "number": 2673,
@@ -1890,7 +1941,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T21:46:53.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T18:45:46.000Z",
       "labels": [],
       "author": "Barrierml"
@@ -1907,7 +1958,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T17:27:11.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T13:58:46.000Z",
       "labels": [],
       "author": "yetone"
@@ -1924,7 +1975,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T17:25:16.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-01T04:16:01.000Z",
       "labels": [],
       "author": "Sor85"
@@ -1941,7 +1992,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T15:27:43.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T13:58:47.000Z",
       "labels": [],
       "author": "yetone"
@@ -1958,7 +2009,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-12-10T15:01:29.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T06:20:23.000Z",
       "labels": [],
       "author": "ztbls"
@@ -1975,7 +2026,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T14:34:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T13:23:11.000Z",
       "labels": [],
       "author": "TODD257"
@@ -2302,23 +2353,6 @@
       "createdAt": "2026-12-09T08:13:32.000Z",
       "labels": [],
       "author": "mlf6669"
-    },
-    {
-      "number": 2240,
-      "title": "joycode: a stream cut after a wrapped terminal event name ends with a bare event line, no incomplete_response",
-      "url": "https://github.com/magpie-community/plugins/issues/2240",
-      "package": "@magpie-community/opencode-joycode-auth",
-      "packageDirectory": "joycode",
-      "titlePrefix": "joycode",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-09T08:26:48.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-09T08:26:48.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 2236,
@@ -7500,7 +7534,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-17T19:13:31.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-01T10:25:05.000Z",
       "labels": [],
       "author": "yetone"
@@ -7517,7 +7551,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-17T16:02:53.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-16T09:27:32.000Z",
       "labels": [],
       "author": "yetone"
@@ -11297,7 +11331,7 @@
       "prioritySource": "default",
       "comments": 9,
       "commentBucket": "active",
-      "updatedAt": "2026-12-17T03:10:23.000Z",
+      "updatedAt": "2026-12-17T16:15:01.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-11-13T11:35:29.000Z",
       "labels": [],
@@ -11352,7 +11386,7 @@
       "comments": 8,
       "commentBucket": "active",
       "updatedAt": "2026-12-16T16:58:12.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-11-21T10:31:37.000Z",
       "labels": [],
       "author": "takomitkm"
@@ -11538,6 +11572,24 @@
       "author": "pzjyyds666"
     },
     {
+      "number": 2637,
+      "title": "qoder: include original error detail in campaignMachine device identity failure",
+      "url": "https://github.com/magpie-community/plugins/pull/2637",
+      "draft": false,
+      "package": "@magpie-community/opencode-qoder-auth",
+      "packageDirectory": "qoder",
+      "titlePrefix": "qoder",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 6,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-17T13:12:50.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-16T11:53:57.000Z",
+      "labels": [],
+      "author": "ArmedHelicopter"
+    },
+    {
       "number": 1657,
       "title": "layerfs 0.10.4: exec runs through the shell each platform has (#1325)",
       "url": "https://github.com/magpie-community/plugins/pull/1657",
@@ -11590,24 +11642,6 @@
       "createdAt": "2026-11-14T17:26:36.000Z",
       "labels": [],
       "author": "Lucentio-Huang"
-    },
-    {
-      "number": 2637,
-      "title": "qoder: include original error detail in campaignMachine device identity failure",
-      "url": "https://github.com/magpie-community/plugins/pull/2637",
-      "draft": false,
-      "package": "@magpie-community/opencode-qoder-auth",
-      "packageDirectory": "qoder",
-      "titlePrefix": "qoder",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 5,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-17T02:44:08.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-16T11:53:57.000Z",
-      "labels": [],
-      "author": "ArmedHelicopter"
     },
     {
       "number": 2569,
@@ -11841,7 +11875,7 @@
       "updatedBucket": "30d",
       "createdAt": "2026-10-14T02:12:48.000Z",
       "labels": [],
-      "author": "OpaqueToMe"
+      "author": "501NoClue"
     },
     {
       "number": 238,
@@ -12108,7 +12142,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T14:39:17.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-21T16:44:18.000Z",
       "labels": [],
       "author": "Ethereal49"
@@ -12510,60 +12544,6 @@
       "author": "hubo1989"
     },
     {
-      "number": 2643,
-      "title": "gemini-web: verify Neon identity, bound retries and support optional browser generation",
-      "url": "https://github.com/magpie-community/plugins/pull/2643",
-      "draft": false,
-      "package": "@magpie-community/opencode-gemini-web-auth",
-      "packageDirectory": "gemini-web",
-      "titlePrefix": "gemini-web",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T05:53:02.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-16T15:22:25.000Z",
-      "labels": [],
-      "author": "ezoushen"
-    },
-    {
-      "number": 2652,
-      "title": "doubao-work 0.1.29: the copy takes its own debugging port (#2596)",
-      "url": "https://github.com/magpie-community/plugins/pull/2652",
-      "draft": false,
-      "package": "@magpie-community/opencode-doubao-work-auth",
-      "packageDirectory": "doubao-work",
-      "titlePrefix": "doubao-work",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T04:36:15.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T02:49:13.000Z",
-      "labels": [],
-      "author": "facron2004"
-    },
-    {
-      "number": 2649,
-      "title": "joycode 0.2.14: only a payload that parsed ends a response (#2240)",
-      "url": "https://github.com/magpie-community/plugins/pull/2649",
-      "draft": false,
-      "package": "@magpie-community/opencode-joycode-auth",
-      "packageDirectory": "joycode",
-      "titlePrefix": "joycode",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T04:34:06.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T02:16:17.000Z",
-      "labels": [],
-      "author": "facron2004"
-    },
-    {
       "number": 2439,
       "title": "Add quota expiry page plugin and report expiring batches from the provider plugins",
       "url": "https://github.com/magpie-community/plugins/pull/2439",
@@ -12575,11 +12555,29 @@
       "prioritySource": "default",
       "comments": 2,
       "commentBucket": "light",
-      "updatedAt": "2026-12-17T00:51:23.000Z",
+      "updatedAt": "2026-12-17T16:40:45.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-13T07:07:06.000Z",
       "labels": [],
       "author": "G57651"
+    },
+    {
+      "number": 2675,
+      "title": "Add SSH Agents page plugin (@magpie-community/page-ssh-agents)",
+      "url": "https://github.com/magpie-community/plugins/pull/2675",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Add SSH Agents page plugin (@magpie",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T15:40:32.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T13:14:10.000Z",
+      "labels": [],
+      "author": "nlroel"
     },
     {
       "number": 2466,
@@ -13338,6 +13336,42 @@
       "author": "orinsid"
     },
     {
+      "number": 2676,
+      "title": "Add GemiHook (magpie-gemini-shell) to plugin registry",
+      "url": "https://github.com/magpie-community/plugins/pull/2676",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Add GemiHook (magpie",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T13:56:44.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T13:19:05.000Z",
+      "labels": [],
+      "author": "jjjsparl"
+    },
+    {
+      "number": 2650,
+      "title": "raccoon: send task request identity headers",
+      "url": "https://github.com/magpie-community/plugins/pull/2650",
+      "draft": false,
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T13:12:41.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T02:35:35.000Z",
+      "labels": [],
+      "author": "comxroy"
+    },
+    {
       "number": 2139,
       "title": "page-live-output 0.2.0: a wall of the conversations producing output right now, showing all of it",
       "url": "https://github.com/magpie-community/plugins/pull/2139",
@@ -13354,24 +13388,6 @@
       "createdAt": "2026-12-07T04:57:50.000Z",
       "labels": [],
       "author": "Sam5440"
-    },
-    {
-      "number": 2629,
-      "title": "fix(scripts): bumped.mjs counts a deleted shipped file as a change needing a bump",
-      "url": "https://github.com/magpie-community/plugins/pull/2629",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "fix(scripts)",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-16T21:59:29.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-16T09:51:11.000Z",
-      "labels": [],
-      "author": "shengzhaowei"
     },
     {
       "number": 2583,
@@ -14994,130 +15010,22 @@
       "author": "hzy9738"
     },
     {
-      "number": 2672,
-      "title": "registry: add 火山网关 (magpie-volcano-gateway)",
-      "url": "https://github.com/magpie-community/plugins/pull/2672",
+      "number": 2680,
+      "title": "monid 0.1.0: add Monid tools plugin (@magpie-community/tools-monid)",
+      "url": "https://github.com/magpie-community/plugins/pull/2680",
       "draft": false,
       "package": null,
       "packageDirectory": null,
-      "titlePrefix": "registry",
+      "titlePrefix": "monid 0.1.0",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-17T11:37:30.000Z",
+      "updatedAt": "2026-12-17T17:04:33.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-17T11:37:30.000Z",
+      "createdAt": "2026-12-17T17:04:33.000Z",
       "labels": [],
-      "author": "muutot"
-    },
-    {
-      "number": 2666,
-      "title": "registry: add Visual Studio (magpie-plugin-visual-studio) agent plugin",
-      "url": "https://github.com/magpie-community/plugins/pull/2666",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T08:22:46.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T08:05:04.000Z",
-      "labels": [],
-      "author": "SalicylicAcid"
-    },
-    {
-      "number": 2654,
-      "title": "Add Sub2API account subscription provider",
-      "url": "https://github.com/magpie-community/plugins/pull/2654",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T07:28:31.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T02:53:20.000Z",
-      "labels": [],
-      "author": "violin321"
-    },
-    {
-      "number": 2662,
-      "title": "stepfun-studio: handle WorkBuddy CENSORED system prompts (0.5.2)",
-      "url": "https://github.com/magpie-community/plugins/pull/2662",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "stepfun",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T05:18:33.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T05:18:33.000Z",
-      "labels": [],
-      "author": "kingleex"
-    },
-    {
-      "number": 2661,
-      "title": "registry: list 用量速览Pro (magpie-page-usage-plus)",
-      "url": "https://github.com/magpie-community/plugins/pull/2661",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T05:07:47.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T05:07:47.000Z",
-      "labels": [],
-      "author": "caigg188"
-    },
-    {
-      "number": 2660,
-      "title": "codearts: a spent OfficeAce balance answers 429, not a dead sign-in",
-      "url": "https://github.com/magpie-community/plugins/pull/2660",
-      "draft": false,
-      "package": "@magpie-community/opencode-codearts-auth",
-      "packageDirectory": "codearts",
-      "titlePrefix": "codearts",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T04:35:31.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T04:34:51.000Z",
-      "labels": [],
-      "author": "shadyrispy"
-    },
-    {
-      "number": 2650,
-      "title": "raccoon: send task request identity headers",
-      "url": "https://github.com/magpie-community/plugins/pull/2650",
-      "draft": false,
-      "package": "@magpie-community/opencode-raccoon-auth",
-      "packageDirectory": "raccoon",
-      "titlePrefix": "raccoon",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T02:55:17.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T02:35:35.000Z",
-      "labels": [],
-      "author": "comxroy"
+      "author": "cheezone"
     },
     {
       "number": 2153,
