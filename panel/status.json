@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:48:14.889Z",
+  "generatedAt": "2026-12-17T12:58:28.559Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 633,
-    "pullCount": 241,
+    "issueCount": 640,
+    "pullCount": 243,
     "draftPullCount": 12,
-    "readyPullCount": 229,
+    "readyPullCount": 231,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 631
+        "P3": 638
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 241
+        "P3": 243
       }
     },
     "byComments": {
       "issues": {
-        "none": 131,
+        "none": 138,
         "light": 392,
         "active": 89,
         "hot": 21
       },
       "pulls": {
-        "none": 17,
+        "none": 19,
         "light": 171,
         "active": 46,
         "hot": 7
@@ -41,21 +41,21 @@
     },
     "byUpdated": {
       "issues": {
-        "24h": 9,
-        "7d": 101,
-        "30d": 326,
-        "older": 197
+        "24h": 14,
+        "7d": 97,
+        "30d": 328,
+        "older": 201
       },
       "pulls": {
-        "24h": 16,
+        "24h": 18,
         "7d": 15,
-        "30d": 203,
-        "older": 7
+        "30d": 202,
+        "older": 8
       }
     },
     "byDraft": {
       "draft": 12,
-      "ready": 229
+      "ready": 231
     }
   },
   "issues": [
@@ -92,6 +92,125 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 2673,
+      "title": "安装失败：包声明了网关保留身份 qwenwork-enterprise，导致整包被回退",
+      "url": "https://github.com/magpie-community/plugins/issues/2673",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "安装失败",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T11:47:50.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T11:47:50.000Z",
+      "labels": [],
+      "author": "qihang518887"
+    },
+    {
+      "number": 2670,
+      "title": "devin: GetCliModelConfigs always fails — proto request rejected (400 invalid_argument); JSON+Bearer works",
+      "url": "https://github.com/magpie-community/plugins/issues/2670",
+      "package": "@magpie-community/opencode-devin-auth",
+      "packageDirectory": "devin",
+      "titlePrefix": "devin",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T10:09:39.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T10:09:39.000Z",
+      "labels": [],
+      "author": "Augustcode1"
+    },
+    {
+      "number": 2669,
+      "title": "[agy-cli] Missing from plugin discovery and public npm registry returns 404",
+      "url": "https://github.com/magpie-community/plugins/issues/2669",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T09:44:51.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T09:44:51.000Z",
+      "labels": [],
+      "author": "IceCodeNew"
+    },
+    {
+      "number": 2668,
+      "title": "workbuddy: a 429 whose vendor-named reset is seconds away is rested only to the minute, so the account is retried before the reset",
+      "url": "https://github.com/magpie-community/plugins/issues/2668",
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T09:31:43.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T09:31:43.000Z",
+      "labels": [],
+      "author": "shaco-4"
+    },
+    {
+      "number": 2667,
+      "title": "agy-tui: install agy on sign-in when the machine has none",
+      "url": "https://github.com/magpie-community/plugins/issues/2667",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T08:36:14.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T08:36:14.000Z",
+      "labels": [],
+      "author": "chuxubank"
+    },
+    {
+      "number": 2665,
+      "title": "[page-usage-board] 跨年时 MM-DD 到期日被解析为过去日期，临时积分误显示「今天到期」",
+      "url": "https://github.com/magpie-community/plugins/issues/2665",
+      "package": "@magpie-community/page-usage-board",
+      "packageDirectory": "page-usage-board",
+      "titlePrefix": "page-usage-board",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T06:56:57.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T06:56:57.000Z",
+      "labels": [],
+      "author": "zms1997"
+    },
+    {
+      "number": 2664,
+      "title": "[agy-cli] Account plan/tier badge stays stale (e.g. \"Antigravity Starter Quota\") after upgrading to Pro when refreshing usage",
+      "url": "https://github.com/magpie-community/plugins/issues/2664",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T05:56:07.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T05:56:07.000Z",
+      "labels": [],
+      "author": "andrew05060414"
     },
     {
       "number": 2663,
@@ -224,7 +343,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-16T12:56:43.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-16T03:58:24.000Z",
       "labels": [],
       "author": "shangsu"
@@ -241,7 +360,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-16T07:27:42.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-16T07:27:42.000Z",
       "labels": [],
       "author": "Sn1derhere"
@@ -1873,7 +1992,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-10T12:31:48.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-09T09:10:16.000Z",
       "labels": [],
       "author": "surge-me"
@@ -1890,7 +2009,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T10:27:56.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T08:29:44.000Z",
       "labels": [],
       "author": "bitssly"
@@ -1907,7 +2026,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-12-10T10:11:08.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-09T12:27:49.000Z",
       "labels": [],
       "author": "PeratX"
@@ -1924,7 +2043,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T07:27:32.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-22T12:53:04.000Z",
       "labels": [],
       "author": "yetone"
@@ -1941,7 +2060,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T07:27:26.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-10T07:23:53.000Z",
       "labels": [],
       "author": "yetone"
@@ -1958,7 +2077,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T06:33:14.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-09T11:04:41.000Z",
       "labels": [],
       "author": "qiuhao-wang001"
@@ -7415,7 +7534,7 @@
       "comments": 12,
       "commentBucket": "hot",
       "updatedAt": "2026-11-17T12:08:29.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-04T00:39:22.000Z",
       "labels": [],
       "author": "yetone"
@@ -7432,7 +7551,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-17T11:10:18.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-17T10:57:37.000Z",
       "labels": [],
       "author": "lihuayuyiliang"
@@ -7449,7 +7568,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-11-17T09:14:30.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-16T06:10:55.000Z",
       "labels": [],
       "author": "xiaotao6869"
@@ -7466,7 +7585,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-17T08:05:20.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-13T15:02:26.000Z",
       "labels": [],
       "author": "xueyinmei-dot"
@@ -11722,7 +11841,7 @@
       "updatedBucket": "30d",
       "createdAt": "2026-10-14T02:12:48.000Z",
       "labels": [],
-      "author": "BUKOWSKIREAL"
+      "author": "OpaqueToMe"
     },
     {
       "number": 238,
@@ -11935,7 +12054,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-17T09:27:09.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-14T00:54:31.000Z",
       "labels": [],
       "author": "frankdzh"
@@ -12391,6 +12510,24 @@
       "author": "hubo1989"
     },
     {
+      "number": 2643,
+      "title": "gemini-web: verify Neon identity, bound retries and support optional browser generation",
+      "url": "https://github.com/magpie-community/plugins/pull/2643",
+      "draft": false,
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T05:53:02.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-16T15:22:25.000Z",
+      "labels": [],
+      "author": "ezoushen"
+    },
+    {
       "number": 2652,
       "title": "doubao-work 0.1.29: the copy takes its own debugging port (#2596)",
       "url": "https://github.com/magpie-community/plugins/pull/2652",
@@ -12425,24 +12562,6 @@
       "createdAt": "2026-12-17T02:16:17.000Z",
       "labels": [],
       "author": "facron2004"
-    },
-    {
-      "number": 2643,
-      "title": "gemini-web: verify Neon identity, bound retries and support optional browser generation",
-      "url": "https://github.com/magpie-community/plugins/pull/2643",
-      "draft": false,
-      "package": "@magpie-community/opencode-gemini-web-auth",
-      "packageDirectory": "gemini-web",
-      "titlePrefix": "gemini-web",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T04:03:03.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-16T15:22:25.000Z",
-      "labels": [],
-      "author": "ezoushen"
     },
     {
       "number": 2439,
@@ -12511,7 +12630,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-10T10:12:46.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T04:47:14.000Z",
       "labels": [],
       "author": "light-cheng"
@@ -13219,6 +13338,24 @@
       "author": "orinsid"
     },
     {
+      "number": 2139,
+      "title": "page-live-output 0.2.0: a wall of the conversations producing output right now, showing all of it",
+      "url": "https://github.com/magpie-community/plugins/pull/2139",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "page",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-17T11:03:12.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-07T04:57:50.000Z",
+      "labels": [],
+      "author": "Sam5440"
+    },
+    {
       "number": 2629,
       "title": "fix(scripts): bumped.mjs counts a deleted shipped file as a change needing a bump",
       "url": "https://github.com/magpie-community/plugins/pull/2629",
@@ -13249,7 +13386,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-16T09:24:20.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-15T13:07:09.000Z",
       "labels": [],
       "author": "1657748911"
@@ -13397,24 +13534,6 @@
       "createdAt": "2026-12-09T05:14:42.000Z",
       "labels": [],
       "author": "Lenin19171107"
-    },
-    {
-      "number": 2139,
-      "title": "page-live-output 0.2.0: a wall of the conversations producing output right now, showing all of it",
-      "url": "https://github.com/magpie-community/plugins/pull/2139",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "page",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-08T14:38:52.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-07T04:57:50.000Z",
-      "labels": [],
-      "author": "Sam5440"
     },
     {
       "number": 2176,
@@ -14875,6 +14994,60 @@
       "author": "hzy9738"
     },
     {
+      "number": 2672,
+      "title": "registry: add 火山网关 (magpie-volcano-gateway)",
+      "url": "https://github.com/magpie-community/plugins/pull/2672",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "registry",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T11:37:30.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T11:37:30.000Z",
+      "labels": [],
+      "author": "muutot"
+    },
+    {
+      "number": 2666,
+      "title": "registry: add Visual Studio (magpie-plugin-visual-studio) agent plugin",
+      "url": "https://github.com/magpie-community/plugins/pull/2666",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "registry",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T08:22:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T08:05:04.000Z",
+      "labels": [],
+      "author": "SalicylicAcid"
+    },
+    {
+      "number": 2654,
+      "title": "Add Sub2API account subscription provider",
+      "url": "https://github.com/magpie-community/plugins/pull/2654",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-17T07:28:31.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T02:53:20.000Z",
+      "labels": [],
+      "author": "violin321"
+    },
+    {
       "number": 2662,
       "title": "stepfun-studio: handle WorkBuddy CENSORED system prompts (0.5.2)",
       "url": "https://github.com/magpie-community/plugins/pull/2662",
@@ -14927,24 +15100,6 @@
       "createdAt": "2026-12-17T04:34:51.000Z",
       "labels": [],
       "author": "shadyrispy"
-    },
-    {
-      "number": 2654,
-      "title": "Add Sub2API account subscription provider",
-      "url": "https://github.com/magpie-community/plugins/pull/2654",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T03:31:23.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T02:53:20.000Z",
-      "labels": [],
-      "author": "violin321"
     },
     {
       "number": 2650,
