@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:06:42.505Z",
+  "generatedAt": "2026-12-19T11:59:31.059Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 651,
-    "pullCount": 221,
-    "draftPullCount": 10,
-    "readyPullCount": 211,
+    "issueCount": 656,
+    "pullCount": 217,
+    "draftPullCount": 11,
+    "readyPullCount": 206,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 649
+        "P3": 654
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 221
+        "P3": 217
       }
     },
     "byComments": {
       "issues": {
-        "none": 135,
-        "light": 404,
+        "none": 136,
+        "light": 406,
         "active": 91,
-        "hot": 21
+        "hot": 23
       },
       "pulls": {
-        "none": 11,
-        "light": 158,
-        "active": 45,
-        "hot": 7
+        "none": 12,
+        "light": 156,
+        "active": 43,
+        "hot": 6
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 23,
-        "7d": 71,
-        "30d": 347,
-        "older": 210
+        "24h": 27,
+        "7d": 65,
+        "30d": 353,
+        "older": 211
       },
       "pulls": {
-        "24h": 3,
-        "7d": 9,
-        "30d": 200,
-        "older": 9
+        "24h": 5,
+        "7d": 8,
+        "30d": 194,
+        "older": 10
       }
     },
     "byDraft": {
-      "draft": 10,
-      "ready": 211
+      "draft": 11,
+      "ready": 206
     }
   },
   "issues": [
@@ -94,19 +94,36 @@
       "author": "tyh97"
     },
     {
-      "number": 2740,
-      "title": "商汤小浣熊 的图标怎么没有用小浣熊自己的图标",
-      "url": "https://github.com/magpie-community/plugins/issues/2740",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
+      "number": 2750,
+      "title": "raccoon: Credits window source id drifts between window:script-0 and window:script-1 as Daily pool appears/disappears",
+      "url": "https://github.com/magpie-community/plugins/issues/2750",
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-19T05:04:24.000Z",
+      "updatedAt": "2026-12-19T11:02:03.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-19T05:04:24.000Z",
+      "createdAt": "2026-12-19T11:02:03.000Z",
+      "labels": [],
+      "author": "huzhw"
+    },
+    {
+      "number": 2745,
+      "title": "AStudio 显示的是 accountId 而不是在录入阶段提示说的可选的用于展示的 uuid",
+      "url": "https://github.com/magpie-community/plugins/issues/2745",
+      "package": "@magpie-community/opencode-astudio-auth",
+      "packageDirectory": "astudio",
+      "titlePrefix": "AStudio",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T10:40:27.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T07:10:25.000Z",
       "labels": [],
       "author": "yangjieshao"
     },
@@ -119,13 +136,166 @@
       "titlePrefix": null,
       "priority": "P3",
       "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-19T04:45:14.000Z",
+      "comments": 5,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-19T09:33:27.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-19T04:45:14.000Z",
       "labels": [],
       "author": "urwff"
+    },
+    {
+      "number": 2749,
+      "title": "trae: a working reply says kept; warp: a gql 401 never says expired",
+      "url": "https://github.com/magpie-community/plugins/issues/2749",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T09:26:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T09:26:46.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2670,
+      "title": "devin: GetCliModelConfigs always fails — proto request rejected (400 invalid_argument); JSON+Bearer works",
+      "url": "https://github.com/magpie-community/plugins/issues/2670",
+      "package": "@magpie-community/opencode-devin-auth",
+      "packageDirectory": "devin",
+      "titlePrefix": "devin",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T08:51:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-17T10:09:39.000Z",
+      "labels": [],
+      "author": "Augustcode1"
+    },
+    {
+      "number": 2741,
+      "title": "devin: effort variants upstream disables are still offered — free accounts see low/high/max but only medium works",
+      "url": "https://github.com/magpie-community/plugins/issues/2741",
+      "package": "@magpie-community/opencode-devin-auth",
+      "packageDirectory": "devin",
+      "titlePrefix": "devin",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T08:51:44.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T05:27:14.000Z",
+      "labels": [],
+      "author": "Augustcode1"
+    },
+    {
+      "number": 2204,
+      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
+      "url": "https://github.com/magpie-community/plugins/issues/2204",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 10,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-19T08:34:24.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-08T22:16:36.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2738,
+      "title": "tools-skills: a search-and-read Skills MCP — skills.sh / GitHub (online) + the local Library, nothing written to disk",
+      "url": "https://github.com/magpie-community/plugins/issues/2738",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "tools",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T08:18:44.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T03:20:53.000Z",
+      "labels": [],
+      "author": "X-SCI-TECH"
+    },
+    {
+      "number": 2748,
+      "title": "tools-skills 0.1.0 isn't on npm: new package, trusted publishing can't create it and there is no NPM_TOKEN",
+      "url": "https://github.com/magpie-community/plugins/issues/2748",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "tools",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T08:18:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T08:18:38.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2747,
+      "title": "agy-cli: compat.mjs and platform.mjs spawn tests red on Bun 1.4.2 (macOS): the swapped childProcess.spawn never reaches the plugin",
+      "url": "https://github.com/magpie-community/plugins/issues/2747",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T08:11:37.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T07:49:46.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2727,
+      "title": "registry.json lists only packages/ now: tag your repository magpie-plugin to stay on the Plugins page",
+      "url": "https://github.com/magpie-community/plugins/issues/2727",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "registry.json lists only packages",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 12,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-19T06:24:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-18T16:24:06.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2706,
+      "title": "autoclaw-cn: 国内网关已撤掉 autoclaw-task-list/complete，签到把跨区 401 误判为「登录已失效」，每轮烧一次 refresh token",
+      "url": "https://github.com/magpie-community/plugins/issues/2706",
+      "package": "@magpie-community/opencode-autoclaw-auth",
+      "packageDirectory": "autoclaw",
+      "titlePrefix": "autoclaw",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 4,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-19T05:19:14.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-18T10:44:01.000Z",
+      "labels": [],
+      "author": "wowbbs"
     },
     {
       "number": 2730,
@@ -145,23 +315,6 @@
       "author": "yetone"
     },
     {
-      "number": 2706,
-      "title": "autoclaw-cn: 国内网关已撤掉 autoclaw-task-list/complete，签到把跨区 401 误判为「登录已失效」，每轮烧一次 refresh token",
-      "url": "https://github.com/magpie-community/plugins/issues/2706",
-      "package": "@magpie-community/opencode-autoclaw-auth",
-      "packageDirectory": "autoclaw",
-      "titlePrefix": "autoclaw",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 3,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-19T04:42:28.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-18T10:44:01.000Z",
-      "labels": [],
-      "author": "wowbbs"
-    },
-    {
       "number": 2736,
       "title": "Feature Request: Add OMP Pass (pass.omp.sh / Stencil Cloud) provider plugin",
       "url": "https://github.com/magpie-community/plugins/issues/2736",
@@ -177,40 +330,6 @@
       "createdAt": "2026-12-19T00:57:51.000Z",
       "labels": [],
       "author": "ClickPM"
-    },
-    {
-      "number": 2738,
-      "title": "tools-skills: a search-and-read Skills MCP — skills.sh / GitHub (online) + the local Library, nothing written to disk",
-      "url": "https://github.com/magpie-community/plugins/issues/2738",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "tools",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-19T03:21:47.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T03:20:53.000Z",
-      "labels": [],
-      "author": "X-SCI-TECH"
-    },
-    {
-      "number": 2727,
-      "title": "registry.json lists only packages/ now: tag your repository magpie-plugin to stay on the Plugins page",
-      "url": "https://github.com/magpie-community/plugins/issues/2727",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry.json lists only packages",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 8,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-19T03:19:11.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-18T16:24:06.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 2694,
@@ -366,23 +485,6 @@
       "author": "17-qxm"
     },
     {
-      "number": 2670,
-      "title": "devin: GetCliModelConfigs always fails — proto request rejected (400 invalid_argument); JSON+Bearer works",
-      "url": "https://github.com/magpie-community/plugins/issues/2670",
-      "package": "@magpie-community/opencode-devin-auth",
-      "packageDirectory": "devin",
-      "titlePrefix": "devin",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-18T14:31:53.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-17T10:09:39.000Z",
-      "labels": [],
-      "author": "Augustcode1"
-    },
-    {
       "number": 2710,
       "title": "grok: Claude Code and Pi lose the tool loop after the first turns",
       "url": "https://github.com/magpie-community/plugins/issues/2710",
@@ -462,7 +564,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-12-18T11:09:30.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-12T10:12:48.000Z",
       "labels": [],
       "author": "wowbbs"
@@ -479,7 +581,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T08:35:36.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-16T02:43:23.000Z",
       "labels": [],
       "author": "panzhirys"
@@ -1165,23 +1267,6 @@
       "author": "TomXPRIME"
     },
     {
-      "number": 2204,
-      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
-      "url": "https://github.com/magpie-community/plugins/issues/2204",
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 9,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-14T12:32:38.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-08T22:16:36.000Z",
-      "labels": [],
-      "author": "yetone"
-    },
-    {
       "number": 1223,
       "title": "qoder/qoder-cn: ZCode's model picker shows raw slot ids (gmodel, dfmodel, kmodel_latest) — display_name has no path to it, so the exposed id itself must be readable",
       "url": "https://github.com/magpie-community/plugins/issues/1223",
@@ -1584,7 +1669,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-12T11:14:54.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T11:14:54.000Z",
       "labels": [],
       "author": "yetone"
@@ -1601,7 +1686,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-12T10:39:03.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-15T15:13:43.000Z",
       "labels": [],
       "author": "yetone"
@@ -1618,7 +1703,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-12T10:01:17.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T10:01:17.000Z",
       "labels": [],
       "author": "yetone"
@@ -1635,7 +1720,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-12T08:00:40.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-07T01:16:22.000Z",
       "labels": [],
       "author": "AlanOpsLab"
@@ -1652,7 +1737,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-12T07:57:41.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T03:44:32.000Z",
       "labels": [],
       "author": "Barrierml"
@@ -1669,7 +1754,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-12T07:53:19.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T07:53:19.000Z",
       "labels": [],
       "author": "yetone"
@@ -1686,7 +1771,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-12-12T06:08:03.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-11-20T02:38:19.000Z",
       "labels": [],
       "author": "yetone"
@@ -7551,7 +7636,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-11-19T10:13:02.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-19T10:13:02.000Z",
       "labels": [],
       "author": "yetone"
@@ -11311,6 +11396,24 @@
       "author": "yetone"
     },
     {
+      "number": 2743,
+      "title": "feat(page-tools): gemini-api (CLI v0.8.0) with Magpie Google key sharing and per-tool toggles",
+      "url": "https://github.com/magpie-community/plugins/pull/2743",
+      "draft": true,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "feat(page",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T10:42:09.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T06:37:39.000Z",
+      "labels": [],
+      "author": "ClickPM"
+    },
+    {
       "number": 1062,
       "title": "page-token-widget 0.4.25: an iPhone home screen widget for your quota",
       "url": "https://github.com/magpie-community/plugins/pull/1062",
@@ -11347,24 +11450,6 @@
       "author": "L0NE-6"
     },
     {
-      "number": 2090,
-      "title": "registry: add magpie-today-ai-web-auth (Today AI Web)",
-      "url": "https://github.com/magpie-community/plugins/pull/2090",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 13,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-06T20:27:06.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-05T23:55:03.000Z",
-      "labels": [],
-      "author": "oVu-Lab"
-    },
-    {
       "number": 876,
       "title": "Add Hindsight Memory gateway hook / 新增 Hindsight Memory 网关记忆插件",
       "url": "https://github.com/magpie-community/plugins/pull/876",
@@ -11374,9 +11459,9 @@
       "titlePrefix": "Add Hindsight Memory gateway hook",
       "priority": "P3",
       "prioritySource": "default",
-      "comments": 11,
+      "comments": 12,
       "commentBucket": "hot",
-      "updatedAt": "2026-12-19T04:28:40.000Z",
+      "updatedAt": "2026-12-19T06:26:00.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-11-08T16:35:18.000Z",
       "labels": [],
@@ -11507,24 +11592,6 @@
       "createdAt": "2026-11-21T10:31:37.000Z",
       "labels": [],
       "author": "takomitkm"
-    },
-    {
-      "number": 2120,
-      "title": "surething: SureThing model tiers as a provider",
-      "url": "https://github.com/magpie-community/plugins/pull/2120",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "surething",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 8,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-07T06:43:49.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-06T19:10:00.000Z",
-      "labels": [],
-      "author": "wisemonkey1990"
     },
     {
       "number": 1988,
@@ -11741,24 +11808,6 @@
       "createdAt": "2026-11-14T17:26:36.000Z",
       "labels": [],
       "author": "Lucentio-Huang"
-    },
-    {
-      "number": 2079,
-      "title": "registry: add magpie-freepi-bridge (FreePi)",
-      "url": "https://github.com/magpie-community/plugins/pull/2079",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 5,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-07T06:39:21.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-05T14:50:57.000Z",
-      "labels": [],
-      "author": "duruoxian"
     },
     {
       "number": 2032,
@@ -12229,24 +12278,6 @@
       "author": "Ethereal49"
     },
     {
-      "number": 2131,
-      "title": "cloudflare-tunnel: a Cloudflare Tunnel page — random trycloudflare.com address by default, or your own hostname (new, 0.1.0)",
-      "url": "https://github.com/magpie-community/plugins/pull/2131",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "cloudflare",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 3,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-08T14:38:55.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-07T03:33:40.000Z",
-      "labels": [],
-      "author": "Sam5440"
-    },
-    {
       "number": 1827,
       "title": "rhino9-ai 1.0.0: update Magpie-Rhino to MikiRhino thin bridge (Rhino 8.20+ & 9)",
       "url": "https://github.com/magpie-community/plugins/pull/1827",
@@ -12636,11 +12667,29 @@
       "prioritySource": "default",
       "comments": 2,
       "commentBucket": "light",
-      "updatedAt": "2026-12-19T04:08:18.000Z",
+      "updatedAt": "2026-12-19T09:28:47.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-18T13:30:40.000Z",
       "labels": [],
       "author": "facron2004"
+    },
+    {
+      "number": 2744,
+      "title": "doubao-work 0.1.31: read a reply in one fiber pass and by delta, wake on the page's change",
+      "url": "https://github.com/magpie-community/plugins/pull/2744",
+      "draft": false,
+      "package": "@magpie-community/opencode-doubao-work-auth",
+      "packageDirectory": "doubao-work",
+      "titlePrefix": "doubao-work",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T07:54:22.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T07:05:08.000Z",
+      "labels": [],
+      "author": "WGwuzhi"
     },
     {
       "number": 2349,
@@ -13381,24 +13430,6 @@
       "author": "comxroy"
     },
     {
-      "number": 2139,
-      "title": "page-live-output 0.2.0: a wall of the conversations producing output right now, showing all of it",
-      "url": "https://github.com/magpie-community/plugins/pull/2139",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "page",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T11:03:12.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-07T04:57:50.000Z",
-      "labels": [],
-      "author": "Sam5440"
-    },
-    {
       "number": 2022,
       "title": "Update Company Guard to 0.4.14 with media handling, local name detection and Guardian checks",
       "url": "https://github.com/magpie-community/plugins/pull/2022",
@@ -13469,24 +13500,6 @@
       "createdAt": "2026-12-09T05:14:42.000Z",
       "labels": [],
       "author": "Lenin19171107"
-    },
-    {
-      "number": 2176,
-      "title": "Add Call Compact (轮次压缩) to the plugin market",
-      "url": "https://github.com/magpie-community/plugins/pull/2176",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-08T08:49:48.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-08T06:19:14.000Z",
-      "labels": [],
-      "author": "the-snowpear"
     },
     {
       "number": 2026,
@@ -14851,7 +14864,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-19T06:54:04.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-18T01:22:52.000Z",
       "labels": [],
       "author": "UserJTZhang"
