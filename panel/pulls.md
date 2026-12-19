@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-19T11:59:31.059Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-19T17:00:24.832Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **217**
-- Draft: **11**, ready: **206**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **217**
-- Comments: none **12**, light **156**, active **43**, hot **6**
-- Updated: 24h **5**, 7d **8**, 30d **194**, older **10**
+- Open pull requests: **220**
+- Draft: **11**, ready: **209**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **220**
+- Comments: none **13**, light **158**, active **43**, hot **6**
+- Updated: 24h **7**, 7d **9**, 30d **194**, older **10**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -264,6 +264,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 8 (active) | 2026-11-25T08:35:56.000Z | 30d | `@magpie-community/opencode-sap-aicore-auth` | [#1019 sap-aicore: improve Gemini and Codex support](https://github.com/magpie-community/plugins/pull/1019) |
 
+### Package: `@magpie-community/opencode-sensenova-auth`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 1 (light) | 2026-12-19T13:02:36.000Z | 24h | `@magpie-community/opencode-sensenova-auth` | [#2756 sensenova 0.3.5：保活浏览器登录会话、跟随实时模型目录，并补齐限流推荐配置](https://github.com/magpie-community/plugins/pull/2756) |
+
 ### Package: `@magpie-community/opencode-tabbit-auth`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -274,6 +280,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-19T16:30:04.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2766 trae 0.2.81: send the IDE's conversation_id with every chat request](https://github.com/magpie-community/plugins/pull/2766) |
 | P3 | ready | 0 (none) | 2026-11-18T13:28:51.000Z | older | `@magpie-community/opencode-trae-auth` | [#1331 trae 0.2.44: an enterprise account signs in on the enterprise console's authorization page (#1328)](https://github.com/magpie-community/plugins/pull/1331) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
@@ -505,7 +512,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 4 (active) | 2026-12-18T15:10:24.000Z | 24h | _unmapped_ (`agy`) | [#2702 agy-tui 0.1.92: bare-429 failRate wording, non-429 retry fallback, and opt-in poison breaker](https://github.com/magpie-community/plugins/pull/2702) |
+| P3 | ready | 4 (active) | 2026-12-18T15:10:24.000Z | 7d | _unmapped_ (`agy`) | [#2702 agy-tui 0.1.92: bare-429 failRate wording, non-429 retry fallback, and opt-in poison breaker](https://github.com/magpie-community/plugins/pull/2702) |
 | P3 | ready | 1 (light) | 2026-12-09T05:34:57.000Z | 30d | _unmapped_ (`agy`) | [#2229 agy-tui 0.1.46: a text or code file is typed in, and a file agy can't take or magpie could only name is told of, not refused (#2177)](https://github.com/magpie-community/plugins/pull/2229) |
 | P3 | ready | 1 (light) | 2026-12-03T16:22:28.000Z | 30d | _unmapped_ (`agy`) | [#1940 agy-tui 0.1.13: import Antigravity refresh tokens](https://github.com/magpie-community/plugins/pull/1940) |
 
@@ -793,6 +800,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-12-08T14:13:24.000Z | 30d | _unmapped_ (`skills`) | [#1351 skills: add aesthetics-os — an aesthetic operating system that refuses](https://github.com/magpie-community/plugins/pull/1351) |
+
+### Package: `unmapped:tagged`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 1 (light) | 2026-12-19T15:11:06.000Z | 24h | _unmapped_ (`tagged`) | [#2762 tagged: keep magpie.name on Discover cards](https://github.com/magpie-community/plugins/pull/2762) |
 
 ### Package: `unmapped:tdai`
 

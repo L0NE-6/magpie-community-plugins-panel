@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:31.059Z",
+  "generatedAt": "2026-12-19T17:00:24.832Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 656,
-    "pullCount": 217,
+    "issueCount": 659,
+    "pullCount": 220,
     "draftPullCount": 11,
-    "readyPullCount": 206,
+    "readyPullCount": 209,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 654
+        "P3": 657
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 217
+        "P3": 220
       }
     },
     "byComments": {
       "issues": {
         "none": 136,
-        "light": 406,
+        "light": 409,
         "active": 91,
         "hot": 23
       },
       "pulls": {
-        "none": 12,
-        "light": 156,
+        "none": 13,
+        "light": 158,
         "active": 43,
         "hot": 6
       }
@@ -42,20 +42,20 @@
     "byUpdated": {
       "issues": {
         "24h": 27,
-        "7d": 65,
-        "30d": 353,
+        "7d": 69,
+        "30d": 352,
         "older": 211
       },
       "pulls": {
-        "24h": 5,
-        "7d": 8,
+        "24h": 7,
+        "7d": 9,
         "30d": 194,
         "older": 10
       }
     },
     "byDraft": {
       "draft": 11,
-      "ready": 206
+      "ready": 209
     }
   },
   "issues": [
@@ -94,6 +94,74 @@
       "author": "tyh97"
     },
     {
+      "number": 2767,
+      "title": "关于豆包工作求更新CLI版本的需求",
+      "url": "https://github.com/magpie-community/plugins/issues/2767",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T16:44:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T16:44:46.000Z",
+      "labels": [],
+      "author": "bxwl5"
+    },
+    {
+      "number": 2765,
+      "title": "trae-cn: 429 频发（4008 配额 / 4011 速率）——附真实流水、并发观测与四条改进建议",
+      "url": "https://github.com/magpie-community/plugins/issues/2765",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T16:42:44.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T16:29:50.000Z",
+      "labels": [],
+      "author": "qqdaxia"
+    },
+    {
+      "number": 2763,
+      "title": "【需求】关于trae插件登录账户时，能否不要直接跳转浏览器？ 给一个登录链接即可。",
+      "url": "https://github.com/magpie-community/plugins/issues/2763",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T16:16:56.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T15:07:06.000Z",
+      "labels": [],
+      "author": "Meepo268"
+    },
+    {
+      "number": 2764,
+      "title": "loomy: no way to add/refresh the webSession cookie without redoing full sign-in",
+      "url": "https://github.com/magpie-community/plugins/issues/2764",
+      "package": "@magpie-community/opencode-loomy-auth",
+      "packageDirectory": "loomy",
+      "titlePrefix": "loomy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T15:12:27.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T15:12:27.000Z",
+      "labels": [],
+      "author": "ZJH100"
+    },
+    {
       "number": 2750,
       "title": "raccoon: Credits window source id drifts between window:script-0 and window:script-1 as Daily pool appears/disappears",
       "url": "https://github.com/magpie-community/plugins/issues/2750",
@@ -102,13 +170,81 @@
       "titlePrefix": "raccoon",
       "priority": "P3",
       "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-19T11:02:03.000Z",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T14:24:25.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-19T11:02:03.000Z",
       "labels": [],
       "author": "huzhw"
+    },
+    {
+      "number": 2753,
+      "title": "Feature Request: Add Vercel Token Pass (ai-gateway.vercel.sh) provider plugin",
+      "url": "https://github.com/magpie-community/plugins/issues/2753",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Feature Request",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T14:00:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T12:23:53.000Z",
+      "labels": [],
+      "author": "prnake"
+    },
+    {
+      "number": 2204,
+      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
+      "url": "https://github.com/magpie-community/plugins/issues/2204",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 11,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-19T13:27:01.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-08T22:16:36.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 1884,
+      "title": "codex: app-server killed and restarted 10 times in 24 min — \"magpie's model list was named for the Codex app after its app-server started\" never converges",
+      "url": "https://github.com/magpie-community/plugins/issues/1884",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "codex",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T12:59:45.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-02T15:42:41.000Z",
+      "labels": [],
+      "author": "AlanOpsLab"
+    },
+    {
+      "number": 2739,
+      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
+      "url": "https://github.com/magpie-community/plugins/issues/2739",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 6,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-19T12:31:44.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T04:45:14.000Z",
+      "labels": [],
+      "author": "urwff"
     },
     {
       "number": 2745,
@@ -126,23 +262,6 @@
       "createdAt": "2026-12-19T07:10:25.000Z",
       "labels": [],
       "author": "yangjieshao"
-    },
-    {
-      "number": 2739,
-      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
-      "url": "https://github.com/magpie-community/plugins/issues/2739",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 5,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-19T09:33:27.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T04:45:14.000Z",
-      "labels": [],
-      "author": "urwff"
     },
     {
       "number": 2749,
@@ -194,23 +313,6 @@
       "createdAt": "2026-12-19T05:27:14.000Z",
       "labels": [],
       "author": "Augustcode1"
-    },
-    {
-      "number": 2204,
-      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
-      "url": "https://github.com/magpie-community/plugins/issues/2204",
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 10,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-19T08:34:24.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-08T22:16:36.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 2738,
@@ -462,7 +564,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T16:59:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T03:22:57.000Z",
       "labels": [],
       "author": "emo172"
@@ -479,7 +581,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T16:43:51.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T15:15:42.000Z",
       "labels": [],
       "author": "17-qxm"
@@ -496,7 +598,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T14:23:53.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T13:11:29.000Z",
       "labels": [],
       "author": "miku3333"
@@ -513,7 +615,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T13:51:13.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T02:03:20.000Z",
       "labels": [],
       "author": "jjaychen1e"
@@ -530,7 +632,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T13:16:22.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-17T13:54:38.000Z",
       "labels": [],
       "author": "dghd7639-netizen"
@@ -547,7 +649,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T13:07:59.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T08:21:38.000Z",
       "labels": [],
       "author": "YingqinFu"
@@ -638,23 +740,6 @@
       "author": "AlanOpsLab"
     },
     {
-      "number": 2673,
-      "title": "安装失败：包声明了网关保留身份 qwenwork-enterprise，导致整包被回退",
-      "url": "https://github.com/magpie-community/plugins/issues/2673",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "安装失败",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-17T11:47:50.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-17T11:47:50.000Z",
-      "labels": [],
-      "author": "qihang518887"
-    },
-    {
       "number": 2669,
       "title": "[agy-cli] Missing from plugin discovery and public npm registry returns 404",
       "url": "https://github.com/magpie-community/plugins/issues/2669",
@@ -738,23 +823,6 @@
       "createdAt": "2026-12-13T15:54:13.000Z",
       "labels": [],
       "author": "yetone"
-    },
-    {
-      "number": 2622,
-      "title": "使用AStudio 账号被封禁",
-      "url": "https://github.com/magpie-community/plugins/issues/2622",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-17T00:51:25.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-16T08:43:11.000Z",
-      "labels": [],
-      "author": "PHLIH"
     },
     {
       "number": 2610,
@@ -3424,23 +3492,6 @@
       "createdAt": "2026-12-05T15:45:34.000Z",
       "labels": [],
       "author": "yetone"
-    },
-    {
-      "number": 1884,
-      "title": "codex: app-server killed and restarted 10 times in 24 min — \"magpie's model list was named for the Codex app after its app-server started\" never converges",
-      "url": "https://github.com/magpie-community/plugins/issues/1884",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "codex",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-05T14:27:53.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-02T15:42:41.000Z",
-      "labels": [],
-      "author": "AlanOpsLab"
     },
     {
       "number": 2077,
@@ -11984,7 +12035,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-18T15:10:24.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T09:37:51.000Z",
       "labels": [],
       "author": "ghostg00"
@@ -13410,6 +13461,42 @@
       "createdAt": "2026-11-12T14:48:01.000Z",
       "labels": [],
       "author": "orinsid"
+    },
+    {
+      "number": 2762,
+      "title": "tagged: keep magpie.name on Discover cards",
+      "url": "https://github.com/magpie-community/plugins/pull/2762",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "tagged",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T15:11:06.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T14:37:24.000Z",
+      "labels": [],
+      "author": "caigg188"
+    },
+    {
+      "number": 2756,
+      "title": "sensenova 0.3.5：保活浏览器登录会话、跟随实时模型目录，并补齐限流推荐配置",
+      "url": "https://github.com/magpie-community/plugins/pull/2756",
+      "draft": false,
+      "package": "@magpie-community/opencode-sensenova-auth",
+      "packageDirectory": "sensenova",
+      "titlePrefix": "sensenova",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T13:02:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T12:39:30.000Z",
+      "labels": [],
+      "author": "nonamelane"
     },
     {
       "number": 2650,
@@ -14922,6 +15009,24 @@
       "createdAt": "2026-10-23T13:29:11.000Z",
       "labels": [],
       "author": "hzy9738"
+    },
+    {
+      "number": 2766,
+      "title": "trae 0.2.81: send the IDE's conversation_id with every chat request",
+      "url": "https://github.com/magpie-community/plugins/pull/2766",
+      "draft": false,
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T16:30:04.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T16:30:04.000Z",
+      "labels": [],
+      "author": "qqdaxia"
     },
     {
       "number": 2153,
