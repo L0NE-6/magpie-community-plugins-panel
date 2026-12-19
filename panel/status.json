@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:00:24.832Z",
+  "generatedAt": "2026-12-19T21:14:39.971Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 659,
-    "pullCount": 220,
+    "issueCount": 664,
+    "pullCount": 221,
     "draftPullCount": 11,
-    "readyPullCount": 209,
+    "readyPullCount": 210,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 657
+        "P3": 662
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 220
+        "P3": 221
       }
     },
     "byComments": {
       "issues": {
-        "none": 136,
-        "light": 409,
+        "none": 138,
+        "light": 412,
         "active": 91,
         "hot": 23
       },
       "pulls": {
-        "none": 13,
+        "none": 14,
         "light": 158,
         "active": 43,
         "hot": 6
@@ -41,13 +41,13 @@
     },
     "byUpdated": {
       "issues": {
-        "24h": 27,
-        "7d": 69,
-        "30d": 352,
+        "24h": 28,
+        "7d": 72,
+        "30d": 353,
         "older": 211
       },
       "pulls": {
-        "24h": 7,
+        "24h": 8,
         "7d": 9,
         "30d": 194,
         "older": 10
@@ -55,7 +55,7 @@
     },
     "byDraft": {
       "draft": 11,
-      "ready": 209
+      "ready": 210
     }
   },
   "issues": [
@@ -94,21 +94,106 @@
       "author": "tyh97"
     },
     {
-      "number": 2767,
-      "title": "关于豆包工作求更新CLI版本的需求",
-      "url": "https://github.com/magpie-community/plugins/issues/2767",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
+      "number": 2774,
+      "title": "workbuddy: freewindow 'the ledger read for every account at once…' times out at 5.6s in a root bun test",
+      "url": "https://github.com/magpie-community/plugins/issues/2774",
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-19T16:44:46.000Z",
+      "updatedAt": "2026-12-19T20:31:40.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-19T16:44:46.000Z",
+      "createdAt": "2026-12-19T20:31:40.000Z",
       "labels": [],
-      "author": "bxwl5"
+      "author": "yetone"
+    },
+    {
+      "number": 2773,
+      "title": "colab: bootstrap.test spawns a pyenv shim with PATH holding no bash (4 reds)",
+      "url": "https://github.com/magpie-community/plugins/issues/2773",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "colab",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T20:30:56.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T20:30:56.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2772,
+      "title": "gemini-acp-opencode: install.test's 'no opencode on the machine' finds /opt/homebrew/bin/opencode",
+      "url": "https://github.com/magpie-community/plugins/issues/2772",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "gemini",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T20:30:54.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T20:30:54.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2771,
+      "title": "gemini-web: CDP sign-in's 20-minute wait outlasts magpie's 10-minute sign-in wait",
+      "url": "https://github.com/magpie-community/plugins/issues/2771",
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T20:27:15.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T20:27:15.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2769,
+      "title": "gemini-web: Windows sign-in fails with EBUSY reading DevToolsActivePort (portClient only retries ENOENT)",
+      "url": "https://github.com/magpie-community/plugins/issues/2769",
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T20:05:35.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T20:05:35.000Z",
+      "labels": [],
+      "author": "yylovehhy"
+    },
+    {
+      "number": 2768,
+      "title": "raccoon: upstream 400s on tools with empty parameters schema — DSH sends parameters:{} for no-arg tools",
+      "url": "https://github.com/magpie-community/plugins/issues/2768",
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T19:39:12.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T18:38:49.000Z",
+      "labels": [],
+      "author": "Augustcode1"
     },
     {
       "number": 2765,
@@ -119,13 +204,81 @@
       "titlePrefix": "trae",
       "priority": "P3",
       "prioritySource": "default",
-      "comments": 2,
+      "comments": 3,
       "commentBucket": "light",
-      "updatedAt": "2026-12-19T16:42:44.000Z",
+      "updatedAt": "2026-12-19T19:15:04.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-19T16:29:50.000Z",
       "labels": [],
       "author": "qqdaxia"
+    },
+    {
+      "number": 2767,
+      "title": "关于豆包工作求更新CLI版本的需求",
+      "url": "https://github.com/magpie-community/plugins/issues/2767",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T19:09:01.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T16:44:46.000Z",
+      "labels": [],
+      "author": "bxwl5"
+    },
+    {
+      "number": 2735,
+      "title": "workbuddy: China build 5.13.2 — check its check-in user agent, Accept-Language and version against its installer",
+      "url": "https://github.com/magpie-community/plugins/issues/2735",
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T18:34:11.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-18T21:12:20.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2738,
+      "title": "tools-skills: a search-and-read Skills MCP — skills.sh / GitHub (online) + the local Library, nothing written to disk",
+      "url": "https://github.com/magpie-community/plugins/issues/2738",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "tools",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-19T17:25:39.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T03:20:53.000Z",
+      "labels": [],
+      "author": "X-SCI-TECH"
+    },
+    {
+      "number": 2739,
+      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
+      "url": "https://github.com/magpie-community/plugins/issues/2739",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 7,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-19T17:01:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T04:45:14.000Z",
+      "labels": [],
+      "author": "urwff"
     },
     {
       "number": 2763,
@@ -230,23 +383,6 @@
       "author": "AlanOpsLab"
     },
     {
-      "number": 2739,
-      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
-      "url": "https://github.com/magpie-community/plugins/issues/2739",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 6,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-19T12:31:44.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T04:45:14.000Z",
-      "labels": [],
-      "author": "urwff"
-    },
-    {
       "number": 2745,
       "title": "AStudio 显示的是 accountId 而不是在录入阶段提示说的可选的用于展示的 uuid",
       "url": "https://github.com/magpie-community/plugins/issues/2745",
@@ -262,23 +398,6 @@
       "createdAt": "2026-12-19T07:10:25.000Z",
       "labels": [],
       "author": "yangjieshao"
-    },
-    {
-      "number": 2749,
-      "title": "trae: a working reply says kept; warp: a gql 401 never says expired",
-      "url": "https://github.com/magpie-community/plugins/issues/2749",
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-19T09:26:46.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T09:26:46.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 2670,
@@ -313,23 +432,6 @@
       "createdAt": "2026-12-19T05:27:14.000Z",
       "labels": [],
       "author": "Augustcode1"
-    },
-    {
-      "number": 2738,
-      "title": "tools-skills: a search-and-read Skills MCP — skills.sh / GitHub (online) + the local Library, nothing written to disk",
-      "url": "https://github.com/magpie-community/plugins/issues/2738",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "tools",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-19T08:18:44.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T03:20:53.000Z",
-      "labels": [],
-      "author": "X-SCI-TECH"
     },
     {
       "number": 2748,
@@ -468,23 +570,6 @@
       "author": "bibibiu-84"
     },
     {
-      "number": 2735,
-      "title": "workbuddy: China build 5.13.2 — check its check-in user agent, Accept-Language and version against its installer",
-      "url": "https://github.com/magpie-community/plugins/issues/2735",
-      "package": "@magpie-community/opencode-workbuddy-auth",
-      "packageDirectory": "workbuddy",
-      "titlePrefix": "workbuddy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-18T21:12:20.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-18T21:12:20.000Z",
-      "labels": [],
-      "author": "yetone"
-    },
-    {
       "number": 2732,
       "title": "workbuddy: WorkBuddy AI 5.12.5 — align client version, RPC UA (/v3/config, /v2/report), check-in UA, billing Accept-Language and report fields",
       "url": "https://github.com/magpie-community/plugins/issues/2732",
@@ -496,7 +581,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T21:12:04.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T18:45:30.000Z",
       "labels": [],
       "author": "Barrierml"
@@ -513,7 +598,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-18T20:51:32.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T07:19:38.000Z",
       "labels": [],
       "author": "xiangsam"
@@ -530,7 +615,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-18T17:45:34.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T17:45:34.000Z",
       "labels": [],
       "author": "yetone"
@@ -547,7 +632,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-18T17:43:30.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-02T12:56:45.000Z",
       "labels": [],
       "author": "qikairo7"
@@ -1720,7 +1805,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-12T17:54:04.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-07T22:48:49.000Z",
       "labels": [],
       "author": "herbhuang"
@@ -15011,22 +15096,40 @@
       "author": "hzy9738"
     },
     {
-      "number": 2766,
-      "title": "trae 0.2.81: send the IDE's conversation_id with every chat request",
-      "url": "https://github.com/magpie-community/plugins/pull/2766",
+      "number": 2775,
+      "title": "gemini-web 0.2.13: Workspace accounts sign in and answer through enterprise.gemini.google.com",
+      "url": "https://github.com/magpie-community/plugins/pull/2775",
       "draft": false,
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-19T16:30:04.000Z",
+      "updatedAt": "2026-12-19T21:09:52.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-19T16:30:04.000Z",
+      "createdAt": "2026-12-19T21:09:52.000Z",
       "labels": [],
-      "author": "qqdaxia"
+      "author": "yylovehhy"
+    },
+    {
+      "number": 2770,
+      "title": "gcp-ai 0.2.12: support an opt-in external credits bridge command",
+      "url": "https://github.com/magpie-community/plugins/pull/2770",
+      "draft": false,
+      "package": "@magpie-community/opencode-gcp-ai-auth",
+      "packageDirectory": "gcp-ai",
+      "titlePrefix": "gcp-ai",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-19T20:20:06.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T20:20:06.000Z",
+      "labels": [],
+      "author": "andrew05060414"
     },
     {
       "number": 2153,

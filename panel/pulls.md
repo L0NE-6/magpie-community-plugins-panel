@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-19T17:00:24.832Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-19T21:14:39.971Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **220**
-- Draft: **11**, ready: **209**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **220**
-- Comments: none **13**, light **158**, active **43**, hot **6**
-- Updated: 24h **7**, 7d **9**, 30d **194**, older **10**
+- Open pull requests: **221**
+- Draft: **11**, ready: **210**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **221**
+- Comments: none **14**, light **158**, active **43**, hot **6**
+- Updated: 24h **8**, 7d **9**, 30d **194**, older **10**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -213,6 +213,13 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-29T03:32:26.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1305 gcp-ai 0.2.6: read the credits table again, and a trial's balance is its welcome credit](https://github.com/magpie-community/plugins/pull/1305) |
 | P3 | ready | 1 (light) | 2026-11-28T03:48:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1413 gcp-ai 0.2.4: a second Google account is not filed under the first account's project (#1406)](https://github.com/magpie-community/plugins/pull/1413) |
 | P3 | ready | 1 (light) | 2026-11-27T13:37:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1424 gcp-ai 0.2.4: accept fractional JPY credits (#1423)](https://github.com/magpie-community/plugins/pull/1424) |
+| P3 | ready | 0 (none) | 2026-12-19T20:20:06.000Z | 24h | `@magpie-community/opencode-gcp-ai-auth` | [#2770 gcp-ai 0.2.12: support an opt-in external credits bridge command](https://github.com/magpie-community/plugins/pull/2770) |
+
+### Package: `@magpie-community/opencode-gemini-web-auth`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-19T21:09:52.000Z | 24h | `@magpie-community/opencode-gemini-web-auth` | [#2775 gemini-web 0.2.13: Workspace accounts sign in and answer through enterprise.gemini.google.com](https://github.com/magpie-community/plugins/pull/2775) |
 
 ### Package: `@magpie-community/opencode-inkstone-auth`
 
@@ -280,7 +287,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-19T16:30:04.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2766 trae 0.2.81: send the IDE's conversation_id with every chat request](https://github.com/magpie-community/plugins/pull/2766) |
 | P3 | ready | 0 (none) | 2026-11-18T13:28:51.000Z | older | `@magpie-community/opencode-trae-auth` | [#1331 trae 0.2.44: an enterprise account signs in on the enterprise console's authorization page (#1328)](https://github.com/magpie-community/plugins/pull/1331) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
