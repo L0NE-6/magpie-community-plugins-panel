@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-19T21:14:39.971Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-20T04:55:58.651Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **221**
-- Draft: **11**, ready: **210**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **221**
-- Comments: none **14**, light **158**, active **43**, hot **6**
-- Updated: 24h **8**, 7d **9**, 30d **194**, older **10**
+- Open pull requests: **220**
+- Draft: **11**, ready: **209**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **220**
+- Comments: none **15**, light **156**, active **44**, hot **5**
+- Updated: 24h **7**, 7d **9**, 30d **192**, older **12**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -204,7 +204,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-11-20T04:40:15.000Z | 30d | `@magpie-community/opencode-factory-auth` | [#1382 factory 0.1.54: add recent Droid models and clarify plugin options](https://github.com/magpie-community/plugins/pull/1382) |
+| P3 | ready | 0 (none) | 2026-11-20T04:40:15.000Z | older | `@magpie-community/opencode-factory-auth` | [#1382 factory 0.1.54: add recent Droid models and clarify plugin options](https://github.com/magpie-community/plugins/pull/1382) |
 
 ### Package: `@magpie-community/opencode-gcp-ai-auth`
 
@@ -213,13 +213,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-29T03:32:26.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1305 gcp-ai 0.2.6: read the credits table again, and a trial's balance is its welcome credit](https://github.com/magpie-community/plugins/pull/1305) |
 | P3 | ready | 1 (light) | 2026-11-28T03:48:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1413 gcp-ai 0.2.4: a second Google account is not filed under the first account's project (#1406)](https://github.com/magpie-community/plugins/pull/1413) |
 | P3 | ready | 1 (light) | 2026-11-27T13:37:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1424 gcp-ai 0.2.4: accept fractional JPY credits (#1423)](https://github.com/magpie-community/plugins/pull/1424) |
-| P3 | ready | 0 (none) | 2026-12-19T20:20:06.000Z | 24h | `@magpie-community/opencode-gcp-ai-auth` | [#2770 gcp-ai 0.2.12: support an opt-in external credits bridge command](https://github.com/magpie-community/plugins/pull/2770) |
 
 ### Package: `@magpie-community/opencode-gemini-web-auth`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-19T21:09:52.000Z | 24h | `@magpie-community/opencode-gemini-web-auth` | [#2775 gemini-web 0.2.13: Workspace accounts sign in and answer through enterprise.gemini.google.com](https://github.com/magpie-community/plugins/pull/2775) |
+| P3 | ready | 8 (active) | 2026-12-20T00:20:51.000Z | 24h | `@magpie-community/opencode-gemini-web-auth` | [#2775 gemini-web 0.2.13: Workspace accounts sign in and answer through enterprise.gemini.google.com](https://github.com/magpie-community/plugins/pull/2775) |
 
 ### Package: `@magpie-community/opencode-inkstone-auth`
 
@@ -231,7 +230,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-11-20T02:48:24.000Z | 30d | `@magpie-community/opencode-kimi-work-auth` | [#1378 kimi-work 0.1.18: import desktop credentials from a file](https://github.com/magpie-community/plugins/pull/1378) |
+| P3 | ready | 0 (none) | 2026-11-20T02:48:24.000Z | older | `@magpie-community/opencode-kimi-work-auth` | [#1378 kimi-work 0.1.18: import desktop credentials from a file](https://github.com/magpie-community/plugins/pull/1378) |
 
 ### Package: `@magpie-community/opencode-kiro-auth`
 
@@ -275,7 +274,8 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-19T13:02:36.000Z | 24h | `@magpie-community/opencode-sensenova-auth` | [#2756 sensenova 0.3.5：保活浏览器登录会话、跟随实时模型目录，并补齐限流推荐配置](https://github.com/magpie-community/plugins/pull/2756) |
+| P3 | ready | 0 (none) | 2026-12-20T04:41:39.000Z | 24h | `@magpie-community/opencode-sensenova-auth` | [#2782 sensenova 0.3.5：跟随实时模型目录，纯图片模型不报推理，并补限流文档](https://github.com/magpie-community/plugins/pull/2782) |
+| P3 | ready | 0 (none) | 2026-12-20T04:41:36.000Z | 24h | `@magpie-community/opencode-sensenova-auth` | [#2781 sensenova：保活浏览器登录会话，本地续期先试 refresh_token 再无头恢复](https://github.com/magpie-community/plugins/pull/2781) |
 
 ### Package: `@magpie-community/opencode-tabbit-auth`
 
@@ -297,6 +297,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 9 (active) | 2026-11-28T02:42:06.000Z | 30d | `@magpie-community/opencode-zcode-auth` | [#545 zcode 0.1.40: freeFirst's refusals show on the card, and a blocked address rests the whole gift](https://github.com/magpie-community/plugins/pull/545) |
 | P3 | ready | 4 (active) | 2026-11-17T09:27:09.000Z | older | `@magpie-community/opencode-zcode-auth` | [#1116 zcode 0.1.62: ZCode 3.18's vault-encrypted credentials read like the older ones](https://github.com/magpie-community/plugins/pull/1116) |
 | P3 | ready | 3 (light) | 2026-11-27T17:52:20.000Z | 30d | `@magpie-community/opencode-zcode-auth` | [#956 zcode 0.1.59: the Start Plan's texts are ZCode 3.18.0's](https://github.com/magpie-community/plugins/pull/956) |
+| P3 | ready | 0 (none) | 2026-12-20T04:51:02.000Z | 24h | `@magpie-community/opencode-zcode-auth` | [#2783 zcode 0.1.87: a client's opening identity sentence goes out as a generic opener](https://github.com/magpie-community/plugins/pull/2783) |
 
 ### Package: `@magpie-community/opencode-zen-free-auth`
 
@@ -374,12 +375,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-11-27T18:47:20.000Z | 30d | _unmapped_ (`Add Exit IPs page for per`) | [#1271 Add Exit IPs page for per-account proxy bindings](https://github.com/magpie-community/plugins/pull/1271) |
-
-### Package: `unmapped:Add Hindsight Memory gateway hook`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 12 (hot) | 2026-12-19T06:26:00.000Z | 24h | _unmapped_ (`Add Hindsight Memory gateway hook`) | [#876 Add Hindsight Memory gateway hook / 新增 Hindsight Memory 网关记忆插件](https://github.com/magpie-community/plugins/pull/876) |
 
 ### Package: `unmapped:Add Index Translate`
 
@@ -806,12 +801,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-12-08T14:13:24.000Z | 30d | _unmapped_ (`skills`) | [#1351 skills: add aesthetics-os — an aesthetic operating system that refuses](https://github.com/magpie-community/plugins/pull/1351) |
-
-### Package: `unmapped:tagged`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-19T15:11:06.000Z | 24h | _unmapped_ (`tagged`) | [#2762 tagged: keep magpie.name on Discover cards](https://github.com/magpie-community/plugins/pull/2762) |
 
 ### Package: `unmapped:tdai`
 
