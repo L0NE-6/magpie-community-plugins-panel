@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-20T12:09:26.754Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-20T17:18:24.939Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **216**
-- Draft: **11**, ready: **205**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **216**
-- Comments: none **12**, light **156**, active **43**, hot **5**
-- Updated: 24h **1**, 7d **11**, 30d **192**, older **12**
+- Open pull requests: **215**
+- Draft: **11**, ready: **204**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **215**
+- Comments: none **11**, light **156**, active **43**, hot **5**
+- Updated: 24h **1**, 7d **10**, 30d **192**, older **12**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -330,7 +330,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 7 (active) | 2026-12-13T13:44:20.000Z | 7d | _unmapped_ | [#1087 List Claude Chinese page plugin](https://github.com/magpie-community/plugins/pull/1087) |
+| P3 | ready | 7 (active) | 2026-12-13T13:44:20.000Z | 30d | _unmapped_ | [#1087 List Claude Chinese page plugin](https://github.com/magpie-community/plugins/pull/1087) |
 | P3 | ready | 5 (active) | 2026-12-01T14:19:11.000Z | 30d | _unmapped_ | [#1184 List the LoongPass desktop companion plugin](https://github.com/magpie-community/plugins/pull/1184) |
 | P3 | ready | 4 (active) | 2026-12-17T04:22:29.000Z | 7d | _unmapped_ | [#1130 Add OpenCode Console and Go browser account providers](https://github.com/magpie-community/plugins/pull/1130) |
 | P3 | ready | 4 (active) | 2026-11-28T11:48:40.000Z | 30d | _unmapped_ | [#111 List Gemini Web provider plugin](https://github.com/magpie-community/plugins/pull/111) |
@@ -366,12 +366,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 5 (active) | 2026-11-28T11:53:19.000Z | 30d | _unmapped_ (`Add Index Translate`) | [#73 Add Index Translate: Bilibili's free translation model](https://github.com/magpie-community/plugins/pull/73) |
-
-### Package: `unmapped:Add Light Decision MCP (light`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 2 (light) | 2026-12-10T10:12:46.000Z | 30d | _unmapped_ (`Add Light Decision MCP (light`) | [#1383 Add Light Decision MCP (light-decision-mcp) to registry](https://github.com/magpie-community/plugins/pull/1383) |
 
 ### Package: `unmapped:Add Magpie`
 
@@ -608,6 +602,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 2 (light) | 2026-12-20T17:07:15.000Z | 24h | _unmapped_ (`feat(catpaw)`) | [#2802 feat(catpaw): opt-in native toolConfigs/tool_use transport (#2794)](https://github.com/magpie-community/plugins/pull/2802) |
 | P3 | ready | 2 (light) | 2026-11-27T19:25:01.000Z | 30d | _unmapped_ (`feat(catpaw)`) | [#1129 feat(catpaw): add a provider icon (PNG + three magpie icon hooks)](https://github.com/magpie-community/plugins/pull/1129) |
 
 ### Package: `unmapped:feat(cursor)`
@@ -657,12 +652,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-27T17:42:43.000Z | 30d | _unmapped_ (`fix(agy`) | [#1441 fix(agy-cli): fall back to default token file on macOS when Keychain item is missing](https://github.com/magpie-community/plugins/pull/1441) |
 | P3 | ready | 0 (none) | 2026-11-17T02:37:36.000Z | older | _unmapped_ (`fix(agy`) | [#1244 fix(agy-cli): intercept pseudo-tool text hallucinated by models and fail the turn (#1242)](https://github.com/magpie-community/plugins/pull/1244) |
 | P3 | ready | 0 (none) | 2026-11-17T01:52:09.000Z | older | _unmapped_ (`fix(agy`) | [#1238 fix(agy-cli): reflect omitted replay history in final Anthropic usage](https://github.com/magpie-community/plugins/pull/1238) |
-
-### Package: `unmapped:fix(catpaw)`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-20T10:57:46.000Z | 24h | _unmapped_ (`fix(catpaw)`) | [#2795 fix(catpaw): bound oversized prompts under the upstream body limit](https://github.com/magpie-community/plugins/pull/2795) |
 
 ### Package: `unmapped:fix(cursor)`
 
