@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T04:55:58.651Z",
+  "generatedAt": "2026-12-20T12:09:26.754Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 662,
-    "pullCount": 220,
+    "issueCount": 669,
+    "pullCount": 216,
     "draftPullCount": 11,
-    "readyPullCount": 209,
+    "readyPullCount": 205,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 660
+        "P3": 667
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 220
+        "P3": 216
       }
     },
     "byComments": {
       "issues": {
-        "none": 133,
-        "light": 413,
-        "active": 93,
+        "none": 137,
+        "light": 415,
+        "active": 94,
         "hot": 23
       },
       "pulls": {
-        "none": 15,
+        "none": 12,
         "light": 156,
-        "active": 44,
+        "active": 43,
         "hot": 5
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 25,
-        "7d": 74,
-        "30d": 350,
-        "older": 213
+        "24h": 27,
+        "7d": 73,
+        "30d": 355,
+        "older": 214
       },
       "pulls": {
-        "24h": 7,
-        "7d": 9,
+        "24h": 1,
+        "7d": 11,
         "30d": 192,
         "older": 12
       }
     },
     "byDraft": {
       "draft": 11,
-      "ready": 209
+      "ready": 205
     }
   },
   "issues": [
@@ -92,6 +92,176 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 2727,
+      "title": "registry.json lists only packages/ now: tag your repository magpie-plugin to stay on the Plugins page",
+      "url": "https://github.com/magpie-community/plugins/issues/2727",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "registry.json lists only packages",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 14,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-20T11:49:16.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-18T16:24:06.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2763,
+      "title": "【需求】关于trae插件登录账户时，能否不要直接跳转浏览器？ 给一个登录链接即可。",
+      "url": "https://github.com/magpie-community/plugins/issues/2763",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-20T10:04:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T15:07:06.000Z",
+      "labels": [],
+      "author": "Meepo268"
+    },
+    {
+      "number": 2792,
+      "title": "raccoon: free model (billing_effective_multiplier=0) still rejected with 积分余额不足 [1000007]",
+      "url": "https://github.com/magpie-community/plugins/issues/2792",
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-20T09:33:58.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T09:08:27.000Z",
+      "labels": [],
+      "author": "Augustcode1"
+    },
+    {
+      "number": 2791,
+      "title": "gcp-ai: the Test button in the GCP AI plugin cannot test Gemini models",
+      "url": "https://github.com/magpie-community/plugins/issues/2791",
+      "package": "@magpie-community/opencode-gcp-ai-auth",
+      "packageDirectory": "gcp-ai",
+      "titlePrefix": "gcp-ai",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-20T09:33:48.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T09:05:25.000Z",
+      "labels": [],
+      "author": "Yaka88"
+    },
+    {
+      "number": 2794,
+      "title": "CatPaw: optional native toolConfigs/tool_use transport for tool calls?",
+      "url": "https://github.com/magpie-community/plugins/issues/2794",
+      "package": "@magpie-community/opencode-catpaw-auth",
+      "packageDirectory": "catpaw",
+      "titlePrefix": "CatPaw",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-20T09:26:06.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T09:26:06.000Z",
+      "labels": [],
+      "author": "Lux12138"
+    },
+    {
+      "number": 2790,
+      "title": "doubao-work: a text-form tool call written almost right (a bracket off, a call tag, an invalid escape) goes to the agent as text",
+      "url": "https://github.com/magpie-community/plugins/issues/2790",
+      "package": "@magpie-community/opencode-doubao-work-auth",
+      "packageDirectory": "doubao-work",
+      "titlePrefix": "doubao-work",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-20T07:24:38.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T07:24:38.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2789,
+      "title": "gemini-web: a text-form tool call written almost right (a bracket off, a call tag, an invalid escape) goes to the agent as text",
+      "url": "https://github.com/magpie-community/plugins/issues/2789",
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-20T07:24:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T07:24:36.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2788,
+      "title": "orcaterm: a text-form tool call written almost right (a bracket off, a call tag, an invalid escape) goes to the agent as text",
+      "url": "https://github.com/magpie-community/plugins/issues/2788",
+      "package": "@magpie-community/opencode-orcaterm-auth",
+      "packageDirectory": "orcaterm",
+      "titlePrefix": "orcaterm",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-20T07:24:34.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T07:24:34.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2784,
+      "title": "deveco: auto-retry on the 50 req/min rate limit instead of failing the turn",
+      "url": "https://github.com/magpie-community/plugins/issues/2784",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "deveco",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 4,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-20T06:53:49.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T05:02:00.000Z",
+      "labels": [],
+      "author": "Augustcode1"
+    },
+    {
+      "number": 2156,
+      "title": "WorkBuddy这两天频繁掉线，是只有我有，还是大家都有？",
+      "url": "https://github.com/magpie-community/plugins/issues/2156",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 32,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-20T05:23:17.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-07T14:11:58.000Z",
+      "labels": [],
+      "author": "qq984979834"
     },
     {
       "number": 2780,
@@ -332,23 +502,6 @@
       "author": "bxwl5"
     },
     {
-      "number": 2763,
-      "title": "【需求】关于trae插件登录账户时，能否不要直接跳转浏览器？ 给一个登录链接即可。",
-      "url": "https://github.com/magpie-community/plugins/issues/2763",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-19T16:16:56.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T15:07:06.000Z",
-      "labels": [],
-      "author": "Meepo268"
-    },
-    {
       "number": 2753,
       "title": "Feature Request: Add Vercel Token Pass (ai-gateway.vercel.sh) provider plugin",
       "url": "https://github.com/magpie-community/plugins/issues/2753",
@@ -411,7 +564,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T10:40:27.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T07:10:25.000Z",
       "labels": [],
       "author": "yangjieshao"
@@ -428,7 +581,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T08:51:46.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-17T10:09:39.000Z",
       "labels": [],
       "author": "Augustcode1"
@@ -445,7 +598,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T08:51:44.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T05:27:14.000Z",
       "labels": [],
       "author": "Augustcode1"
@@ -462,7 +615,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-19T08:18:38.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T08:18:38.000Z",
       "labels": [],
       "author": "yetone"
@@ -479,25 +632,8 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T08:11:37.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T07:49:46.000Z",
-      "labels": [],
-      "author": "yetone"
-    },
-    {
-      "number": 2727,
-      "title": "registry.json lists only packages/ now: tag your repository magpie-plugin to stay on the Plugins page",
-      "url": "https://github.com/magpie-community/plugins/issues/2727",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "registry.json lists only packages",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 12,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-19T06:24:38.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-18T16:24:06.000Z",
       "labels": [],
       "author": "yetone"
     },
@@ -513,7 +649,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-19T05:19:14.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T10:44:01.000Z",
       "labels": [],
       "author": "wowbbs"
@@ -1044,23 +1180,6 @@
       "createdAt": "2026-12-15T18:06:35.000Z",
       "labels": [],
       "author": "cybergy0162"
-    },
-    {
-      "number": 2156,
-      "title": "WorkBuddy这两天频繁掉线，是只有我有，还是大家都有？",
-      "url": "https://github.com/magpie-community/plugins/issues/2156",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 31,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-15T17:52:03.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-07T14:11:58.000Z",
-      "labels": [],
-      "author": "qq984979834"
     },
     {
       "number": 2591,
@@ -1686,7 +1805,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T12:08:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-11T13:06:08.000Z",
       "labels": [],
       "author": "yetone"
@@ -1703,7 +1822,7 @@
       "comments": 7,
       "commentBucket": "active",
       "updatedAt": "2026-12-13T11:23:20.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-11T01:52:00.000Z",
       "labels": [],
       "author": "h2obelow0oc"
@@ -1720,7 +1839,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T10:57:04.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T09:30:59.000Z",
       "labels": [],
       "author": "yetone"
@@ -1737,7 +1856,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T10:06:02.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T20:37:15.000Z",
       "labels": [],
       "author": "onezion12344"
@@ -1754,7 +1873,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T10:04:00.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-02T01:41:07.000Z",
       "labels": [],
       "author": "yetone"
@@ -1771,7 +1890,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T10:01:15.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T17:53:17.000Z",
       "labels": [],
       "author": "ztxtech"
@@ -7687,7 +7806,7 @@
       "comments": 11,
       "commentBucket": "hot",
       "updatedAt": "2026-11-20T05:32:20.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-02T11:28:15.000Z",
       "labels": [],
       "author": "pedestrianz"
@@ -11510,7 +11629,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-19T10:42:09.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T06:37:39.000Z",
       "labels": [],
       "author": "ClickPM"
@@ -11658,24 +11777,6 @@
       "createdAt": "2026-11-11T13:28:02.000Z",
       "labels": [],
       "author": "InvisibleGuardian007"
-    },
-    {
-      "number": 2775,
-      "title": "gemini-web 0.2.13: Workspace accounts sign in and answer through enterprise.gemini.google.com",
-      "url": "https://github.com/magpie-community/plugins/pull/2775",
-      "draft": false,
-      "package": "@magpie-community/opencode-gemini-web-auth",
-      "packageDirectory": "gemini-web",
-      "titlePrefix": "gemini-web",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 8,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-20T00:20:51.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-19T21:09:52.000Z",
-      "labels": [],
-      "author": "yylovehhy"
     },
     {
       "number": 1432,
@@ -12770,7 +12871,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T09:28:47.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T13:30:40.000Z",
       "labels": [],
       "author": "facron2004"
@@ -12788,7 +12889,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T07:54:22.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T07:05:08.000Z",
       "labels": [],
       "author": "WGwuzhi"
@@ -13562,7 +13663,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-13T10:08:07.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T07:59:37.000Z",
       "labels": [],
       "author": "cyancity"
@@ -15026,76 +15127,22 @@
       "author": "hzy9738"
     },
     {
-      "number": 2783,
-      "title": "zcode 0.1.87: a client's opening identity sentence goes out as a generic opener",
-      "url": "https://github.com/magpie-community/plugins/pull/2783",
+      "number": 2795,
+      "title": "fix(catpaw): bound oversized prompts under the upstream body limit",
+      "url": "https://github.com/magpie-community/plugins/pull/2795",
       "draft": false,
-      "package": "@magpie-community/opencode-zcode-auth",
-      "packageDirectory": "zcode",
-      "titlePrefix": "zcode",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "fix(catpaw)",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-20T04:51:02.000Z",
+      "updatedAt": "2026-12-20T10:57:46.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-20T04:51:02.000Z",
+      "createdAt": "2026-12-20T10:57:46.000Z",
       "labels": [],
-      "author": "anton1615"
-    },
-    {
-      "number": 2782,
-      "title": "sensenova 0.3.5：跟随实时模型目录，纯图片模型不报推理，并补限流文档",
-      "url": "https://github.com/magpie-community/plugins/pull/2782",
-      "draft": false,
-      "package": "@magpie-community/opencode-sensenova-auth",
-      "packageDirectory": "sensenova",
-      "titlePrefix": "sensenova",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-20T04:41:39.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-20T04:41:39.000Z",
-      "labels": [],
-      "author": "nonamelane"
-    },
-    {
-      "number": 2781,
-      "title": "sensenova：保活浏览器登录会话，本地续期先试 refresh_token 再无头恢复",
-      "url": "https://github.com/magpie-community/plugins/pull/2781",
-      "draft": false,
-      "package": "@magpie-community/opencode-sensenova-auth",
-      "packageDirectory": "sensenova",
-      "titlePrefix": "sensenova",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-20T04:41:36.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-20T04:41:36.000Z",
-      "labels": [],
-      "author": "nonamelane"
-    },
-    {
-      "number": 2153,
-      "title": "catpaw 0.2.10: a tool call written in broken JSON still reaches the agent as a call",
-      "url": "https://github.com/magpie-community/plugins/pull/2153",
-      "draft": false,
-      "package": "@magpie-community/opencode-catpaw-auth",
-      "packageDirectory": "catpaw",
-      "titlePrefix": "catpaw",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-07T14:05:47.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-07T12:52:51.000Z",
-      "labels": [],
-      "author": "AaronWong1999"
+      "author": "Lux12138"
     },
     {
       "number": 2138,
