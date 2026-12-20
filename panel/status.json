@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:18:24.939Z",
+  "generatedAt": "2026-12-20T21:34:14.541Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 669,
-    "pullCount": 215,
+    "issueCount": 668,
+    "pullCount": 214,
     "draftPullCount": 11,
-    "readyPullCount": 204,
+    "readyPullCount": 203,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 667
+        "P3": 666
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 215
+        "P3": 214
       }
     },
     "byComments": {
       "issues": {
         "none": 136,
-        "light": 416,
+        "light": 415,
         "active": 94,
         "hot": 23
       },
       "pulls": {
         "none": 11,
-        "light": 156,
+        "light": 155,
         "active": 43,
         "hot": 5
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 27,
-        "7d": 63,
-        "30d": 362,
-        "older": 217
+        "24h": 20,
+        "7d": 68,
+        "30d": 361,
+        "older": 219
       },
       "pulls": {
-        "24h": 1,
+        "24h": 0,
         "7d": 10,
         "30d": 192,
         "older": 12
@@ -55,7 +55,7 @@
     },
     "byDraft": {
       "draft": 11,
-      "ready": 204
+      "ready": 203
     }
   },
   "issues": [
@@ -126,23 +126,6 @@
       "createdAt": "2026-12-20T14:46:01.000Z",
       "labels": [],
       "author": "lwj19959632901-alt"
-    },
-    {
-      "number": 2794,
-      "title": "CatPaw: optional native toolConfigs/tool_use transport for tool calls?",
-      "url": "https://github.com/magpie-community/plugins/issues/2794",
-      "package": "@magpie-community/opencode-catpaw-auth",
-      "packageDirectory": "catpaw",
-      "titlePrefix": "CatPaw",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-20T15:35:31.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-20T09:26:06.000Z",
-      "labels": [],
-      "author": "Lux12138"
     },
     {
       "number": 2496,
@@ -462,7 +445,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T21:33:21.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T15:12:27.000Z",
       "labels": [],
       "author": "ZJH100"
@@ -479,7 +462,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T21:33:05.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T20:05:35.000Z",
       "labels": [],
       "author": "yylovehhy"
@@ -496,7 +479,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-19T21:32:22.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T16:29:50.000Z",
       "labels": [],
       "author": "qqdaxia"
@@ -513,7 +496,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-19T20:27:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T20:27:15.000Z",
       "labels": [],
       "author": "yetone"
@@ -530,7 +513,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T19:39:12.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T18:38:49.000Z",
       "labels": [],
       "author": "Augustcode1"
@@ -547,7 +530,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-19T19:09:01.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-19T16:44:46.000Z",
       "labels": [],
       "author": "bxwl5"
@@ -1618,7 +1601,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-13T19:25:15.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T19:25:15.000Z",
       "labels": [],
       "author": "yetone"
@@ -7721,7 +7704,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-20T18:08:54.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-20T17:51:07.000Z",
       "labels": [],
       "author": "1119738829"
@@ -7738,7 +7721,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-20T17:42:36.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-14T15:39:26.000Z",
       "labels": [],
       "author": "gcq909893267"
@@ -12857,24 +12840,6 @@
       "createdAt": "2026-11-13T02:45:09.000Z",
       "labels": [],
       "author": "hubo1989"
-    },
-    {
-      "number": 2802,
-      "title": "feat(catpaw): opt-in native toolConfigs/tool_use transport (#2794)",
-      "url": "https://github.com/magpie-community/plugins/pull/2802",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "feat(catpaw)",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-20T17:07:15.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-20T16:36:42.000Z",
-      "labels": [],
-      "author": "Lux12138"
     },
     {
       "number": 2718,

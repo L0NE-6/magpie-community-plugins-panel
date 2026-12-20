@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-20T17:18:24.939Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-20T21:34:14.541Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **215**
-- Draft: **11**, ready: **204**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **215**
-- Comments: none **11**, light **156**, active **43**, hot **5**
-- Updated: 24h **1**, 7d **10**, 30d **192**, older **12**
+- Open pull requests: **214**
+- Draft: **11**, ready: **203**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **214**
+- Comments: none **11**, light **155**, active **43**, hot **5**
+- Updated: 24h **0**, 7d **10**, 30d **192**, older **12**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -602,7 +602,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 2 (light) | 2026-12-20T17:07:15.000Z | 24h | _unmapped_ (`feat(catpaw)`) | [#2802 feat(catpaw): opt-in native toolConfigs/tool_use transport (#2794)](https://github.com/magpie-community/plugins/pull/2802) |
 | P3 | ready | 2 (light) | 2026-11-27T19:25:01.000Z | 30d | _unmapped_ (`feat(catpaw)`) | [#1129 feat(catpaw): add a provider icon (PNG + three magpie icon hooks)](https://github.com/magpie-community/plugins/pull/1129) |
 
 ### Package: `unmapped:feat(cursor)`
