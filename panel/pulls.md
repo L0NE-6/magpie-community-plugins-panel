@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-20T21:34:14.541Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-21T05:34:44.546Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **214**
-- Draft: **11**, ready: **203**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **214**
-- Comments: none **11**, light **155**, active **43**, hot **5**
-- Updated: 24h **0**, 7d **10**, 30d **192**, older **12**
+- Open pull requests: **217**
+- Draft: **10**, ready: **207**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **217**
+- Comments: none **14**, light **155**, active **43**, hot **5**
+- Updated: 24h **4**, 7d **8**, 30d **192**, older **13**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -47,12 +47,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | draft | 4 (active) | 2026-11-27T20:05:12.000Z | 30d | _unmapped_ (`feat`) | [#338 feat: add Codex reset news page (pending page networking)](https://github.com/magpie-community/plugins/pull/338) |
 | P3 | draft | 2 (light) | 2026-11-28T11:46:27.000Z | 30d | _unmapped_ (`feat`) | [#127 feat: add AstraFlow (UCloud ModelVerse) provider](https://github.com/magpie-community/plugins/pull/127) |
 
-### Package: `unmapped:feat(page`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | draft | 0 (none) | 2026-12-19T10:42:09.000Z | 7d | _unmapped_ (`feat(page`) | [#2743 feat(page-tools): gemini-api (CLI v0.8.0) with Magpie Google key sharing and per-tool toggles](https://github.com/magpie-community/plugins/pull/2743) |
-
 ### Package: `unmapped:feat(page)`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -90,7 +84,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-11-21T00:14:17.000Z | 30d | `@magpie-community/gateway-agentcompass` | [#1422 agentcompass 0.4.0: route on AgentCompass v0.7.3 (a named model is obeyed as written, a name reads the row its provider serves)](https://github.com/magpie-community/plugins/pull/1422) |
+| P3 | ready | 0 (none) | 2026-11-21T00:14:17.000Z | older | `@magpie-community/gateway-agentcompass` | [#1422 agentcompass 0.4.0: route on AgentCompass v0.7.3 (a named model is obeyed as written, a name reads the row its provider serves)](https://github.com/magpie-community/plugins/pull/1422) |
 
 ### Package: `@magpie-community/gateway-notify`
 
@@ -162,6 +156,10 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-12-12T01:49:32.000Z | 30d | `@magpie-community/opencode-catpaw-auth` | [#2349 catpaw: report the credit balance as a balance window, not 100% remaining](https://github.com/magpie-community/plugins/pull/2349) |
 | P3 | ready | 1 (light) | 2026-12-06T17:17:38.000Z | 30d | `@magpie-community/opencode-catpaw-auth` | [#2026 catpaw: support image input (upload to S3, attach to the turn message)](https://github.com/magpie-community/plugins/pull/2026) |
+| P3 | ready | 0 (none) | 2026-12-21T05:24:36.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2815 catpaw 0.2.17: official context tiers, resume-data recovery, and queued continuation](https://github.com/magpie-community/plugins/pull/2815) |
+| P3 | ready | 0 (none) | 2026-12-21T05:24:07.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2814 catpaw 0.2.16: single-writer persistence lease and native state safety](https://github.com/magpie-community/plugins/pull/2814) |
+| P3 | ready | 0 (none) | 2026-12-21T05:23:18.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2813 catpaw 0.2.15: harden continuation, summary edges, and inline image budgeting](https://github.com/magpie-community/plugins/pull/2813) |
+| P3 | ready | 0 (none) | 2026-12-21T05:21:53.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2812 catpaw 0.2.14: stateful native continuation with summary_stream and session persistence](https://github.com/magpie-community/plugins/pull/2812) |
 
 ### Package: `@magpie-community/opencode-cloudflare-workers-ai-auth`
 
@@ -737,7 +735,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 20 (hot) | 2026-12-14T02:04:10.000Z | 7d | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
+| P3 | ready | 20 (hot) | 2026-12-14T02:04:10.000Z | 30d | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
 | P3 | ready | 2 (light) | 2026-11-27T18:50:43.000Z | 30d | _unmapped_ (`page`) | [#1167 page-token-receipt 0.1.0: your usage printed by a paper-receipt printer (page)](https://github.com/magpie-community/plugins/pull/1167) |
 | P3 | ready | 0 (none) | 2026-12-02T18:41:19.000Z | 30d | _unmapped_ (`page`) | [#1852 page-cache-ttl 0.1.0: prompt-cache retention for every provider, with an opt-in keepalive](https://github.com/magpie-community/plugins/pull/1852) |
 
