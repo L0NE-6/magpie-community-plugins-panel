@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-21T05:34:44.546Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-21T15:10:37.380Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
 - Open pull requests: **217**
 - Draft: **10**, ready: **207**
 - Priority: P0 **0**, P1 **0**, P2 **0**, P3 **217**
-- Comments: none **14**, light **155**, active **43**, hot **5**
-- Updated: 24h **4**, 7d **8**, 30d **192**, older **13**
+- Comments: none **14**, light **154**, active **44**, hot **5**
+- Updated: 24h **7**, 7d **8**, 30d **188**, older **14**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -105,7 +105,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 4 (active) | 2026-11-27T13:06:20.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1418 agy-cli 0.1.110: a standalone upstream status line is its HTTP error, not assistant text (#1416)](https://github.com/magpie-community/plugins/pull/1418) |
 | P3 | ready | 3 (light) | 2026-11-28T03:50:26.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1394 agy-cli 0.1.113: preserve ACP sessions and support long MCP tool names](https://github.com/magpie-community/plugins/pull/1394) |
 | P3 | ready | 2 (light) | 2026-11-27T11:29:47.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1389 agy-cli 0.1.110: a session agy 1.5.12 opens without a model catalog is closed and retried, not a 400 (#1360)](https://github.com/magpie-community/plugins/pull/1389) |
-| P3 | ready | 1 (light) | 2026-12-04T17:31:46.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#2015 agy-cli 0.1.213: a client's expanded batch round is folded to the bridge's call, not 409](https://github.com/magpie-community/plugins/pull/2015) |
 | P3 | ready | 1 (light) | 2026-12-02T13:01:02.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1859 agy-cli: batch generation tool calls and keep the session on steer](https://github.com/magpie-community/plugins/pull/1859) |
 | P3 | ready | 1 (light) | 2026-12-02T13:00:59.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1860 agy-cli 0.1.187: validate resumed workspace ownership and permissions](https://github.com/magpie-community/plugins/pull/1860) |
 | P3 | ready | 1 (light) | 2026-11-27T20:11:11.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1272 agy-cli 0.1.97: treat agy INVALID_ARGUMENT (code 400) endings as invalid_request_error](https://github.com/magpie-community/plugins/pull/1272) |
@@ -119,7 +118,9 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-27T15:03:40.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1632 agy-cli 0.1.157: reconnect interrupted tool result streams (#1625)](https://github.com/magpie-community/plugins/pull/1632) |
 | P3 | ready | 1 (light) | 2026-11-27T13:46:58.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1472 agy-cli 0.1.114: a Codex side conversation gets a session of its own](https://github.com/magpie-community/plugins/pull/1472) |
 | P3 | ready | 1 (light) | 2026-11-19T06:54:04.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1287 agy-cli: preserve active context across suggestions, history forks and compaction](https://github.com/magpie-community/plugins/pull/1287) |
-| P3 | ready | 0 (none) | 2026-11-21T09:26:57.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1283 agy-cli: replay up to 184,000 bytes on agy 1.5.10+, and let agy read a trimmed history back](https://github.com/magpie-community/plugins/pull/1283) |
+| P3 | ready | 0 (none) | 2026-12-21T14:07:03.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2832 agy-cli 0.1.278: relist cached model metadata locally after updates](https://github.com/magpie-community/plugins/pull/2832) |
+| P3 | ready | 0 (none) | 2026-12-21T13:34:26.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2830 agy-cli: ask again after a turn that ends with no output at all](https://github.com/magpie-community/plugins/pull/2830) |
+| P3 | ready | 0 (none) | 2026-11-21T09:26:57.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1283 agy-cli: replay up to 184,000 bytes on agy 1.5.10+, and let agy read a trimmed history back](https://github.com/magpie-community/plugins/pull/1283) |
 
 ### Package: `@magpie-community/opencode-antigravity-auth`
 
@@ -154,12 +155,9 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 6 (active) | 2026-12-21T10:24:38.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2819 catpaw 0.2.14: stateful native sessions (continuation, summary_stream, persistence, resume-data, vision)](https://github.com/magpie-community/plugins/pull/2819) |
 | P3 | ready | 2 (light) | 2026-12-12T01:49:32.000Z | 30d | `@magpie-community/opencode-catpaw-auth` | [#2349 catpaw: report the credit balance as a balance window, not 100% remaining](https://github.com/magpie-community/plugins/pull/2349) |
 | P3 | ready | 1 (light) | 2026-12-06T17:17:38.000Z | 30d | `@magpie-community/opencode-catpaw-auth` | [#2026 catpaw: support image input (upload to S3, attach to the turn message)](https://github.com/magpie-community/plugins/pull/2026) |
-| P3 | ready | 0 (none) | 2026-12-21T05:24:36.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2815 catpaw 0.2.17: official context tiers, resume-data recovery, and queued continuation](https://github.com/magpie-community/plugins/pull/2815) |
-| P3 | ready | 0 (none) | 2026-12-21T05:24:07.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2814 catpaw 0.2.16: single-writer persistence lease and native state safety](https://github.com/magpie-community/plugins/pull/2814) |
-| P3 | ready | 0 (none) | 2026-12-21T05:23:18.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2813 catpaw 0.2.15: harden continuation, summary edges, and inline image budgeting](https://github.com/magpie-community/plugins/pull/2813) |
-| P3 | ready | 0 (none) | 2026-12-21T05:21:53.000Z | 24h | `@magpie-community/opencode-catpaw-auth` | [#2812 catpaw 0.2.14: stateful native continuation with summary_stream and session persistence](https://github.com/magpie-community/plugins/pull/2812) |
 
 ### Package: `@magpie-community/opencode-cloudflare-workers-ai-auth`
 
@@ -207,9 +205,9 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-11-29T03:32:26.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1305 gcp-ai 0.2.6: read the credits table again, and a trial's balance is its welcome credit](https://github.com/magpie-community/plugins/pull/1305) |
 | P3 | ready | 1 (light) | 2026-11-28T03:48:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1413 gcp-ai 0.2.4: a second Google account is not filed under the first account's project (#1406)](https://github.com/magpie-community/plugins/pull/1413) |
 | P3 | ready | 1 (light) | 2026-11-27T13:37:35.000Z | 30d | `@magpie-community/opencode-gcp-ai-auth` | [#1424 gcp-ai 0.2.4: accept fractional JPY credits (#1423)](https://github.com/magpie-community/plugins/pull/1424) |
+| P3 | ready | 0 (none) | 2026-12-21T13:27:03.000Z | 24h | `@magpie-community/opencode-gcp-ai-auth` | [#2828 gcp-ai 0.2.14: credits reload retry, trial welcome balance, and Gemini 4 / Helium thinkingLevel](https://github.com/magpie-community/plugins/pull/2828) |
 
 ### Package: `@magpie-community/opencode-inkstone-auth`
 
@@ -336,6 +334,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 3 (light) | 2026-12-11T06:51:27.000Z | 30d | _unmapped_ | [#1606 Add a Factory Droid CLI provider over ACP](https://github.com/magpie-community/plugins/pull/1606) |
 | P3 | ready | 3 (light) | 2026-11-28T02:21:07.000Z | 30d | _unmapped_ | [#713 Add DeepSeek MaaS to GCP AI](https://github.com/magpie-community/plugins/pull/713) |
 | P3 | ready | 3 (light) | 2026-11-27T13:33:19.000Z | 30d | _unmapped_ | [#1539 Add CAM context attachment gateway plugin](https://github.com/magpie-community/plugins/pull/1539) |
+| P3 | ready | 2 (light) | 2026-12-21T09:39:31.000Z | 24h | _unmapped_ | [#2818 Show Loomy's spent points when the daily limit pair is missing](https://github.com/magpie-community/plugins/pull/2818) |
 | P3 | ready | 2 (light) | 2026-12-02T15:59:53.000Z | 30d | _unmapped_ | [#1869 Add DuMate Agent API provider bridge](https://github.com/magpie-community/plugins/pull/1869) |
 | P3 | ready | 2 (light) | 2026-11-28T03:46:21.000Z | 30d | _unmapped_ | [#1288 Add Credit Balance & Tokens page](https://github.com/magpie-community/plugins/pull/1288) |
 | P3 | ready | 1 (light) | 2026-12-15T11:48:12.000Z | 7d | _unmapped_ | [#2022 Update Company Guard to 0.4.14 with media handling, local name detection and Guardian checks](https://github.com/magpie-community/plugins/pull/2022) |
@@ -608,6 +607,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-11-27T20:00:29.000Z | 30d | _unmapped_ (`feat(cursor)`) | [#233 feat(cursor): support team selection for enterprise accounts](https://github.com/magpie-community/plugins/pull/233) |
 
+### Package: `unmapped:feat(gemini`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-21T09:51:23.000Z | 24h | _unmapped_ (`feat(gemini`) | [#2824 feat(gemini-interactions): add Google Gemini Interactions API provider plugin](https://github.com/magpie-community/plugins/pull/2824) |
+
 ### Package: `unmapped:feat(memory`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -735,7 +740,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 20 (hot) | 2026-12-14T02:04:10.000Z | 30d | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
+| P3 | ready | 21 (hot) | 2026-12-21T08:37:09.000Z | 24h | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
 | P3 | ready | 2 (light) | 2026-11-27T18:50:43.000Z | 30d | _unmapped_ (`page`) | [#1167 page-token-receipt 0.1.0: your usage printed by a paper-receipt printer (page)](https://github.com/magpie-community/plugins/pull/1167) |
 | P3 | ready | 0 (none) | 2026-12-02T18:41:19.000Z | 30d | _unmapped_ (`page`) | [#1852 page-cache-ttl 0.1.0: prompt-cache retention for every provider, with an opt-in keepalive](https://github.com/magpie-community/plugins/pull/1852) |
 
