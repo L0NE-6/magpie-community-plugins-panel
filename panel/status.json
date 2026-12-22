@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:43.316Z",
+  "generatedAt": "2026-12-22T23:03:08.456Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 677,
-    "pullCount": 233,
+    "issueCount": 681,
+    "pullCount": 232,
     "draftPullCount": 10,
-    "readyPullCount": 223,
+    "readyPullCount": 222,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 675
+        "P3": 679
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 233
+        "P3": 232
       }
     },
     "byComments": {
       "issues": {
-        "none": 141,
-        "light": 417,
+        "none": 144,
+        "light": 418,
         "active": 96,
         "hot": 23
       },
       "pulls": {
-        "none": 30,
+        "none": 29,
         "light": 154,
         "active": 44,
         "hot": 5
@@ -42,20 +42,20 @@
     "byUpdated": {
       "issues": {
         "24h": 16,
-        "7d": 64,
-        "30d": 373,
+        "7d": 61,
+        "30d": 380,
         "older": 224
       },
       "pulls": {
-        "24h": 19,
-        "7d": 12,
+        "24h": 15,
+        "7d": 15,
         "30d": 188,
         "older": 14
       }
     },
     "byDraft": {
       "draft": 10,
-      "ready": 223
+      "ready": 222
     }
   },
   "issues": [
@@ -92,6 +92,74 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 2868,
+      "title": "agy-cli test: printOnly usage read's fallback never starts agy acp under node --test",
+      "url": "https://github.com/magpie-community/plugins/issues/2868",
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-22T21:08:22.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-22T21:08:22.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2862,
+      "title": "page-contributors: sync the new contributor card (card.js + Newsreader fonts)",
+      "url": "https://github.com/magpie-community/plugins/issues/2862",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "page",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-22T18:49:42.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-22T18:49:42.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2861,
+      "title": "gemini-web：支持无头服务器远程登录及断开客户端后的本机续期",
+      "url": "https://github.com/magpie-community/plugins/issues/2861",
+      "package": "@magpie-community/opencode-gemini-web-auth",
+      "packageDirectory": "gemini-web",
+      "titlePrefix": "gemini-web",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-22T18:34:42.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-22T17:04:59.000Z",
+      "labels": [],
+      "author": "Skystmyr"
+    },
+    {
+      "number": 2860,
+      "title": "[trae] agentv3.mjs overwrites earlier token_usage events instead of merging (drops reasoning/completion tokens & inflates prompt_tokens)",
+      "url": "https://github.com/magpie-community/plugins/issues/2860",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-22T16:08:28.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-22T16:08:28.000Z",
+      "labels": [],
+      "author": "cunnak"
     },
     {
       "number": 2326,
@@ -309,7 +377,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-21T18:20:45.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-18T19:36:28.000Z",
       "labels": [],
       "author": "bibibiu-84"
@@ -326,7 +394,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T16:23:24.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T16:23:24.000Z",
       "labels": [],
       "author": "yangjieshao"
@@ -343,7 +411,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T15:13:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T15:13:15.000Z",
       "labels": [],
       "author": "hawchou1995"
@@ -360,7 +428,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T14:05:56.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T14:05:56.000Z",
       "labels": [],
       "author": "clxsh"
@@ -1346,7 +1414,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-15T20:41:22.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-15T04:35:57.000Z",
       "labels": [],
       "author": "yetone"
@@ -1363,7 +1431,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-15T20:28:17.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-03T18:53:15.000Z",
       "labels": [],
       "author": "yetone"
@@ -1380,7 +1448,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-15T20:28:15.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-07T13:28:46.000Z",
       "labels": [],
       "author": "yetone"
@@ -1397,7 +1465,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-15T20:21:44.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-15T20:21:44.000Z",
       "labels": [],
       "author": "yetone"
@@ -1414,7 +1482,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-15T18:57:47.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-15T18:06:35.000Z",
       "labels": [],
       "author": "cybergy0162"
@@ -1431,7 +1499,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-15T15:22:05.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-15T15:22:05.000Z",
       "labels": [],
       "author": "yetone"
@@ -1448,7 +1516,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-15T15:21:59.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-15T15:21:59.000Z",
       "labels": [],
       "author": "yetone"
@@ -15227,22 +15295,22 @@
       "author": "hzy9738"
     },
     {
-      "number": 2859,
-      "title": "fix: preserve tool classification and localized summaries in tagged catalog",
-      "url": "https://github.com/magpie-community/plugins/pull/2859",
+      "number": 2834,
+      "title": "memorysql 0.9.1: retry page service port in background after fast retries",
+      "url": "https://github.com/magpie-community/plugins/pull/2834",
       "draft": false,
       "package": null,
       "packageDirectory": null,
-      "titlePrefix": "fix",
+      "titlePrefix": "memorysql 0.9.1",
       "priority": "P3",
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-22T13:09:30.000Z",
+      "updatedAt": "2026-12-22T16:48:55.000Z",
       "updatedBucket": "24h",
-      "createdAt": "2026-12-22T13:09:30.000Z",
+      "createdAt": "2026-12-21T15:13:43.000Z",
       "labels": [],
-      "author": "mdwsk88"
+      "author": "hawchou1995"
     },
     {
       "number": 2858,
@@ -15473,7 +15541,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T21:59:51.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T21:58:44.000Z",
       "labels": [],
       "author": "Gyl1219"
@@ -15491,28 +15559,10 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T21:43:09.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T21:25:27.000Z",
       "labels": [],
       "author": "Gyl1219"
-    },
-    {
-      "number": 2834,
-      "title": "memorysql 0.9.1: retry page service port in background after fast retries",
-      "url": "https://github.com/magpie-community/plugins/pull/2834",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "memorysql 0.9.1",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-21T15:13:43.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-21T15:13:43.000Z",
-      "labels": [],
-      "author": "hawchou1995"
     },
     {
       "number": 2832,
@@ -15527,7 +15577,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-21T14:07:03.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T14:07:03.000Z",
       "labels": [],
       "author": "clxsh"

@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-22T13:56:43.316Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-22T23:03:08.456Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **233**
-- Draft: **10**, ready: **223**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **233**
-- Comments: none **30**, light **154**, active **44**, hot **5**
-- Updated: 24h **19**, 7d **12**, 30d **188**, older **14**
+- Open pull requests: **232**
+- Draft: **10**, ready: **222**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **232**
+- Comments: none **29**, light **154**, active **44**, hot **5**
+- Updated: 24h **15**, 7d **15**, 30d **188**, older **14**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -119,7 +119,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-27T13:46:58.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1472 agy-cli 0.1.114: a Codex side conversation gets a session of its own](https://github.com/magpie-community/plugins/pull/1472) |
 | P3 | ready | 1 (light) | 2026-11-19T06:54:04.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1287 agy-cli: preserve active context across suggestions, history forks and compaction](https://github.com/magpie-community/plugins/pull/1287) |
 | P3 | ready | 0 (none) | 2026-12-22T07:47:44.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2846 agy-cli: report the account plan at sign-in and file import](https://github.com/magpie-community/plugins/pull/2846) |
-| P3 | ready | 0 (none) | 2026-12-21T14:07:03.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2832 agy-cli 0.1.278: relist cached model metadata locally after updates](https://github.com/magpie-community/plugins/pull/2832) |
+| P3 | ready | 0 (none) | 2026-12-21T14:07:03.000Z | 7d | `@magpie-community/opencode-agy-cli-auth` | [#2832 agy-cli 0.1.278: relist cached model metadata locally after updates](https://github.com/magpie-community/plugins/pull/2832) |
 | P3 | ready | 0 (none) | 2026-12-21T13:34:26.000Z | 7d | `@magpie-community/opencode-agy-cli-auth` | [#2830 agy-cli: ask again after a turn that ends with no output at all](https://github.com/magpie-community/plugins/pull/2830) |
 | P3 | ready | 0 (none) | 2026-11-21T09:26:57.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1283 agy-cli: replay up to 184,000 bytes on agy 1.5.10+, and let agy read a trimmed history back](https://github.com/magpie-community/plugins/pull/1283) |
 
@@ -246,7 +246,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 4 (active) | 2026-11-28T11:45:32.000Z | 30d | `@magpie-community/opencode-loomy-auth` | [#238 loomy: add provider with phone sign-in, models, points and daily check-in](https://github.com/magpie-community/plugins/pull/238) |
-| P3 | ready | 0 (none) | 2026-12-21T21:43:09.000Z | 24h | `@magpie-community/opencode-loomy-auth` | [#2838 loomy：新增微信扫码登录](https://github.com/magpie-community/plugins/pull/2838) |
+| P3 | ready | 0 (none) | 2026-12-21T21:43:09.000Z | 7d | `@magpie-community/opencode-loomy-auth` | [#2838 loomy：新增微信扫码登录](https://github.com/magpie-community/plugins/pull/2838) |
 
 ### Package: `@magpie-community/opencode-minimax-auth`
 
@@ -267,7 +267,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-21T21:59:51.000Z | 24h | `@magpie-community/opencode-qoder-auth` | [#2839 qoder 0.2.110: 新增国际版 provider QwenWork Intl（qwenwork.ai）](https://github.com/magpie-community/plugins/pull/2839) |
+| P3 | ready | 0 (none) | 2026-12-21T21:59:51.000Z | 7d | `@magpie-community/opencode-qoder-auth` | [#2839 qoder 0.2.110: 新增国际版 provider QwenWork Intl（qwenwork.ai）](https://github.com/magpie-community/plugins/pull/2839) |
 
 ### Package: `@magpie-community/opencode-raccoon-auth`
 
@@ -695,12 +695,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-11-27T19:17:03.000Z | 30d | _unmapped_ (`feat(zhihu)`) | [#1353 feat(zhihu): add @magpie-community/tools-zhihu plugin](https://github.com/magpie-community/plugins/pull/1353) |
 
-### Package: `unmapped:fix`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-22T13:09:30.000Z | 24h | _unmapped_ (`fix`) | [#2859 fix: preserve tool classification and localized summaries in tagged catalog](https://github.com/magpie-community/plugins/pull/2859) |
-
 ### Package: `unmapped:fix(agy`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -770,7 +764,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-21T15:13:43.000Z | 24h | _unmapped_ (`memorysql 0.9.1`) | [#2834 memorysql 0.9.1: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2834) |
+| P3 | ready | 0 (none) | 2026-12-22T16:48:55.000Z | 24h | _unmapped_ (`memorysql 0.9.1`) | [#2834 memorysql 0.9.1: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2834) |
 
 ### Package: `unmapped:multi`
 
