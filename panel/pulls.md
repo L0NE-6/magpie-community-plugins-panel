@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-21T15:10:37.380Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-22T00:31:16.954Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **217**
-- Draft: **10**, ready: **207**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **217**
-- Comments: none **14**, light **154**, active **44**, hot **5**
-- Updated: 24h **7**, 7d **8**, 30d **188**, older **14**
+- Open pull requests: **219**
+- Draft: **10**, ready: **209**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **219**
+- Comments: none **17**, light **153**, active **44**, hot **5**
+- Updated: 24h **10**, 7d **8**, 30d **187**, older **14**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -232,7 +232,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 4 (active) | 2026-11-28T11:45:32.000Z | 30d | `@magpie-community/opencode-loomy-auth` | [#238 loomy: add provider with phone sign-in, models, points and daily check-in](https://github.com/magpie-community/plugins/pull/238) |
-| P3 | ready | 1 (light) | 2026-12-09T05:35:16.000Z | 30d | `@magpie-community/opencode-loomy-auth` | [#2230 loomy 0.1.15: strip empty tools/content and map generic gateway 400 to 502](https://github.com/magpie-community/plugins/pull/2230) |
+| P3 | ready | 0 (none) | 2026-12-21T21:43:09.000Z | 24h | `@magpie-community/opencode-loomy-auth` | [#2838 loomy：新增微信扫码登录](https://github.com/magpie-community/plugins/pull/2838) |
 
 ### Package: `@magpie-community/opencode-minimax-auth`
 
@@ -246,6 +246,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 3 (light) | 2026-11-27T20:49:18.000Z | 30d | `@magpie-community/opencode-opendesign-auth` | [#129 opendesign 0.1.0: Open Design (open-design.ai) credits and Coding Plan as a provider (experimental, untested)](https://github.com/magpie-community/plugins/pull/129) |
+
+### Package: `@magpie-community/opencode-qoder-auth`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-21T21:59:51.000Z | 24h | `@magpie-community/opencode-qoder-auth` | [#2839 qoder 0.2.110: 新增国际版 provider QwenWork Intl（qwenwork.ai）](https://github.com/magpie-community/plugins/pull/2839) |
 
 ### Package: `@magpie-community/opencode-raccoon-auth`
 
@@ -711,6 +717,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-11-27T18:51:34.000Z | 30d | _unmapped_ (`hindsight 1.0.0`) | [#1160 hindsight 1.0.0: recall from your own Hindsight before each request](https://github.com/magpie-community/plugins/pull/1160) |
+
+### Package: `unmapped:memorysql 0.9.1`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-21T15:13:43.000Z | 24h | _unmapped_ (`memorysql 0.9.1`) | [#2834 memorysql 0.9.1: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2834) |
 
 ### Package: `unmapped:multi`
 

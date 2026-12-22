@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:10:37.380Z",
+  "generatedAt": "2026-12-22T00:31:16.954Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 669,
-    "pullCount": 217,
+    "issueCount": 672,
+    "pullCount": 219,
     "draftPullCount": 10,
-    "readyPullCount": 207,
+    "readyPullCount": 209,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 667
+        "P3": 670
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 217
+        "P3": 219
       }
     },
     "byComments": {
       "issues": {
-        "none": 134,
-        "light": 417,
+        "none": 136,
+        "light": 418,
         "active": 95,
         "hot": 23
       },
       "pulls": {
-        "none": 14,
-        "light": 154,
+        "none": 17,
+        "light": 153,
         "active": 44,
         "hot": 5
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 13,
-        "7d": 75,
-        "30d": 359,
-        "older": 222
+        "24h": 15,
+        "7d": 70,
+        "30d": 364,
+        "older": 223
       },
       "pulls": {
-        "24h": 7,
+        "24h": 10,
         "7d": 8,
-        "30d": 188,
+        "30d": 187,
         "older": 14
       }
     },
     "byDraft": {
       "draft": 10,
-      "ready": 207
+      "ready": 209
     }
   },
   "issues": [
@@ -94,6 +94,108 @@
       "author": "tyh97"
     },
     {
+      "number": 2822,
+      "title": "已经临时封号了",
+      "url": "https://github.com/magpie-community/plugins/issues/2822",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-21T19:13:36.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T09:18:50.000Z",
+      "labels": [],
+      "author": "GGOOKK"
+    },
+    {
+      "number": 2734,
+      "title": "astudio: 目录接口一个第三方模型都不给，桌面端有的 zhipu/moonshot 模型 magpie 列不出来",
+      "url": "https://github.com/magpie-community/plugins/issues/2734",
+      "package": "@magpie-community/opencode-astudio-auth",
+      "packageDirectory": "astudio",
+      "titlePrefix": "astudio",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-21T18:20:45.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-18T19:36:28.000Z",
+      "labels": [],
+      "author": "bibibiu-84"
+    },
+    {
+      "number": 2836,
+      "title": "trae-cn: all four accounts answered 4011 (429) at the same second with 15/64 devices; fresh sign-in, new device, every function/model/version, IPv6 and 00:00 did not clear it",
+      "url": "https://github.com/magpie-community/plugins/issues/2836",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-21T17:06:49.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T17:04:43.000Z",
+      "labels": [],
+      "author": "bxwl5"
+    },
+    {
+      "number": 2204,
+      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
+      "url": "https://github.com/magpie-community/plugins/issues/2204",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 14,
+      "commentBucket": "hot",
+      "updatedAt": "2026-12-21T16:48:42.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-08T22:16:36.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 2835,
+      "title": "CarPaw 美团妙手的logo没显示",
+      "url": "https://github.com/magpie-community/plugins/issues/2835",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-21T16:23:24.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T16:23:24.000Z",
+      "labels": [],
+      "author": "yangjieshao"
+    },
+    {
+      "number": 2833,
+      "title": "memorysql: page service gives up after ~10s of EADDRINUSE and never listens again after the port is released",
+      "url": "https://github.com/magpie-community/plugins/issues/2833",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "memorysql",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-21T15:13:15.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T15:13:15.000Z",
+      "labels": [],
+      "author": "hawchou1995"
+    },
+    {
       "number": 2831,
       "title": "agy-cli: plugin updates leave cached model metadata stale",
       "url": "https://github.com/magpie-community/plugins/issues/2831",
@@ -126,23 +228,6 @@
       "createdAt": "2026-12-21T13:34:06.000Z",
       "labels": [],
       "author": "dreamer2q"
-    },
-    {
-      "number": 2822,
-      "title": "已经临时封号了",
-      "url": "https://github.com/magpie-community/plugins/issues/2822",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 2,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-21T10:19:01.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-21T09:18:50.000Z",
-      "labels": [],
-      "author": "GGOOKK"
     },
     {
       "number": 2827,
@@ -264,23 +349,6 @@
       "author": "zhw415876999-prog"
     },
     {
-      "number": 2204,
-      "title": "trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works",
-      "url": "https://github.com/magpie-community/plugins/issues/2204",
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 13,
-      "commentBucket": "hot",
-      "updatedAt": "2026-12-21T02:17:37.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-08T22:16:36.000Z",
-      "labels": [],
-      "author": "yetone"
-    },
-    {
       "number": 2779,
       "title": "loomy: 聊天请求缺少 X-Loomy-Device-Token / X-Loomy-Risk-Authorized、chatid、msgid，疑似导致账号被风控降级（对照 Loomy 2.0.2 原生客户端）",
       "url": "https://github.com/magpie-community/plugins/issues/2779",
@@ -292,7 +360,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-20T16:18:55.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-20T00:46:46.000Z",
       "labels": [],
       "author": "pigman18"
@@ -309,7 +377,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-20T15:51:22.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-20T14:46:01.000Z",
       "labels": [],
       "author": "lwj19959632901-alt"
@@ -772,23 +840,6 @@
       "createdAt": "2026-12-18T05:03:07.000Z",
       "labels": [],
       "author": "codehz"
-    },
-    {
-      "number": 2734,
-      "title": "astudio: 目录接口一个第三方模型都不给，桌面端有的 zhipu/moonshot 模型 magpie 列不出来",
-      "url": "https://github.com/magpie-community/plugins/issues/2734",
-      "package": "@magpie-community/opencode-astudio-auth",
-      "packageDirectory": "astudio",
-      "titlePrefix": "astudio",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-18T22:19:27.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-18T19:36:28.000Z",
-      "labels": [],
-      "author": "bibibiu-84"
     },
     {
       "number": 2732,
@@ -1499,7 +1550,7 @@
       "comments": 5,
       "commentBucket": "active",
       "updatedAt": "2026-12-15T00:06:09.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T16:39:35.000Z",
       "labels": [],
       "author": "migken"
@@ -1516,7 +1567,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-14T23:11:41.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-14T21:22:21.000Z",
       "labels": [],
       "author": "yetone"
@@ -1533,7 +1584,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-14T23:11:35.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T23:35:12.000Z",
       "labels": [],
       "author": "shinnamu"
@@ -1550,7 +1601,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-14T22:52:55.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-12T17:44:26.000Z",
       "labels": [],
       "author": "IceCodeNew"
@@ -1567,7 +1618,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-14T22:11:15.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-13T22:53:10.000Z",
       "labels": [],
       "author": "AyzRuoshui"
@@ -1584,7 +1635,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-14T19:12:35.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-14T17:54:48.000Z",
       "labels": [],
       "author": "TomXPRIME"
@@ -7653,7 +7704,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-21T23:50:21.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-17T04:09:12.000Z",
       "labels": [],
       "author": "yukinomon"
@@ -13669,24 +13720,6 @@
       "author": "cyancity"
     },
     {
-      "number": 2230,
-      "title": "loomy 0.1.15: strip empty tools/content and map generic gateway 400 to 502",
-      "url": "https://github.com/magpie-community/plugins/pull/2230",
-      "draft": false,
-      "package": "@magpie-community/opencode-loomy-auth",
-      "packageDirectory": "loomy",
-      "titlePrefix": "loomy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-09T05:35:16.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-09T05:17:43.000Z",
-      "labels": [],
-      "author": "42c8jt2pvf-byte"
-    },
-    {
       "number": 2229,
       "title": "agy-tui 0.1.46: a text or code file is typed in, and a file agy can't take or magpie could only name is told of, not refused (#2177)",
       "url": "https://github.com/magpie-community/plugins/pull/2229",
@@ -15089,6 +15122,60 @@
       "createdAt": "2026-10-23T13:29:11.000Z",
       "labels": [],
       "author": "hzy9738"
+    },
+    {
+      "number": 2839,
+      "title": "qoder 0.2.110: 新增国际版 provider QwenWork Intl（qwenwork.ai）",
+      "url": "https://github.com/magpie-community/plugins/pull/2839",
+      "draft": false,
+      "package": "@magpie-community/opencode-qoder-auth",
+      "packageDirectory": "qoder",
+      "titlePrefix": "qoder",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-21T21:59:51.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T21:58:44.000Z",
+      "labels": [],
+      "author": "Gyl1219"
+    },
+    {
+      "number": 2838,
+      "title": "loomy：新增微信扫码登录",
+      "url": "https://github.com/magpie-community/plugins/pull/2838",
+      "draft": false,
+      "package": "@magpie-community/opencode-loomy-auth",
+      "packageDirectory": "loomy",
+      "titlePrefix": "loomy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-21T21:43:09.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T21:25:27.000Z",
+      "labels": [],
+      "author": "Gyl1219"
+    },
+    {
+      "number": 2834,
+      "title": "memorysql 0.9.1: retry page service port in background after fast retries",
+      "url": "https://github.com/magpie-community/plugins/pull/2834",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "memorysql 0.9.1",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-21T15:13:43.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-21T15:13:43.000Z",
+      "labels": [],
+      "author": "hawchou1995"
     },
     {
       "number": 2832,
