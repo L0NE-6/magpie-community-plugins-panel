@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-24T13:48:21.101Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-24T22:50:45.778Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **226**
-- Draft: **11**, ready: **215**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **226**
-- Comments: none **25**, light **153**, active **43**, hot **5**
-- Updated: 24h **17**, 7d **11**, 30d **185**, older **13**
+- Open pull requests: **225**
+- Draft: **11**, ready: **214**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **225**
+- Comments: none **25**, light **152**, active **43**, hot **5**
+- Updated: 24h **17**, 7d **10**, 30d **185**, older **13**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -236,15 +236,15 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 9 (active) | 2026-12-17T16:15:01.000Z | 7d | `@magpie-community/opencode-minimax-auth` | [#1096 MiniMax Design: macOS, native image/video sync and Library management](https://github.com/magpie-community/plugins/pull/1096) |
+| P3 | ready | 9 (active) | 2026-12-17T16:15:01.000Z | 30d | `@magpie-community/opencode-minimax-auth` | [#1096 MiniMax Design: macOS, native image/video sync and Library management](https://github.com/magpie-community/plugins/pull/1096) |
 | P3 | ready | 2 (light) | 2026-11-27T20:09:08.000Z | 30d | `@magpie-community/opencode-minimax-auth` | [#345 minimax 0.1.6: the card says the credits used of what was granted, from the credit ledger MiniMax Code's own settings page reads](https://github.com/magpie-community/plugins/pull/345) |
 
 ### Package: `@magpie-community/opencode-opendesign-auth`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 3 (light) | 2026-12-24T18:15:33.000Z | 24h | `@magpie-community/opencode-opendesign-auth` | [#2947 opendesign 0.3.0: opendesign-cn — China site provider with device sign-in, own models/media, allowance and reset cards](https://github.com/magpie-community/plugins/pull/2947) |
 | P3 | ready | 3 (light) | 2026-11-27T20:49:18.000Z | 30d | `@magpie-community/opencode-opendesign-auth` | [#129 opendesign 0.1.0: Open Design (open-design.ai) credits and Coding Plan as a provider (experimental, untested)](https://github.com/magpie-community/plugins/pull/129) |
-| P3 | ready | 2 (light) | 2026-12-24T10:03:48.000Z | 24h | `@magpie-community/opencode-opendesign-auth` | [#2947 opendesign 0.3.0: opendesign-cn — China site provider with device sign-in, own models/media, allowance and reset cards](https://github.com/magpie-community/plugins/pull/2947) |
 
 ### Package: `@magpie-community/opencode-qoder-auth`
 
@@ -276,13 +276,13 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-12-24T00:41:48.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2914 trae 0.2.91: 4011 时自动换一个会话号重试](https://github.com/magpie-community/plugins/pull/2914) |
+| P3 | ready | 0 (none) | 2026-12-24T20:13:37.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2962 trae 0.2.94: the agent task's prompt no longer ends with a tool note (#2956)](https://github.com/magpie-community/plugins/pull/2962) |
 | P3 | ready | 0 (none) | 2026-11-18T13:28:51.000Z | older | `@magpie-community/opencode-trae-auth` | [#1331 trae 0.2.44: an enterprise account signs in on the enterprise console's authorization page (#1328)](https://github.com/magpie-community/plugins/pull/1331) |
 
 ### Package: `@magpie-community/opencode-workbuddy-auth`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-24T10:34:20.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2953 workbuddy 0.2.86: kimi-k3.2-flash's free window is 5h and ~25M, shown on the card](https://github.com/magpie-community/plugins/pull/2953) |
 | P3 | ready | 0 (none) | 2026-12-24T05:30:00.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2938 workbuddy 0.2.86: the daily credit packs are told apart, each with what is left of it (#2890)](https://github.com/magpie-community/plugins/pull/2938) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
@@ -560,12 +560,6 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-11-27T19:17:02.000Z | 30d | _unmapped_ (`council 1.0.0`) | [#646 council 1.0.0: several of your magpie models on one question, as tools for every agent](https://github.com/magpie-community/plugins/pull/646) |
-
-### Package: `unmapped:deeprelay`
-
-| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
-| --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 2 (light) | 2026-11-27T19:03:34.000Z | 30d | _unmapped_ (`deeprelay`) | [#1285 deeprelay: DeepRelay provider plugin](https://github.com/magpie-community/plugins/pull/1285) |
 
 ### Package: `unmapped:docs(workbuddy)`
 
