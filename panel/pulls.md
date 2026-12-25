@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-24T22:50:45.778Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-25T05:56:23.150Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **225**
-- Draft: **11**, ready: **214**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **225**
-- Comments: none **25**, light **152**, active **43**, hot **5**
-- Updated: 24h **17**, 7d **10**, 30d **185**, older **13**
+- Open pull requests: **230**
+- Draft: **11**, ready: **219**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **230**
+- Comments: none **29**, light **153**, active **43**, hot **5**
+- Updated: 24h **21**, 7d **11**, 30d **185**, older **13**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -24,7 +24,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | draft | 0 (none) | 2026-12-24T11:43:18.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2940 agy-cli: add a live switch for batching client tool calls](https://github.com/magpie-community/plugins/pull/2940) |
+| P3 | draft | 0 (none) | 2026-12-25T02:56:14.000Z | 24h | `@magpie-community/opencode-agy-cli-auth` | [#2940 agy-cli: add a live switch for batching client tool calls](https://github.com/magpie-community/plugins/pull/2940) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
 
@@ -176,6 +176,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 16 (hot) | 2026-12-05T14:16:36.000Z | 30d | `@magpie-community/opencode-commandcode-auth` | [#1663 commandcode 0.1.26: a model's API choice is one function, and it can be asked for Responses (#271)](https://github.com/magpie-community/plugins/pull/1663) |
 
+### Package: `@magpie-community/opencode-cursor-auth`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-25T01:32:29.000Z | 24h | `@magpie-community/opencode-cursor-auth` | [#2964 cursor 0.2.90: the enterprise allowance is read for the team requests are billed to (#2951)](https://github.com/magpie-community/plugins/pull/2964) |
+
 ### Package: `@magpie-community/opencode-devin-auth`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -243,7 +249,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 3 (light) | 2026-12-24T18:15:33.000Z | 24h | `@magpie-community/opencode-opendesign-auth` | [#2947 opendesign 0.3.0: opendesign-cn — China site provider with device sign-in, own models/media, allowance and reset cards](https://github.com/magpie-community/plugins/pull/2947) |
+| P3 | ready | 3 (light) | 2026-12-25T02:17:42.000Z | 24h | `@magpie-community/opencode-opendesign-auth` | [#2947 opendesign 0.3.0: opendesign-cn — China site provider with device sign-in, own models/media, allowance and reset cards](https://github.com/magpie-community/plugins/pull/2947) |
 | P3 | ready | 3 (light) | 2026-11-27T20:49:18.000Z | 30d | `@magpie-community/opencode-opendesign-auth` | [#129 opendesign 0.1.0: Open Design (open-design.ai) credits and Coding Plan as a provider (experimental, untested)](https://github.com/magpie-community/plugins/pull/129) |
 
 ### Package: `@magpie-community/opencode-qoder-auth`
@@ -275,7 +281,8 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-24T00:41:48.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2914 trae 0.2.91: 4011 时自动换一个会话号重试](https://github.com/magpie-community/plugins/pull/2914) |
+| P3 | ready | 1 (light) | 2026-12-24T00:41:48.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#2914 trae 0.2.91: 4011 时自动换一个会话号重试](https://github.com/magpie-community/plugins/pull/2914) |
+| P3 | ready | 0 (none) | 2026-12-25T03:44:14.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2968 trae 0.2.94: an enterprise seat without uid or name gets its own conversation_id](https://github.com/magpie-community/plugins/pull/2968) |
 | P3 | ready | 0 (none) | 2026-12-24T20:13:37.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#2962 trae 0.2.94: the agent task's prompt no longer ends with a tool note (#2956)](https://github.com/magpie-community/plugins/pull/2962) |
 | P3 | ready | 0 (none) | 2026-11-18T13:28:51.000Z | older | `@magpie-community/opencode-trae-auth` | [#1331 trae 0.2.44: an enterprise account signs in on the enterprise console's authorization page (#1328)](https://github.com/magpie-community/plugins/pull/1331) |
 
@@ -283,7 +290,8 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-24T05:30:00.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2938 workbuddy 0.2.86: the daily credit packs are told apart, each with what is left of it (#2890)](https://github.com/magpie-community/plugins/pull/2938) |
+| P3 | ready | 1 (light) | 2026-12-25T01:35:41.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2938 workbuddy 0.2.88: the daily credit packs are told apart, each with what is left of it (#2890)](https://github.com/magpie-community/plugins/pull/2938) |
+| P3 | ready | 0 (none) | 2026-12-25T05:39:53.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2970 workbuddy 0.2.88: a tool's numbers given as strings are sent as numbers](https://github.com/magpie-community/plugins/pull/2970) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
 
@@ -694,6 +702,12 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-12-05T04:39:54.000Z | 30d | _unmapped_ (`fix(qoder)`) | [#2040 fix(qoder): expose "none" variant when thinking can be disabled](https://github.com/magpie-community/plugins/pull/2040) |
 
+### Package: `unmapped:fix(raccoon)`
+
+| Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
+| --- | --- | ---: | --- | --- | --- | --- |
+| P3 | ready | 0 (none) | 2026-12-25T05:21:44.000Z | 24h | _unmapped_ (`fix(raccoon)`) | [#2969 fix(raccoon): classify upstream 403s and expose daily claim state](https://github.com/magpie-community/plugins/pull/2969) |
+
 ### Package: `unmapped:fix(required`
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
@@ -768,6 +782,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 21 (hot) | 2026-12-21T08:37:09.000Z | 7d | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
 | P3 | ready | 2 (light) | 2026-11-27T18:50:43.000Z | 30d | _unmapped_ (`page`) | [#1167 page-token-receipt 0.1.0: your usage printed by a paper-receipt printer (page)](https://github.com/magpie-community/plugins/pull/1167) |
+| P3 | ready | 0 (none) | 2026-12-25T01:29:54.000Z | 24h | _unmapped_ (`page`) | [#2963 page-skill-usage 0.3.2: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2963) |
 | P3 | ready | 0 (none) | 2026-12-02T18:41:19.000Z | 30d | _unmapped_ (`page`) | [#1852 page-cache-ttl 0.1.0: prompt-cache retention for every provider, with an opt-in keepalive](https://github.com/magpie-community/plugins/pull/1852) |
 
 ### Package: `unmapped:qwen`
