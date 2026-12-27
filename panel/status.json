@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:40:29.618Z",
+  "generatedAt": "2026-12-27T13:11:20.061Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 688,
-    "pullCount": 269,
+    "issueCount": 697,
+    "pullCount": 271,
     "draftPullCount": 11,
-    "readyPullCount": 258,
+    "readyPullCount": 260,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 686
+        "P3": 695
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 269
+        "P3": 271
       }
     },
     "byComments": {
       "issues": {
-        "none": 134,
-        "light": 429,
-        "active": 99,
+        "none": 141,
+        "light": 430,
+        "active": 100,
         "hot": 26
       },
       "pulls": {
-        "none": 67,
-        "light": 154,
-        "active": 43,
+        "none": 69,
+        "light": 153,
+        "active": 44,
         "hot": 5
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 19,
-        "7d": 44,
-        "30d": 364,
-        "older": 261
+        "24h": 22,
+        "7d": 49,
+        "30d": 362,
+        "older": 264
       },
       "pulls": {
-        "24h": 24,
-        "7d": 47,
-        "30d": 184,
-        "older": 14
+        "24h": 12,
+        "7d": 61,
+        "30d": 175,
+        "older": 23
       }
     },
     "byDraft": {
       "draft": 11,
-      "ready": 258
+      "ready": 260
     }
   },
   "issues": [
@@ -94,6 +94,40 @@
       "author": "tyh97"
     },
     {
+      "number": 3012,
+      "title": "WorkBuddy 账号频繁掉登录",
+      "url": "https://github.com/magpie-community/plugins/issues/3012",
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "WorkBuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 6,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-27T12:52:41.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-26T10:08:05.000Z",
+      "labels": [],
+      "author": "DH765206"
+    },
+    {
+      "number": 3047,
+      "title": "fingerprint: models of a provider kept to some agents (Allowed agents) can't be tested, and #2943 lists them but every sample is refused",
+      "url": "https://github.com/magpie-community/plugins/issues/3047",
+      "package": "@magpie-community/page-fingerprint",
+      "packageDirectory": "fingerprint",
+      "titlePrefix": "fingerprint",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T12:45:06.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T12:45:06.000Z",
+      "labels": [],
+      "author": "Boomboomdunce"
+    },
+    {
       "number": 2156,
       "title": "WorkBuddy这两天频繁掉线，是只有我有，还是大家都有？",
       "url": "https://github.com/magpie-community/plugins/issues/2156",
@@ -102,13 +136,200 @@
       "titlePrefix": null,
       "priority": "P3",
       "prioritySource": "default",
-      "comments": 59,
+      "comments": 61,
       "commentBucket": "hot",
-      "updatedAt": "2026-12-27T03:39:37.000Z",
+      "updatedAt": "2026-12-27T12:32:43.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-07T14:11:58.000Z",
       "labels": [],
       "author": "qq984979834"
+    },
+    {
+      "number": 3046,
+      "title": "trae-cn: Seed 2.2 Turbo and Max return V5 500/5900000 while TRAE Desktop works",
+      "url": "https://github.com/magpie-community/plugins/issues/3046",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T12:18:32.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T12:18:32.000Z",
+      "labels": [],
+      "author": "huangdaoziwen"
+    },
+    {
+      "number": 2739,
+      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
+      "url": "https://github.com/magpie-community/plugins/issues/2739",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 9,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-27T12:11:40.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T04:45:14.000Z",
+      "labels": [],
+      "author": "urwff"
+    },
+    {
+      "number": 3045,
+      "title": "workbuddy 国内版频繁掉线，国际版频繁封号",
+      "url": "https://github.com/magpie-community/plugins/issues/3045",
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T11:58:08.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T11:58:08.000Z",
+      "labels": [],
+      "author": "xRetia"
+    },
+    {
+      "number": 3043,
+      "title": "raccoon: 2026-12-27 bills endpoints return empty 403; web login needs xhx_token/office_identity and /agreement consent",
+      "url": "https://github.com/magpie-community/plugins/issues/3043",
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T11:39:46.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T11:39:46.000Z",
+      "labels": [],
+      "author": "su-ni"
+    },
+    {
+      "number": 3042,
+      "title": "trae-cn: enterprise built-in models (config_source 2) fail on v5 with 500 code 5900000 (enterprise fields and console host missing from v5Request)",
+      "url": "https://github.com/magpie-community/plugins/issues/3042",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T11:23:42.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T11:23:42.000Z",
+      "labels": [],
+      "author": "hunterlihao"
+    },
+    {
+      "number": 2780,
+      "title": "gateway: kiro answers 404 INVALID_MODEL_ID to every model that reaches it (5 model IDs since 12/07) — and a provider 404 is never held, so one client retried 29x in a minute",
+      "url": "https://github.com/magpie-community/plugins/issues/2780",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "gateway",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 4,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-27T11:16:20.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-20T01:15:40.000Z",
+      "labels": [],
+      "author": "AlanOpsLab"
+    },
+    {
+      "number": 3041,
+      "title": "agy-tui: fitOf hashes tools by key order, so a body magpie re-encodes (reply limit lowered in a group) replays the parked turn as model_or_tools_changed",
+      "url": "https://github.com/magpie-community/plugins/issues/3041",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T10:20:10.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T10:20:10.000Z",
+      "labels": [],
+      "author": "fanzeyi"
+    },
+    {
+      "number": 3040,
+      "title": "[Bug] fingerprint: slow reasoning SSE streams hit global 300s deadline and 2 MiB raw-byte cap; abort surfaces as ECONNRESET",
+      "url": "https://github.com/magpie-community/plugins/issues/3040",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Bug",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-27T10:17:55.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T10:09:35.000Z",
+      "labels": [],
+      "author": "baijiu666"
+    },
+    {
+      "number": 3030,
+      "title": "feat:能否增加一个可以让哪些号暂停的功能？",
+      "url": "https://github.com/magpie-community/plugins/issues/3030",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "feat",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-27T08:42:17.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-26T17:10:31.000Z",
+      "labels": [],
+      "author": "tzyxlc"
+    },
+    {
+      "number": 3037,
+      "title": "qwenwork: every model is published as non-reasoning, so no thinking levels are offered (upstream honors efforts anyway)",
+      "url": "https://github.com/magpie-community/plugins/issues/3037",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "qwenwork",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T06:53:45.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T06:53:45.000Z",
+      "labels": [],
+      "author": "Secular2020"
+    },
+    {
+      "number": 3036,
+      "title": "希望增加workbuddy的功能",
+      "url": "https://github.com/magpie-community/plugins/issues/3036",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T05:49:33.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T05:49:33.000Z",
+      "labels": [],
+      "author": "kofwoool"
     },
     {
       "number": 2998,
@@ -179,23 +400,6 @@
       "author": "BioAIEvolu"
     },
     {
-      "number": 3012,
-      "title": "WorkBuddy 账号频繁掉登录",
-      "url": "https://github.com/magpie-community/plugins/issues/3012",
-      "package": "@magpie-community/opencode-workbuddy-auth",
-      "packageDirectory": "workbuddy",
-      "titlePrefix": "WorkBuddy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 5,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-27T01:30:15.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-26T10:08:05.000Z",
-      "labels": [],
-      "author": "DH765206"
-    },
-    {
       "number": 3005,
       "title": "国内版几分钟就让重新登录",
       "url": "https://github.com/magpie-community/plugins/issues/3005",
@@ -211,23 +415,6 @@
       "createdAt": "2026-12-26T06:49:09.000Z",
       "labels": [],
       "author": "mangobiu"
-    },
-    {
-      "number": 3030,
-      "title": "feat:能否增加一个可以让哪些号暂停的功能？",
-      "url": "https://github.com/magpie-community/plugins/issues/3030",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "feat",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-26T17:10:31.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-26T17:10:31.000Z",
-      "labels": [],
-      "author": "tzyxlc"
     },
     {
       "number": 2610,
@@ -292,7 +479,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T10:22:00.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T10:22:00.000Z",
       "labels": [],
       "author": "andrew05060414"
@@ -309,7 +496,7 @@
       "comments": 21,
       "commentBucket": "hot",
       "updatedAt": "2026-12-26T08:51:00.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-08T22:16:36.000Z",
       "labels": [],
       "author": "yetone"
@@ -326,7 +513,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T08:39:08.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T08:39:08.000Z",
       "labels": [],
       "author": "Hu9956"
@@ -343,7 +530,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T08:18:26.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T08:17:56.000Z",
       "labels": [],
       "author": "xiang2lin"
@@ -360,7 +547,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-26T07:17:37.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-25T03:41:37.000Z",
       "labels": [],
       "author": "XJ19980708"
@@ -377,7 +564,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-26T07:17:33.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-24T13:31:33.000Z",
       "labels": [],
       "author": "square-235"
@@ -394,7 +581,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-26T07:16:12.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-25T02:33:58.000Z",
       "labels": [],
       "author": "chenyuems"
@@ -411,7 +598,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-26T07:16:10.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-25T02:49:23.000Z",
       "labels": [],
       "author": "ActiveSky"
@@ -978,23 +1165,6 @@
       "author": "pigman18"
     },
     {
-      "number": 2780,
-      "title": "gateway: kiro answers 404 INVALID_MODEL_ID to every model that reaches it (5 model IDs since 12/07) — and a provider 404 is never held, so one client retried 29x in a minute",
-      "url": "https://github.com/magpie-community/plugins/issues/2780",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "gateway",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 3,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-23T11:45:32.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-20T01:15:40.000Z",
-      "labels": [],
-      "author": "AlanOpsLab"
-    },
-    {
       "number": 2827,
       "title": "raccoon: 浏览器登录的 IAM 票没有独立 refresh_token，能否支持获取可续期凭证？",
       "url": "https://github.com/magpie-community/plugins/issues/2827",
@@ -1142,7 +1312,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-20T13:10:22.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-20T12:32:47.000Z",
       "labels": [],
       "author": "strange2000"
@@ -1159,7 +1329,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-12-20T06:53:49.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-20T05:02:00.000Z",
       "labels": [],
       "author": "Augustcode1"
@@ -1231,23 +1401,6 @@
       "createdAt": "2026-12-19T21:24:57.000Z",
       "labels": [],
       "author": "qqdaxia"
-    },
-    {
-      "number": 2739,
-      "title": "zcode检测反代了 已经被封号 道友们切勿使用",
-      "url": "https://github.com/magpie-community/plugins/issues/2739",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": null,
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 8,
-      "commentBucket": "active",
-      "updatedAt": "2026-12-19T21:41:56.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-19T04:45:14.000Z",
-      "labels": [],
-      "author": "urwff"
     },
     {
       "number": 2764,
@@ -7279,7 +7432,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:22:28.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-27T09:19:46.000Z",
       "labels": [],
       "author": "jifeng-9527"
@@ -7296,7 +7449,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:10:30.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-27T08:54:46.000Z",
       "labels": [],
       "author": "lshen1120"
@@ -7313,7 +7466,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T07:09:29.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-08T15:22:54.000Z",
       "labels": [],
       "author": "duhu2000"
@@ -11772,7 +11925,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:04:33.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-10-27T11:50:33.000Z",
       "labels": [],
       "author": "cat-xierluo"
@@ -12096,7 +12249,7 @@
       "comments": 9,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:37:48.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-11T13:28:02.000Z",
       "labels": [],
       "author": "InvisibleGuardian007"
@@ -12352,6 +12505,24 @@
       "createdAt": "2026-11-14T17:26:36.000Z",
       "labels": [],
       "author": "Lucentio-Huang"
+    },
+    {
+      "number": 2963,
+      "title": "page-skill-usage 0.3.2: retry page service port in background after fast retries",
+      "url": "https://github.com/magpie-community/plugins/pull/2963",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "page",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 5,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-27T12:04:17.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-25T01:29:54.000Z",
+      "labels": [],
+      "author": "huangx3137-png"
     },
     {
       "number": 2032,
@@ -12726,7 +12897,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T13:06:20.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-20T20:57:31.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -12744,7 +12915,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-27T12:06:19.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-04T07:59:08.000Z",
       "labels": [],
       "author": "xurenlu"
@@ -12766,24 +12937,6 @@
       "createdAt": "2026-11-14T00:54:31.000Z",
       "labels": [],
       "author": "frankdzh"
-    },
-    {
-      "number": 2963,
-      "title": "page-skill-usage 0.3.2: retry page service port in background after fast retries",
-      "url": "https://github.com/magpie-community/plugins/pull/2963",
-      "draft": false,
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "page",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 3,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-26T22:10:43.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-25T01:29:54.000Z",
-      "labels": [],
-      "author": "huangx3137-png"
     },
     {
       "number": 2947,
@@ -13230,7 +13383,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:07:31.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-13T02:45:09.000Z",
       "labels": [],
       "author": "hubo1989"
@@ -13950,7 +14103,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:09:06.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-17T15:37:33.000Z",
       "labels": [],
       "author": "wulixiangyangaobai"
@@ -13968,7 +14121,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:29:47.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-20T07:53:11.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -13986,7 +14139,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T11:04:10.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-08T14:27:37.000Z",
       "labels": [],
       "author": "aqiu817"
@@ -14022,7 +14175,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-26T07:16:07.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T05:13:56.000Z",
       "labels": [],
       "author": "michaelliunsky"
@@ -15336,7 +15489,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-27T12:12:19.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-20T07:57:30.000Z",
       "labels": [],
       "author": "eisen0419"
@@ -15414,8 +15567,26 @@
       "author": "hzy9738"
     },
     {
+      "number": 3044,
+      "title": "bailucode 0.6.13: a portal that offers nothing today is done, not failed",
+      "url": "https://github.com/magpie-community/plugins/pull/3044",
+      "draft": false,
+      "package": "@magpie-community/opencode-bailucode-auth",
+      "packageDirectory": "bailucode",
+      "titlePrefix": "bailucode",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T11:48:08.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T11:48:08.000Z",
+      "labels": [],
+      "author": "huangx3137-png"
+    },
+    {
       "number": 3035,
-      "title": "trae 0.2.99: a v5 round that only reasoned is asked to go on",
+      "title": "trae 0.2.99: v5 fits long conversations at their real token cost, and asks a reasoning-only round to go on",
       "url": "https://github.com/magpie-community/plugins/pull/3035",
       "draft": false,
       "package": "@magpie-community/opencode-trae-auth",
@@ -15425,11 +15596,47 @@
       "prioritySource": "default",
       "comments": 0,
       "commentBucket": "none",
-      "updatedAt": "2026-12-27T05:38:02.000Z",
+      "updatedAt": "2026-12-27T10:28:58.000Z",
       "updatedBucket": "24h",
       "createdAt": "2026-12-27T05:38:02.000Z",
       "labels": [],
       "author": "PHLIH"
+    },
+    {
+      "number": 3039,
+      "title": "fingerprint 0.2.11: export and clear history at the 200-batch limit",
+      "url": "https://github.com/magpie-community/plugins/pull/3039",
+      "draft": false,
+      "package": "@magpie-community/page-fingerprint",
+      "packageDirectory": "fingerprint",
+      "titlePrefix": "fingerprint",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T07:31:55.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T07:31:55.000Z",
+      "labels": [],
+      "author": "xmy1453"
+    },
+    {
+      "number": 3038,
+      "title": "trae 0.2.99: a v5 turn's cache hit and credits come from its settled record",
+      "url": "https://github.com/magpie-community/plugins/pull/3038",
+      "draft": false,
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-27T07:03:39.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T07:03:39.000Z",
+      "labels": [],
+      "author": "facron2004"
     },
     {
       "number": 3029,
@@ -15504,24 +15711,6 @@
       "author": "Logic647"
     },
     {
-      "number": 3026,
-      "title": "trae 0.2.98: the agent task carries the two headers Trae CN's gate wants (#2998)",
-      "url": "https://github.com/magpie-community/plugins/pull/3026",
-      "draft": false,
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-26T14:26:16.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-26T14:26:16.000Z",
-      "labels": [],
-      "author": "facron2004"
-    },
-    {
       "number": 3014,
       "title": "devin: sync metadata.plan in syncOrg when plan changes",
       "url": "https://github.com/magpie-community/plugins/pull/3014",
@@ -15552,7 +15741,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:54:10.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:54:10.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15570,7 +15759,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:50:49.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:50:49.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15588,7 +15777,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:48:44.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:48:44.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15606,7 +15795,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:46:21.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:46:21.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15624,7 +15813,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:45:17.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:45:17.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15642,7 +15831,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:42:15.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:42:15.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15660,7 +15849,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:13:37.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:13:37.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15678,7 +15867,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T11:10:32.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T11:10:32.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15696,7 +15885,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T10:58:58.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T10:58:58.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15714,7 +15903,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T10:58:48.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T10:58:48.000Z",
       "labels": [],
       "author": "facron2004"
@@ -15732,7 +15921,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T08:22:47.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T08:22:47.000Z",
       "labels": [],
       "author": "huangx3137-png"
@@ -15750,7 +15939,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T07:34:06.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-24T07:08:02.000Z",
       "labels": [],
       "author": "KaranocaVe"
@@ -15768,7 +15957,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-26T07:21:09.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-26T07:21:09.000Z",
       "labels": [],
       "author": "2Wren"
