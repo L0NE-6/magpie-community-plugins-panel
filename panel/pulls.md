@@ -1,14 +1,14 @@
 # Upstream open pull requests
 
-Generated at `2026-12-26T21:46:57.717Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
+Generated at `2026-12-27T05:40:29.618Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/pulls).
 
 ## Summary
 
-- Open pull requests: **267**
-- Draft: **11**, ready: **256**
-- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **267**
-- Comments: none **65**, light **154**, active **43**, hot **5**
-- Updated: 24h **29**, 7d **40**, 30d **184**, older **14**
+- Open pull requests: **269**
+- Draft: **11**, ready: **258**
+- Priority: P0 **0**, P1 **0**, P2 **0**, P3 **269**
+- Comments: none **67**, light **154**, active **43**, hot **5**
+- Updated: 24h **24**, 7d **47**, 30d **184**, older **14**
 
 Pull requests are ordered by draft state, priority, comments, updated time, and number.
 
@@ -207,6 +207,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 7 (active) | 2026-12-08T03:47:25.000Z | 30d | `@magpie-community/opencode-doubao-work-auth` | [#1666 doubao-work 0.1.25: Dola (formerly Cici) as a second provider, one driver](https://github.com/magpie-community/plugins/pull/1666) |
 | P3 | ready | 3 (light) | 2026-11-28T02:21:08.000Z | 30d | `@magpie-community/opencode-doubao-work-auth` | [#1041 doubao-work 0.1.6: find a Windows install outside %LOCALAPPDATA%](https://github.com/magpie-community/plugins/pull/1041) |
 | P3 | ready | 2 (light) | 2026-12-19T07:54:22.000Z | 30d | `@magpie-community/opencode-doubao-work-auth` | [#2744 doubao-work 0.1.31: read a reply in one fiber pass and by delta, wake on the page's change](https://github.com/magpie-community/plugins/pull/2744) |
+| P3 | ready | 0 (none) | 2026-12-27T02:06:12.000Z | 24h | `@magpie-community/opencode-doubao-work-auth` | [#3033 doubao-work 0.1.37: a model whose tags say 小额免费 has no rate (#1798)](https://github.com/magpie-community/plugins/pull/3033) |
 | P3 | ready | 0 (none) | 2026-12-04T17:22:58.000Z | 30d | `@magpie-community/opencode-doubao-work-auth` | [#2010 doubao-work 0.1.25: a model whose brief_list tags lose their 倍率 has none, not the old one (#1798)](https://github.com/magpie-community/plugins/pull/2010) |
 
 ### Package: `@magpie-community/opencode-factory-auth`
@@ -236,7 +237,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-26T04:51:04.000Z | 24h | `@magpie-community/opencode-joycode-auth` | [#3001 Joycode 套餐到期时间](https://github.com/magpie-community/plugins/pull/3001) |
+| P3 | ready | 0 (none) | 2026-12-26T04:51:04.000Z | 7d | `@magpie-community/opencode-joycode-auth` | [#3001 Joycode 套餐到期时间](https://github.com/magpie-community/plugins/pull/3001) |
 
 ### Package: `@magpie-community/opencode-kimi-work-auth`
 
@@ -287,7 +288,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 0 (none) | 2026-12-26T05:09:40.000Z | 24h | `@magpie-community/opencode-qoder-auth` | [#3003 qoder 0.2.115: QwenWork 钱包窗口的到期时间也填 resetsAt，路由页才能显示日期](https://github.com/magpie-community/plugins/pull/3003) |
+| P3 | ready | 0 (none) | 2026-12-26T05:09:40.000Z | 7d | `@magpie-community/opencode-qoder-auth` | [#3003 qoder 0.2.115: QwenWork 钱包窗口的到期时间也填 resetsAt，路由页才能显示日期](https://github.com/magpie-community/plugins/pull/3003) |
 | P3 | ready | 0 (none) | 2026-12-24T11:50:25.000Z | 7d | `@magpie-community/opencode-qoder-auth` | [#2952 qoder 0.2.115: qwenwork-intl reads chat-modes and sends chats to MaaS](https://github.com/magpie-community/plugins/pull/2952) |
 
 ### Package: `@magpie-community/opencode-raccoon-auth`
@@ -295,7 +296,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-12-17T13:12:41.000Z | 30d | `@magpie-community/opencode-raccoon-auth` | [#2650 raccoon: send task request identity headers](https://github.com/magpie-community/plugins/pull/2650) |
-| P3 | ready | 0 (none) | 2026-12-26T04:54:24.000Z | 24h | `@magpie-community/opencode-raccoon-auth` | [#3000 Raccoon 过期时间](https://github.com/magpie-community/plugins/pull/3000) |
+| P3 | ready | 0 (none) | 2026-12-26T04:54:24.000Z | 7d | `@magpie-community/opencode-raccoon-auth` | [#3000 Raccoon 过期时间](https://github.com/magpie-community/plugins/pull/3000) |
 | P3 | ready | 0 (none) | 2026-12-24T12:57:04.000Z | 7d | `@magpie-community/opencode-raccoon-auth` | [#2954 raccoon 0.1.47：模型上下文改用已核实的窗口，不再一律用目录里的 512,000](https://github.com/magpie-community/plugins/pull/2954) |
 
 ### Package: `@magpie-community/opencode-sap-aicore-auth`
@@ -325,6 +326,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 2 (light) | 2026-12-26T14:17:10.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3007 trae 0.2.95: send X-Helios and X-Medusa on the agent task (4011 access_rejected \[U002\], #2998)](https://github.com/magpie-community/plugins/pull/3007) |
 | P3 | ready | 1 (light) | 2026-12-26T07:16:07.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3004 trae 0.2.94: the agent-v3 fallback fixed as one release (#2956, #2961, #2965, #2966, #2967, #2998)](https://github.com/magpie-community/plugins/pull/3004) |
+| P3 | ready | 0 (none) | 2026-12-27T05:38:02.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3035 trae 0.2.99: a v5 round that only reasoned is asked to go on](https://github.com/magpie-community/plugins/pull/3035) |
 | P3 | ready | 0 (none) | 2026-12-26T14:26:16.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3026 trae 0.2.98: the agent task carries the two headers Trae CN's gate wants (#2998)](https://github.com/magpie-community/plugins/pull/3026) |
 | P3 | ready | 0 (none) | 2026-12-26T08:22:47.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3009 trae 0.2.95: space a pool's check-ins and retry a WAF's HTML status reply](https://github.com/magpie-community/plugins/pull/3009) |
 | P3 | ready | 0 (none) | 2026-12-25T08:11:04.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#2979 trae 0.2.95: an agent-v3 turn that said nothing is answered, not streamed (#2961)](https://github.com/magpie-community/plugins/pull/2979) |
@@ -335,7 +337,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 1 (light) | 2026-12-25T01:35:41.000Z | 7d | `@magpie-community/opencode-workbuddy-auth` | [#2938 workbuddy 0.2.88: the daily credit packs are told apart, each with what is left of it (#2890)](https://github.com/magpie-community/plugins/pull/2938) |
-| P3 | ready | 0 (none) | 2026-12-25T21:51:39.000Z | 24h | `@magpie-community/opencode-workbuddy-auth` | [#2970 workbuddy 0.2.92: a tool's numbers given as strings are sent as numbers](https://github.com/magpie-community/plugins/pull/2970) |
+| P3 | ready | 0 (none) | 2026-12-25T21:51:39.000Z | 7d | `@magpie-community/opencode-workbuddy-auth` | [#2970 workbuddy 0.2.92: a tool's numbers given as strings are sent as numbers](https://github.com/magpie-community/plugins/pull/2970) |
 
 ### Package: `@magpie-community/opencode-zcode-auth`
 
@@ -412,7 +414,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-11-27T17:14:29.000Z | 30d | _unmapped_ | [#1396 List 鹈鹕巡检 (Pelican Monitor) as a page plugin](https://github.com/magpie-community/plugins/pull/1396) |
 | P3 | ready | 1 (light) | 2026-11-27T17:03:12.000Z | 30d | _unmapped_ | [#1336 Add Local llama.cpp community provider plugin](https://github.com/magpie-community/plugins/pull/1336) |
 | P3 | ready | 1 (light) | 2026-11-27T17:02:37.000Z | 30d | _unmapped_ | [#1347 Add Magpie Paseo Bridge gateway hook](https://github.com/magpie-community/plugins/pull/1347) |
-| P3 | ready | 0 (none) | 2026-12-26T17:03:18.000Z | 24h | _unmapped_ | [#3029 Hindsight Memory 0.3.0 更新 · 工作台重写、远端鉴权与压缩恢复](https://github.com/magpie-community/plugins/pull/3029) |
+| P3 | ready | 0 (none) | 2026-12-27T04:50:53.000Z | 24h | _unmapped_ | [#3029 Hindsight Memory 0.3.1 更新 · 工作台重写、远端鉴权与压缩恢复](https://github.com/magpie-community/plugins/pull/3029) |
 
 ### Package: `unmapped:Add Codex`
 
@@ -560,7 +562,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | P3 | ready | 1 (light) | 2026-12-03T16:22:28.000Z | 30d | _unmapped_ (`agy`) | [#1940 agy-tui 0.1.13: import Antigravity refresh tokens](https://github.com/magpie-community/plugins/pull/1940) |
 | P3 | ready | 0 (none) | 2026-12-26T11:54:10.000Z | 24h | _unmapped_ (`agy`) | [#3024 agy-tui: keep a message's leading / or trailing @ from opening agy's own picker](https://github.com/magpie-community/plugins/pull/3024) |
 | P3 | ready | 0 (none) | 2026-12-26T11:46:21.000Z | 24h | _unmapped_ (`agy`) | [#3021 agy-tui: never ask a signed-out account's agy for models](https://github.com/magpie-community/plugins/pull/3021) |
-| P3 | ready | 0 (none) | 2026-12-26T00:29:23.000Z | 24h | _unmapped_ (`agy`) | [#2986 agy-tui: take the code out of a pasted sign-in URL, keep the account when the model list fails](https://github.com/magpie-community/plugins/pull/2986) |
+| P3 | ready | 0 (none) | 2026-12-26T00:29:23.000Z | 7d | _unmapped_ (`agy`) | [#2986 agy-tui: take the code out of a pasted sign-in URL, keep the account when the model list fails](https://github.com/magpie-community/plugins/pull/2986) |
 | P3 | ready | 0 (none) | 2026-12-25T08:14:14.000Z | 7d | _unmapped_ (`agy`) | [#2980 agy-tui 0.1.113: a steered message between two model steps is not a retry (#2958)](https://github.com/magpie-community/plugins/pull/2980) |
 
 ### Package: `unmapped:amp 0.1.0`
@@ -669,7 +671,7 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
-| P3 | ready | 1 (light) | 2026-12-26T00:54:36.000Z | 24h | _unmapped_ (`feat(atomcode)`) | [#2972 feat(atomcode): 增强 AtomCode 诊断页面，展示更详细的“最近错误”信息](https://github.com/magpie-community/plugins/pull/2972) |
+| P3 | ready | 1 (light) | 2026-12-26T00:54:36.000Z | 7d | _unmapped_ (`feat(atomcode)`) | [#2972 feat(atomcode): 增强 AtomCode 诊断页面，展示更详细的“最近错误”信息](https://github.com/magpie-community/plugins/pull/2972) |
 
 ### Package: `unmapped:feat(catpaw)`
 
@@ -866,9 +868,9 @@ Pull requests are ordered by draft state, priority, comments, updated time, and 
 | Priority | Draft | Comments | Updated | Updated bucket | Package | Pull request |
 | --- | --- | ---: | --- | --- | --- | --- |
 | P3 | ready | 21 (hot) | 2026-12-21T08:37:09.000Z | 7d | _unmapped_ (`page`) | [#1062 page-token-widget 0.4.25: an iPhone home screen widget for your quota](https://github.com/magpie-community/plugins/pull/1062) |
-| P3 | ready | 2 (light) | 2026-12-26T19:54:08.000Z | 24h | _unmapped_ (`page`) | [#2963 page-skill-usage 0.3.2: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2963) |
+| P3 | ready | 3 (light) | 2026-12-26T22:10:43.000Z | 24h | _unmapped_ (`page`) | [#2963 page-skill-usage 0.3.2: retry page service port in background after fast retries](https://github.com/magpie-community/plugins/pull/2963) |
 | P3 | ready | 2 (light) | 2026-11-27T18:50:43.000Z | 30d | _unmapped_ (`page`) | [#1167 page-token-receipt 0.1.0: your usage printed by a paper-receipt printer (page)](https://github.com/magpie-community/plugins/pull/1167) |
-| P3 | ready | 0 (none) | 2026-12-26T03:15:02.000Z | 24h | _unmapped_ (`page`) | [#2988 page-skill-usage: find the Magpie CLI in the macOS app bundle; log the collect error's message](https://github.com/magpie-community/plugins/pull/2988) |
+| P3 | ready | 0 (none) | 2026-12-26T03:15:02.000Z | 7d | _unmapped_ (`page`) | [#2988 page-skill-usage: find the Magpie CLI in the macOS app bundle; log the collect error's message](https://github.com/magpie-community/plugins/pull/2988) |
 | P3 | ready | 0 (none) | 2026-12-02T18:41:19.000Z | 30d | _unmapped_ (`page`) | [#1852 page-cache-ttl 0.1.0: prompt-cache retention for every provider, with an opt-in keepalive](https://github.com/magpie-community/plugins/pull/1852) |
 
 ### Package: `unmapped:qwen`
