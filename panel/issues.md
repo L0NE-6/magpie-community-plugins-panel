@@ -1,13 +1,13 @@
 # Upstream open issues
 
-Generated at `2026-12-28T22:24:37.063Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/issues).
+Generated at `2026-12-29T07:01:29.774Z` from [magpie-community/plugins](https://github.com/magpie-community/plugins/issues).
 
 ## Summary
 
-- Open issues: **710**
-- Priority: P0 **0**, P1 **0**, P2 **2**, P3 **708**
-- Comments: none **144**, light **439**, active **101**, hot **26**
-- Updated: 24h **25**, 7d **56**, 30d **287**, older **342**
+- Open issues: **712**
+- Priority: P0 **0**, P1 **0**, P2 **2**, P3 **710**
+- Comments: none **143**, light **442**, active **101**, hot **26**
+- Updated: 24h **23**, 7d **60**, 30d **279**, older **350**
 
 Issues are ordered by priority, then updated time, comments, and number.
 
@@ -67,7 +67,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 2 (light) | 2026-11-29T04:31:19.000Z | 30d | `@magpie-community/agent-nowledge-mem` | [#1714 nowledge-mem-agent: repeated disconnect/reconnect cycles, 46 disconnects in 3 days, no backoff between rapid reconnects](https://github.com/magpie-community/plugins/issues/1714) |
+| P3 | 2 (light) | 2026-11-29T04:31:19.000Z | older | `@magpie-community/agent-nowledge-mem` | [#1714 nowledge-mem-agent: repeated disconnect/reconnect cycles, 46 disconnects in 3 days, no backoff between rapid reconnects](https://github.com/magpie-community/plugins/issues/1714) |
 
 ### Package: `@magpie-community/gateway-nowledge-mem`
 
@@ -171,8 +171,8 @@ _No open issues._
 | P3 | 1 (light) | 2026-12-01T11:05:33.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1804 agy-cli: 残缺的 ACP offer 缓存导致多账号场景持续返回 400（unavailable to this agy account），重启后还会被固化进 plugin-providers.json](https://github.com/magpie-community/plugins/issues/1804) |
 | P3 | 6 (active) | 2026-12-01T02:27:36.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1762 agy-cli: account switch doesn't reach agy or the Antigravity app (CLI and GUI); 'active' account doesn't match the real sign-in; no quota windows](https://github.com/magpie-community/plugins/issues/1762) |
 | P3 | 2 (light) | 2026-11-30T16:40:12.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1766 \[agy-cli\] macOS 下出现 `tools_not_loaded`（`nc` 垫片启动 MCP 20s 超时）后所有账号连续失败，需重启 Magpie 才能恢复](https://github.com/magpie-community/plugins/issues/1766) |
-| P3 | 4 (active) | 2026-11-29T06:19:48.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1592 agy-cli 0.1.144: matchesHistory still drops live session — first_diff missing_actual, rows:2, empty-reply 502 loop](https://github.com/magpie-community/plugins/issues/1592) |
-| P3 | 2 (light) | 2026-11-29T03:51:36.000Z | 30d | `@magpie-community/opencode-agy-cli-auth` | [#1709 agy-cli: the READMEs don't say where to set AGY_BRIDGE_*, and `magpie daemon install` drops them](https://github.com/magpie-community/plugins/issues/1709) |
+| P3 | 4 (active) | 2026-11-29T06:19:48.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1592 agy-cli 0.1.144: matchesHistory still drops live session — first_diff missing_actual, rows:2, empty-reply 502 loop](https://github.com/magpie-community/plugins/issues/1592) |
+| P3 | 2 (light) | 2026-11-29T03:51:36.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1709 agy-cli: the READMEs don't say where to set AGY_BRIDGE_*, and `magpie daemon install` drops them](https://github.com/magpie-community/plugins/issues/1709) |
 | P3 | 0 (none) | 2026-11-28T16:49:39.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1698 agy-cli: drop the /usage hook magpie no longer asks (xuanwo on X)](https://github.com/magpie-community/plugins/issues/1698) |
 | P3 | 3 (light) | 2026-11-28T14:23:15.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#856 agy-cli: test/usage.mjs "version/report hangs time out" red once under suite load](https://github.com/magpie-community/plugins/issues/856) |
 | P3 | 0 (none) | 2026-11-28T13:15:41.000Z | older | `@magpie-community/opencode-agy-cli-auth` | [#1685 agy-cli: on agy's own ~/.gemini the default agent reads the global GEMINI.md files, so Library instructions go twice](https://github.com/magpie-community/plugins/issues/1685) |
@@ -312,7 +312,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 0 (none) | 2026-12-28T05:37:33.000Z | 24h | `@magpie-community/opencode-commandcode-auth` | [#3059 commandcode-plan: DeepSeek models return 400 invalid_request_error when the request contains a WebP image](https://github.com/magpie-community/plugins/issues/3059) |
+| P3 | 0 (none) | 2026-12-28T05:37:33.000Z | 7d | `@magpie-community/opencode-commandcode-auth` | [#3059 commandcode-plan: DeepSeek models return 400 invalid_request_error when the request contains a WebP image](https://github.com/magpie-community/plugins/issues/3059) |
 | P3 | 1 (light) | 2026-12-18T05:01:03.000Z | 30d | `@magpie-community/opencode-commandcode-auth` | [#1313 commandcode: one x-session-id for every conversation the plugin serves](https://github.com/magpie-community/plugins/issues/1313) |
 | P3 | 1 (light) | 2026-11-28T04:34:43.000Z | older | `@magpie-community/opencode-commandcode-auth` | [#271 commandcode: opt-in native Responses for models supporting both APIs](https://github.com/magpie-community/plugins/issues/271) |
 | P3 | 0 (none) | 2026-10-29T02:58:17.000Z | older | `@magpie-community/opencode-commandcode-auth` | [#475 commandcode: "a plan saved stands in for a subscription slow to read" red under a loaded full run (took 16.8s, bar 3s)](https://github.com/magpie-community/plugins/issues/475) |
@@ -459,8 +459,8 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
+| P3 | 1 (light) | 2026-12-29T05:00:26.000Z | 24h | `@magpie-community/opencode-kiro-auth` | [#3010 kiro: stripping earlier turns' images silently leaves empty tool media stubs in OpenCode (bypassing imagesGone) and triggers infinite re-read loops](https://github.com/magpie-community/plugins/issues/3010) |
 | P3 | 2 (light) | 2026-12-28T08:01:43.000Z | 24h | `@magpie-community/opencode-kiro-auth` | [#3064 Kiro: quota on first account returns 404 and removes Claude models](https://github.com/magpie-community/plugins/issues/3064) |
-| P3 | 0 (none) | 2026-12-26T08:39:08.000Z | 7d | `@magpie-community/opencode-kiro-auth` | [#3010 kiro: stripping earlier turns' images silently leaves empty tool media stubs in OpenCode (bypassing imagesGone) and triggers infinite re-read loops](https://github.com/magpie-community/plugins/issues/3010) |
 | P3 | 1 (light) | 2026-12-23T07:36:25.000Z | 7d | `@magpie-community/opencode-kiro-auth` | [#2881 kiro: "Your access to this model is restricted" (CONTENT_FILTERED) is streamed as text, so magpie can't move it to another account](https://github.com/magpie-community/plugins/issues/2881) |
 | P3 | 2 (light) | 2026-12-20T15:51:22.000Z | 30d | `@magpie-community/opencode-kiro-auth` | [#2801 kiro: 支持 Claude Fable 5.2（claude-fable-5.2）](https://github.com/magpie-community/plugins/issues/2801) |
 | P3 | 2 (light) | 2026-12-11T03:54:50.000Z | 30d | `@magpie-community/opencode-kiro-auth` | [#1783 kiro: Claude Code moving its Environment message on the first tool turn changes the first message once per session (cache miss)](https://github.com/magpie-community/plugins/issues/1783) |
@@ -574,7 +574,7 @@ _No open issues._
 | --- | ---: | --- | --- | --- | --- |
 | P3 | 21 (hot) | 2026-12-28T20:33:53.000Z | 24h | `@magpie-community/opencode-raccoon-auth` | [#2917 raccoon: 新增上游错误码 200114（HTTP 403「当前请求无权访问模型服务」）— 6 个账号与官方桌面端 1.3.3 / 1.3.7 均取不到 model_catalog](https://github.com/magpie-community/plugins/issues/2917) |
 | P3 | 0 (none) | 2026-12-28T08:41:22.000Z | 24h | `@magpie-community/opencode-raccoon-auth` | [#3066 raccoon: cyclic MIME tool schema can reject a Chat Completions request](https://github.com/magpie-community/plugins/issues/3066) |
-| P3 | 2 (light) | 2026-12-28T02:23:35.000Z | 24h | `@magpie-community/opencode-raccoon-auth` | [#3043 raccoon: 2026-12-27 bills endpoints return empty 403; web login needs xhx_token/office_identity and /agreement consent](https://github.com/magpie-community/plugins/issues/3043) |
+| P3 | 2 (light) | 2026-12-28T02:23:35.000Z | 7d | `@magpie-community/opencode-raccoon-auth` | [#3043 raccoon: 2026-12-27 bills endpoints return empty 403; web login needs xhx_token/office_identity and /agreement consent](https://github.com/magpie-community/plugins/issues/3043) |
 | P3 | 2 (light) | 2026-12-24T10:17:14.000Z | 7d | `@magpie-community/opencode-raccoon-auth` | [#2792 raccoon: free model (billing_effective_multiplier=0) still rejected with 积分余额不足 \[1000007\]](https://github.com/magpie-community/plugins/issues/2792) |
 | P3 | 1 (light) | 2026-12-23T11:44:04.000Z | 7d | `@magpie-community/opencode-raccoon-auth` | [#2827 raccoon: 浏览器登录的 IAM 票没有独立 refresh_token，能否支持获取可续期凭证？](https://github.com/magpie-community/plugins/issues/2827) |
 | P3 | 1 (light) | 2026-12-19T19:39:12.000Z | 30d | `@magpie-community/opencode-raccoon-auth` | [#2768 raccoon: upstream 400s on tools with empty parameters schema — DSH sends parameters:{} for no-arg tools](https://github.com/magpie-community/plugins/issues/2768) |
@@ -606,12 +606,13 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 1 (light) | 2026-12-28T14:43:16.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3056 trae: every model answers code 4015 on an Enterprise Trae CN account, while the official app works](https://github.com/magpie-community/plugins/issues/3056) |
+| P3 | 2 (light) | 2026-12-29T06:43:28.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3056 trae: every model answers code 4015 on an Enterprise Trae CN account, while the official app works](https://github.com/magpie-community/plugins/issues/3056) |
+| P3 | 2 (light) | 2026-12-29T06:40:25.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3086 trae-cn: enterprise seats get HTTP 401 1001 not able to authenticate you on both the consumer gateway and console.enterprise.trae.cn, surviving fresh sign-in](https://github.com/magpie-community/plugins/issues/3086) |
 | P3 | 5 (active) | 2026-12-28T10:03:10.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3046 trae-cn: Seed 2.2 Turbo and Max return V5 500/5900000 while TRAE Desktop works](https://github.com/magpie-community/plugins/issues/3046) |
 | P3 | 1 (light) | 2026-12-28T08:49:13.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3065 Trae CN v5 cache reuse collapses after flattened input truncation](https://github.com/magpie-community/plugins/issues/3065) |
 | P3 | 3 (light) | 2026-12-28T07:24:48.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3053 trae-cn: an enterprise seat's preset models are asked on v5's billing host alone, which now refuses some of them (500 5900000)](https://github.com/magpie-community/plugins/issues/3053) |
 | P3 | 3 (light) | 2026-12-28T07:12:30.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3052 trae CN 企业账号使用DeepSeek-V4.1-Flash-1214-max模型提示V5 request failed (code 5900000)](https://github.com/magpie-community/plugins/issues/3052) |
-| P3 | 1 (light) | 2026-12-28T06:01:28.000Z | 24h | `@magpie-community/opencode-trae-auth` | [#3058 trae-cn v5: long sessions mostly land at ~56% cache hit (0.2.102), vs 84–94% on v3](https://github.com/magpie-community/plugins/issues/3058) |
+| P3 | 1 (light) | 2026-12-28T06:01:28.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#3058 trae-cn v5: long sessions mostly land at ~56% cache hit (0.2.102), vs 84–94% on v3](https://github.com/magpie-community/plugins/issues/3058) |
 | P3 | 11 (hot) | 2026-12-27T03:19:14.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#2836 trae-cn: all four accounts answered 4011 (429) at the same second with 15/64 devices; fresh sign-in, new device, every function/model/version, IPv6 and 00:00 did not clear it](https://github.com/magpie-community/plugins/issues/2836) |
 | P3 | 21 (hot) | 2026-12-26T08:51:00.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#2204 trae: Trae CN answers 4011 to the plugin's chat_v3 requests while its own app works](https://github.com/magpie-community/plugins/issues/2204) |
 | P3 | 1 (light) | 2026-12-26T07:17:37.000Z | 7d | `@magpie-community/opencode-trae-auth` | [#2967 trae: enterprise seats without uid/name share one conversation_id (4011 on the second seat)](https://github.com/magpie-community/plugins/issues/2967) |
@@ -668,7 +669,7 @@ _No open issues._
 | P3 | 1 (light) | 2026-12-08T10:08:28.000Z | 30d | `@magpie-community/opencode-workbuddy-auth` | [#2167 workbuddy: per-account hard admission on free-model token windows, to stop repeated 429 and account risk](https://github.com/magpie-community/plugins/issues/2167) |
 | P3 | 1 (light) | 2026-12-07T17:04:22.000Z | 30d | `@magpie-community/opencode-workbuddy-auth` | [#2158 workbuddy-ai: /v3/config still lists gemini-4-hydrogen, failing with 400 (11166) 'is offline since 2026-12-03'](https://github.com/magpie-community/plugins/issues/2158) |
 | P3 | 1 (light) | 2026-12-01T11:44:26.000Z | 30d | `@magpie-community/opencode-workbuddy-auth` | [#1806 workbuddy: opt-in switch to route the China build's deepseek-v4.1-flash window on the ledger estimate again (so the card's 90% cap works before the refusal)](https://github.com/magpie-community/plugins/issues/1806) |
-| P3 | 2 (light) | 2026-11-29T03:34:27.000Z | 30d | `@magpie-community/opencode-workbuddy-auth` | [#1697 workbuddy: preserve actionable details for intermittent chat 400/11133](https://github.com/magpie-community/plugins/issues/1697) |
+| P3 | 2 (light) | 2026-11-29T03:34:27.000Z | older | `@magpie-community/opencode-workbuddy-auth` | [#1697 workbuddy: preserve actionable details for intermittent chat 400/11133](https://github.com/magpie-community/plugins/issues/1697) |
 | P3 | 2 (light) | 2026-11-28T00:31:44.000Z | older | `@magpie-community/opencode-workbuddy-auth` | [#1480 workbuddy: a kimi Chat reply cut before \[DONE\] is relayed as-is; apply the #91 cut-short policy](https://github.com/magpie-community/plugins/issues/1480) |
 | P3 | 1 (light) | 2026-11-26T08:23:12.000Z | older | `@magpie-community/opencode-workbuddy-auth` | [#1567 workbuddy-ai: decouple the token quota card from the hardcoded DeepSeek promotion](https://github.com/magpie-community/plugins/issues/1567) |
 | P3 | 12 (hot) | 2026-11-17T12:08:29.000Z | older | `@magpie-community/opencode-workbuddy-auth` | [#691 workbuddy: WorkBuddy AI (international) daily login credits are not claimed](https://github.com/magpie-community/plugins/issues/691) |
@@ -690,7 +691,7 @@ _No open issues._
 | --- | ---: | --- | --- | --- | --- |
 | P3 | 0 (none) | 2026-12-26T14:52:29.000Z | 7d | `@magpie-community/opencode-zcode-auth` | [#3028 zcode: 余额读取失败 / 登录态过期被报成 "no active limited quota"（HTTP 400），magpie 据此把仍有额度的账号休息 15 分钟](https://github.com/magpie-community/plugins/issues/3028) |
 | P3 | 30 (hot) | 2026-12-15T03:27:08.000Z | 30d | `@magpie-community/opencode-zcode-auth` | [#348 Zcode 405](https://github.com/magpie-community/plugins/issues/348) |
-| P3 | 1 (light) | 2026-11-29T04:17:41.000Z | 30d | `@magpie-community/opencode-zcode-auth` | [#1715 zcode: fallback MODELS table missing GLM-5.4](https://github.com/magpie-community/plugins/issues/1715) |
+| P3 | 1 (light) | 2026-11-29T04:17:41.000Z | older | `@magpie-community/opencode-zcode-auth` | [#1715 zcode: fallback MODELS table missing GLM-5.4](https://github.com/magpie-community/plugins/issues/1715) |
 | P3 | 6 (active) | 2026-11-28T05:38:25.000Z | older | `@magpie-community/opencode-zcode-auth` | [#1639 zcode: hardcoded APP_VERSION 3.17.2 makes every chat return an empty `{"code":0,"msg":""}` envelope once the ZCode client is 4.0.0](https://github.com/magpie-community/plugins/issues/1639) |
 | P3 | 3 (light) | 2026-11-28T02:21:04.000Z | older | `@magpie-community/opencode-zcode-auth` | [#1635 zcode: Start Plan chat requests answered with an empty {"code":0,"msg":""} envelope ("ZCode did not stream") since the ZCode 4.0.0 update](https://github.com/magpie-community/plugins/issues/1635) |
 | P3 | 2 (light) | 2026-11-28T00:34:16.000Z | older | `@magpie-community/opencode-zcode-auth` | [#1470 ZCode 3.18.2: Start Plan requests answered with 1309「GLM Coding Plan 套餐已到期」while the ZCode app on the same account/token succeeds](https://github.com/magpie-community/plugins/issues/1470) |
@@ -815,12 +816,13 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
+| P3 | 2 (light) | 2026-12-29T05:52:58.000Z | 24h | _unmapped_ | [#3083 【已解决】WorkBuddy插件掉线问题！](https://github.com/magpie-community/plugins/issues/3083) |
 | P3 | 8 (active) | 2026-12-28T22:23:36.000Z | 24h | _unmapped_ | [#2985 workbuddy插件国内版刚扫描二维码登录上过几分钟又提示需要重新登录](https://github.com/magpie-community/plugins/issues/2985) |
 | P3 | 68 (hot) | 2026-12-28T22:21:14.000Z | 24h | _unmapped_ | [#2156 WorkBuddy这两天频繁掉线，是只有我有，还是大家都有？](https://github.com/magpie-community/plugins/issues/2156) |
 | P3 | 1 (light) | 2026-12-28T13:12:10.000Z | 24h | _unmapped_ | [#3036 希望增加workbuddy的功能](https://github.com/magpie-community/plugins/issues/3036) |
 | P3 | 0 (none) | 2026-12-28T10:47:33.000Z | 24h | _unmapped_ | [#3071 trae插件出现429问题](https://github.com/magpie-community/plugins/issues/3071) |
-| P3 | 0 (none) | 2026-12-28T04:00:25.000Z | 24h | _unmapped_ | [#3057 trae的token回答速率超慢，你们也会这样吗？](https://github.com/magpie-community/plugins/issues/3057) |
-| P3 | 3 (light) | 2026-12-28T03:36:03.000Z | 24h | _unmapped_ | [#2965 trae的deepseek 4.1 flash 1214的速度很慢很慢](https://github.com/magpie-community/plugins/issues/2965) |
+| P3 | 0 (none) | 2026-12-28T04:00:25.000Z | 7d | _unmapped_ | [#3057 trae的token回答速率超慢，你们也会这样吗？](https://github.com/magpie-community/plugins/issues/3057) |
+| P3 | 3 (light) | 2026-12-28T03:36:03.000Z | 7d | _unmapped_ | [#2965 trae的deepseek 4.1 flash 1214的速度很慢很慢](https://github.com/magpie-community/plugins/issues/2965) |
 | P3 | 1 (light) | 2026-12-27T17:02:16.000Z | 7d | _unmapped_ | [#3048 使用codex 接入 trae的模型一直断流](https://github.com/magpie-community/plugins/issues/3048) |
 | P3 | 9 (active) | 2026-12-27T12:11:40.000Z | 7d | _unmapped_ | [#2739 zcode检测反代了 已经被封号 道友们切勿使用](https://github.com/magpie-community/plugins/issues/2739) |
 | P3 | 1 (light) | 2026-12-26T17:34:16.000Z | 7d | _unmapped_ | [#3005 国内版几分钟就让重新登录](https://github.com/magpie-community/plugins/issues/3005) |
@@ -851,7 +853,7 @@ _No open issues._
 | P3 | 1 (light) | 2026-11-30T08:02:55.000Z | 30d | _unmapped_ | [#1746 agy用量卡片里，不显示套餐的使用额度了，我需要查看每个账号的使用额度](https://github.com/magpie-community/plugins/issues/1746) |
 | P3 | 23 (hot) | 2026-11-30T07:32:22.000Z | 30d | _unmapped_ | [#1615 挂载到sub2api 中转上，出现0输入和0输出token 情况](https://github.com/magpie-community/plugins/issues/1615) |
 | P3 | 2 (light) | 2026-11-30T01:44:45.000Z | 30d | _unmapped_ | [#1736 magpie是否对插件提交增加一个更新日志的要求](https://github.com/magpie-community/plugins/issues/1736) |
-| P3 | 4 (active) | 2026-11-29T06:37:54.000Z | 30d | _unmapped_ | [#1682 OfficeAce不会自动领取基础套餐导致无法签到。](https://github.com/magpie-community/plugins/issues/1682) |
+| P3 | 4 (active) | 2026-11-29T06:37:54.000Z | older | _unmapped_ | [#1682 OfficeAce不会自动领取基础套餐导致无法签到。](https://github.com/magpie-community/plugins/issues/1682) |
 | P3 | 2 (light) | 2026-11-28T12:32:08.000Z | older | _unmapped_ | [#1200 tagged.mjs drops kind for agent plugins that keep a main (readTagged from #737 not mirrored)](https://github.com/magpie-community/plugins/issues/1200) |
 | P3 | 2 (light) | 2026-11-28T06:43:40.000Z | older | _unmapped_ | [#1665 accio国际号拉取不到Claude chatgpt和gemini的模型](https://github.com/magpie-community/plugins/issues/1665) |
 | P3 | 2 (light) | 2026-11-28T06:36:47.000Z | older | _unmapped_ | [#1638 貌似被封号了！](https://github.com/magpie-community/plugins/issues/1638) |
@@ -909,8 +911,8 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
+| P3 | 2 (light) | 2026-12-29T06:15:18.000Z | 24h | _unmapped_ (`Bug`) | [#3040 \[Bug\] fingerprint: slow reasoning SSE streams hit global 300s deadline and 2 MiB raw-byte cap; abort surfaces as ECONNRESET](https://github.com/magpie-community/plugins/issues/3040) |
 | P3 | 0 (none) | 2026-12-28T15:01:19.000Z | 24h | _unmapped_ (`Bug`) | [#3076 \[Bug\] astudio 补位表里 xdeepseek-flash-in 的 1M 窗口是同族模型的猜测值，导致 magpie 把超长请求派给它并吃 400 invalid_prompt（组内其它成员能服务同一请求）](https://github.com/magpie-community/plugins/issues/3076) |
-| P3 | 1 (light) | 2026-12-27T10:17:55.000Z | 7d | _unmapped_ (`Bug`) | [#3040 \[Bug\] fingerprint: slow reasoning SSE streams hit global 300s deadline and 2 MiB raw-byte cap; abort surfaces as ECONNRESET](https://github.com/magpie-community/plugins/issues/3040) |
 | P3 | 0 (none) | 2026-12-27T01:57:29.000Z | 7d | _unmapped_ (`Bug`) | [#3032 \[Bug\] Agent Office 页面每秒用新 URL 重载 live.js 累积 WebView2 代码缓存、长跑后报错停摆 / Agent Office reloads live.js with a new URL every second, accumulating WebView2 code cache until the page errors out](https://github.com/magpie-community/plugins/issues/3032) |
 | P3 | 0 (none) | 2026-12-24T13:36:50.000Z | 7d | _unmapped_ (`Bug`) | [#2957 \[Bug\] WorkBuddy 400002 when Gemini/GenAI tool parameters contain numeric constraints as strings ("minLength":"1", "minItems":"2")](https://github.com/magpie-community/plugins/issues/2957) |
 | P3 | 1 (light) | 2026-10-26T08:15:48.000Z | older | _unmapped_ (`Bug`) | [#410 \[Bug\] ZCode 本机登录仅有 project-key-location 时无法识别 BigModel Coding Plan](https://github.com/magpie-community/plugins/issues/410) |
@@ -972,7 +974,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 0 (none) | 2026-12-28T03:44:48.000Z | 24h | _unmapped_ (`Feature request`) | [#3055 Feature request: 在对话页面支持选择 Magpie skill / MCP](https://github.com/magpie-community/plugins/issues/3055) |
+| P3 | 0 (none) | 2026-12-28T03:44:48.000Z | 7d | _unmapped_ (`Feature request`) | [#3055 Feature request: 在对话页面支持选择 Magpie skill / MCP](https://github.com/magpie-community/plugins/issues/3055) |
 
 ### Package: `unmapped:Feature request (agy`
 
@@ -1157,7 +1159,7 @@ _No open issues._
 | P3 | 1 (light) | 2026-12-02T17:13:15.000Z | 30d | _unmapped_ (`agy`) | [#1882 agy-tui: real-agy tool-call test left its turn's HOME once (agy-tui-home-*)](https://github.com/magpie-community/plugins/issues/1882) |
 | P3 | 0 (none) | 2026-12-02T10:05:22.000Z | 30d | _unmapped_ (`agy`) | [#1763 agy-tui: pass the caller's tools to the model](https://github.com/magpie-community/plugins/issues/1763) |
 | P3 | 9 (active) | 2026-12-01T06:29:15.000Z | 30d | _unmapped_ (`agy`) | [#1695 agy-cli插件在更新后无法查看额度](https://github.com/magpie-community/plugins/issues/1695) |
-| P3 | 1 (light) | 2026-11-29T03:34:26.000Z | 30d | _unmapped_ (`agy`) | [#1684 agy-tui: sessions run a custom agent (--agent), billed at about 4x the quota from agy 1.5.17](https://github.com/magpie-community/plugins/issues/1684) |
+| P3 | 1 (light) | 2026-11-29T03:34:26.000Z | older | _unmapped_ (`agy`) | [#1684 agy-tui: sessions run a custom agent (--agent), billed at about 4x the quota from agy 1.5.17](https://github.com/magpie-community/plugins/issues/1684) |
 | P3 | 0 (none) | 2026-11-18T08:53:27.000Z | older | _unmapped_ (`agy`) | [#1315 agy-cli插件使用gemini-4-Argon异常缓慢](https://github.com/magpie-community/plugins/issues/1315) |
 
 ### Package: `unmapped:agy-tui`
@@ -1288,7 +1290,7 @@ _No open issues._
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
 | P3 | 1 (light) | 2026-12-27T08:42:17.000Z | 7d | _unmapped_ (`feat`) | [#3030 feat:能否增加一个可以让哪些号暂停的功能？](https://github.com/magpie-community/plugins/issues/3030) |
-| P3 | 2 (light) | 2026-11-29T05:41:58.000Z | 30d | _unmapped_ (`feat`) | [#406 \[feat\] factory: 引入类似 Magpie 的脱敏/自定义过滤规则，避免请求触发 content_policy_rejected 导致会话报废](https://github.com/magpie-community/plugins/issues/406) |
+| P3 | 2 (light) | 2026-11-29T05:41:58.000Z | older | _unmapped_ (`feat`) | [#406 \[feat\] factory: 引入类似 Magpie 的脱敏/自定义过滤规则，避免请求触发 content_policy_rejected 导致会话报废](https://github.com/magpie-community/plugins/issues/406) |
 | P3 | 1 (light) | 2026-11-28T04:08:24.000Z | older | _unmapped_ (`feat`) | [#1266 feat：可选的、命中率可自定义的缓存估算（当 Trae 不返回 cache token 时）](https://github.com/magpie-community/plugins/issues/1266) |
 | P3 | 2 (light) | 2026-10-21T06:46:20.000Z | older | _unmapped_ (`feat`) | [#134 feat: expose stable human-readable model IDs instead of Qoder internal route IDs](https://github.com/magpie-community/plugins/issues/134) |
 
@@ -1481,7 +1483,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 0 (none) | 2026-12-28T06:56:07.000Z | 24h | _unmapped_ (`trae-cn`) | [#3060 \[trae-cn\] 企业账号通过 OpenAI 协议调用 DeepSeek-V4.1-Flash-1214 报 500（5900000），同批 24 项测试中 16 项失败](https://github.com/magpie-community/plugins/issues/3060) |
+| P3 | 0 (none) | 2026-12-28T06:56:07.000Z | 7d | _unmapped_ (`trae-cn`) | [#3060 \[trae-cn\] 企业账号通过 OpenAI 协议调用 DeepSeek-V4.1-Flash-1214 报 500（5900000），同批 24 项测试中 16 项失败](https://github.com/magpie-community/plugins/issues/3060) |
 | P3 | 18 (hot) | 2026-12-27T18:38:53.000Z | 7d | _unmapped_ (`trae-cn`) | [#2998 \[trae-cn\] 4011 access_rejected \[U002\]: create_agent_task refused without X-Helios + X-Medusa; adding both (any value) restores 200 (0.2.93)](https://github.com/magpie-community/plugins/issues/2998) |
 | P3 | 5 (active) | 2026-12-11T14:34:37.000Z | 30d | _unmapped_ (`trae-cn`) | [#2324 \[trae-cn\] All requests return code 4011 since Dec 9, official client works with same account](https://github.com/magpie-community/plugins/issues/2324) |
 
@@ -1519,7 +1521,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 1 (light) | 2026-12-19T22:03:35.000Z | 30d | _unmapped_ (`审计发现的插件问题（WorkBuddy telemetry`) | [#2776 审计发现的插件问题（WorkBuddy telemetry / WorkBuddy AI 版本 / MClaw device / Trae 并发与形状）——附证据](https://github.com/magpie-community/plugins/issues/2776) |
+| P3 | 2 (light) | 2026-12-28T22:24:41.000Z | 24h | _unmapped_ (`审计发现的插件问题（WorkBuddy telemetry`) | [#2776 审计发现的插件问题（WorkBuddy telemetry / WorkBuddy AI 版本 / MClaw device / Trae 并发与形状）——附证据](https://github.com/magpie-community/plugins/issues/2776) |
 
 ### Package: `unmapped:小浣熊`
 
@@ -1544,7 +1546,7 @@ _No open issues._
 
 | Priority | Comments | Updated | Updated bucket | Package | Issue |
 | --- | ---: | --- | --- | --- | --- |
-| P3 | 6 (active) | 2026-12-22T02:27:00.000Z | 7d | _unmapped_ (`插件page`) | [#2260 插件page-free-tokens显示“数据源暂不可用（AIHOT 无法访问）。稍后重试。”](https://github.com/magpie-community/plugins/issues/2260) |
+| P3 | 6 (active) | 2026-12-22T02:27:00.000Z | 30d | _unmapped_ (`插件page`) | [#2260 插件page-free-tokens显示“数据源暂不可用（AIHOT 无法访问）。稍后重试。”](https://github.com/magpie-community/plugins/issues/2260) |
 
 ### Package: `unmapped:插件市场的「magpie 社区」徽章被下游改写成自有品牌`
 

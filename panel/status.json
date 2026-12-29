@@ -1,61 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:24:37.063Z",
+  "generatedAt": "2026-12-29T07:01:29.774Z",
   "source": {
     "repository": "magpie-community/plugins",
     "issuesUrl": "https://api.github.com/repos/magpie-community/plugins/issues",
     "pullsUrl": "https://api.github.com/repos/magpie-community/plugins/pulls"
   },
   "summary": {
-    "issueCount": 710,
-    "pullCount": 281,
-    "draftPullCount": 11,
-    "readyPullCount": 270,
+    "issueCount": 712,
+    "pullCount": 286,
+    "draftPullCount": 10,
+    "readyPullCount": 276,
     "byPriority": {
       "issues": {
         "P0": 0,
         "P1": 0,
         "P2": 2,
-        "P3": 708
+        "P3": 710
       },
       "pulls": {
         "P0": 0,
         "P1": 0,
         "P2": 0,
-        "P3": 281
+        "P3": 286
       }
     },
     "byComments": {
       "issues": {
-        "none": 144,
-        "light": 439,
+        "none": 143,
+        "light": 442,
         "active": 101,
         "hot": 26
       },
       "pulls": {
-        "none": 81,
-        "light": 152,
-        "active": 43,
+        "none": 84,
+        "light": 153,
+        "active": 44,
         "hot": 5
       }
     },
     "byUpdated": {
       "issues": {
-        "24h": 25,
-        "7d": 56,
-        "30d": 287,
-        "older": 342
+        "24h": 23,
+        "7d": 60,
+        "30d": 279,
+        "older": 350
       },
       "pulls": {
-        "24h": 21,
-        "7d": 63,
+        "24h": 23,
+        "7d": 66,
         "30d": 51,
         "older": 146
       }
     },
     "byDraft": {
-      "draft": 11,
-      "ready": 270
+      "draft": 10,
+      "ready": 276
     }
   },
   "issues": [
@@ -92,6 +92,108 @@
       "createdAt": "2026-11-23T12:18:48.000Z",
       "labels": [],
       "author": "tyh97"
+    },
+    {
+      "number": 3056,
+      "title": "trae: every model answers code 4015 on an Enterprise Trae CN account, while the official app works",
+      "url": "https://github.com/magpie-community/plugins/issues/3056",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T06:43:28.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-28T03:58:23.000Z",
+      "labels": [],
+      "author": "yetone"
+    },
+    {
+      "number": 3086,
+      "title": "trae-cn: enterprise seats get HTTP 401 1001 not able to authenticate you on both the consumer gateway and console.enterprise.trae.cn, surviving fresh sign-in",
+      "url": "https://github.com/magpie-community/plugins/issues/3086",
+      "package": "@magpie-community/opencode-trae-auth",
+      "packageDirectory": "trae",
+      "titlePrefix": "trae",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T06:40:25.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T01:57:10.000Z",
+      "labels": [],
+      "author": "XJ19980708"
+    },
+    {
+      "number": 3040,
+      "title": "[Bug] fingerprint: slow reasoning SSE streams hit global 300s deadline and 2 MiB raw-byte cap; abort surfaces as ECONNRESET",
+      "url": "https://github.com/magpie-community/plugins/issues/3040",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "Bug",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T06:15:18.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-27T10:09:35.000Z",
+      "labels": [],
+      "author": "baijiu666"
+    },
+    {
+      "number": 3083,
+      "title": "【已解决】WorkBuddy插件掉线问题！",
+      "url": "https://github.com/magpie-community/plugins/issues/3083",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": null,
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T05:52:58.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-28T22:25:50.000Z",
+      "labels": [],
+      "author": "mayongmao"
+    },
+    {
+      "number": 3010,
+      "title": "kiro: stripping earlier turns' images silently leaves empty tool media stubs in OpenCode (bypassing imagesGone) and triggers infinite re-read loops",
+      "url": "https://github.com/magpie-community/plugins/issues/3010",
+      "package": "@magpie-community/opencode-kiro-auth",
+      "packageDirectory": "kiro",
+      "titlePrefix": "kiro",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 1,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T05:00:26.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-26T08:39:08.000Z",
+      "labels": [],
+      "author": "Hu9956"
+    },
+    {
+      "number": 2776,
+      "title": "审计发现的插件问题（WorkBuddy telemetry / WorkBuddy AI 版本 / MClaw device / Trae 并发与形状）——附证据",
+      "url": "https://github.com/magpie-community/plugins/issues/2776",
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "审计发现的插件问题（WorkBuddy telemetry",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 2,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-28T22:24:41.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-19T21:24:57.000Z",
+      "labels": [],
+      "author": "qqdaxia"
     },
     {
       "number": 2985,
@@ -228,23 +330,6 @@
       "createdAt": "2026-12-28T15:01:19.000Z",
       "labels": [],
       "author": "bibibiu-84"
-    },
-    {
-      "number": 3056,
-      "title": "trae: every model answers code 4015 on an Enterprise Trae CN account, while the official app works",
-      "url": "https://github.com/magpie-community/plugins/issues/3056",
-      "package": "@magpie-community/opencode-trae-auth",
-      "packageDirectory": "trae",
-      "titlePrefix": "trae",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-28T14:43:16.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-28T03:58:23.000Z",
-      "labels": [],
-      "author": "yetone"
     },
     {
       "number": 3036,
@@ -411,7 +496,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T06:56:07.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T06:56:07.000Z",
       "labels": [],
       "author": "shushu12"
@@ -428,7 +513,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-12-28T06:01:28.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T04:01:10.000Z",
       "labels": [],
       "author": "heisejufeng"
@@ -445,7 +530,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T05:37:33.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T05:37:33.000Z",
       "labels": [],
       "author": "liu1cun"
@@ -462,7 +547,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T04:00:25.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T04:00:25.000Z",
       "labels": [],
       "author": "kofwoool"
@@ -479,7 +564,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T03:44:48.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T03:44:48.000Z",
       "labels": [],
       "author": "zhw415876999-prog"
@@ -496,7 +581,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-28T03:36:03.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-25T02:33:58.000Z",
       "labels": [],
       "author": "chenyuems"
@@ -513,7 +598,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-12-28T02:23:35.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-27T11:39:46.000Z",
       "labels": [],
       "author": "su-ni"
@@ -619,23 +704,6 @@
       "createdAt": "2026-12-27T10:20:10.000Z",
       "labels": [],
       "author": "fanzeyi"
-    },
-    {
-      "number": 3040,
-      "title": "[Bug] fingerprint: slow reasoning SSE streams hit global 300s deadline and 2 MiB raw-byte cap; abort surfaces as ECONNRESET",
-      "url": "https://github.com/magpie-community/plugins/issues/3040",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "Bug",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-27T10:17:55.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-27T10:09:35.000Z",
-      "labels": [],
-      "author": "baijiu666"
     },
     {
       "number": 3030,
@@ -806,23 +874,6 @@
       "createdAt": "2026-12-08T22:16:36.000Z",
       "labels": [],
       "author": "yetone"
-    },
-    {
-      "number": 3010,
-      "title": "kiro: stripping earlier turns' images silently leaves empty tool media stubs in OpenCode (bypassing imagesGone) and triggers infinite re-read loops",
-      "url": "https://github.com/magpie-community/plugins/issues/3010",
-      "package": "@magpie-community/opencode-kiro-auth",
-      "packageDirectory": "kiro",
-      "titlePrefix": "kiro",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-26T08:39:08.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-26T08:39:08.000Z",
-      "labels": [],
-      "author": "Hu9956"
     },
     {
       "number": 3008,
@@ -1465,7 +1516,7 @@
       "comments": 6,
       "commentBucket": "active",
       "updatedAt": "2026-12-22T02:27:00.000Z",
-      "updatedBucket": "7d",
+      "updatedBucket": "30d",
       "createdAt": "2026-12-09T14:48:50.000Z",
       "labels": [],
       "author": "xiaoyuan710"
@@ -1622,23 +1673,6 @@
       "createdAt": "2026-12-18T21:12:20.000Z",
       "labels": [],
       "author": "yetone"
-    },
-    {
-      "number": 2776,
-      "title": "审计发现的插件问题（WorkBuddy telemetry / WorkBuddy AI 版本 / MClaw device / Trae 并发与形状）——附证据",
-      "url": "https://github.com/magpie-community/plugins/issues/2776",
-      "package": null,
-      "packageDirectory": null,
-      "titlePrefix": "审计发现的插件问题（WorkBuddy telemetry",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 1,
-      "commentBucket": "light",
-      "updatedAt": "2026-12-19T22:03:35.000Z",
-      "updatedBucket": "30d",
-      "createdAt": "2026-12-19T21:24:57.000Z",
-      "labels": [],
-      "author": "qqdaxia"
     },
     {
       "number": 2764,
@@ -6208,7 +6242,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-29T06:37:54.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-28T12:24:38.000Z",
       "labels": [],
       "author": "WJMA-GIT"
@@ -6225,7 +6259,7 @@
       "comments": 4,
       "commentBucket": "active",
       "updatedAt": "2026-11-29T06:19:48.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-26T15:18:03.000Z",
       "labels": [],
       "author": "meeviewstudio"
@@ -6242,7 +6276,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T05:41:58.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-10-25T22:49:02.000Z",
       "labels": [],
       "author": "thedavidweng"
@@ -6259,7 +6293,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T04:31:19.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-29T03:42:03.000Z",
       "labels": [],
       "author": "AlanOpsLab"
@@ -6276,7 +6310,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T04:17:41.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-29T04:12:38.000Z",
       "labels": [],
       "author": "s010mn"
@@ -6293,7 +6327,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T03:51:36.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-29T03:24:33.000Z",
       "labels": [],
       "author": "yetone"
@@ -6310,7 +6344,7 @@
       "comments": 2,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T03:34:27.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-28T16:48:24.000Z",
       "labels": [],
       "author": "aEgoist"
@@ -6327,7 +6361,7 @@
       "comments": 1,
       "commentBucket": "light",
       "updatedAt": "2026-11-29T03:34:26.000Z",
-      "updatedBucket": "30d",
+      "updatedBucket": "older",
       "createdAt": "2026-11-28T13:15:39.000Z",
       "labels": [],
       "author": "yetone"
@@ -12314,24 +12348,6 @@
       "author": "yetone"
     },
     {
-      "number": 2940,
-      "title": "agy-cli: add a live switch for batching client tool calls",
-      "url": "https://github.com/magpie-community/plugins/pull/2940",
-      "draft": true,
-      "package": "@magpie-community/opencode-agy-cli-auth",
-      "packageDirectory": "agy-cli",
-      "titlePrefix": "agy-cli",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-28T03:34:03.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-24T06:35:35.000Z",
-      "labels": [],
-      "author": "spongehah"
-    },
-    {
       "number": 1062,
       "title": "page-token-widget 0.4.25: an iPhone home screen widget for your quota",
       "url": "https://github.com/magpie-community/plugins/pull/1062",
@@ -12890,6 +12906,24 @@
       "author": "hg552"
     },
     {
+      "number": 3077,
+      "title": "workbuddy: keep CN and AI sign-ins separate when importing a provider map",
+      "url": "https://github.com/magpie-community/plugins/pull/3077",
+      "draft": false,
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 4,
+      "commentBucket": "active",
+      "updatedAt": "2026-12-29T04:04:58.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-28T15:01:30.000Z",
+      "labels": [],
+      "author": "a1286743184"
+    },
+    {
       "number": 1130,
       "title": "Add OpenCode Console and Go browser account providers",
       "url": "https://github.com/magpie-community/plugins/pull/1130",
@@ -13142,6 +13176,24 @@
       "author": "frankdzh"
     },
     {
+      "number": 3090,
+      "title": "agy-tui 0.1.119: a parked turn resumes when its tools come with keys in another order (#3041)",
+      "url": "https://github.com/magpie-community/plugins/pull/3090",
+      "draft": false,
+      "package": null,
+      "packageDirectory": null,
+      "titlePrefix": "agy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 3,
+      "commentBucket": "light",
+      "updatedAt": "2026-12-29T06:45:19.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T04:07:36.000Z",
+      "labels": [],
+      "author": "lurui1997"
+    },
+    {
       "number": 2927,
       "title": "stepfun-studio: recover multiline Writes and preserve client validation (0.5.8)",
       "url": "https://github.com/magpie-community/plugins/pull/2927",
@@ -13154,7 +13206,7 @@
       "comments": 3,
       "commentBucket": "light",
       "updatedAt": "2026-12-28T01:34:42.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-24T03:05:20.000Z",
       "labels": [],
       "author": "kingleex"
@@ -15752,6 +15804,114 @@
       "author": "hzy9738"
     },
     {
+      "number": 2940,
+      "title": "agy-cli: add a live switch for batching client tool calls",
+      "url": "https://github.com/magpie-community/plugins/pull/2940",
+      "draft": false,
+      "package": "@magpie-community/opencode-agy-cli-auth",
+      "packageDirectory": "agy-cli",
+      "titlePrefix": "agy-cli",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T06:33:11.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-24T06:35:35.000Z",
+      "labels": [],
+      "author": "spongehah"
+    },
+    {
+      "number": 3089,
+      "title": "workbuddy (CN): attach local Turing X-Device-Token from the desktop SDK",
+      "url": "https://github.com/magpie-community/plugins/pull/3089",
+      "draft": false,
+      "package": "@magpie-community/opencode-workbuddy-auth",
+      "packageDirectory": "workbuddy",
+      "titlePrefix": "workbuddy",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T04:05:34.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T03:50:15.000Z",
+      "labels": [],
+      "author": "a1286743184"
+    },
+    {
+      "number": 3088,
+      "title": "qoder 0.2.115: a context length refusal behind \"Error in upstream response\" is a 400, not a 502 (#3034)",
+      "url": "https://github.com/magpie-community/plugins/pull/3088",
+      "draft": false,
+      "package": "@magpie-community/opencode-qoder-auth",
+      "packageDirectory": "qoder",
+      "titlePrefix": "qoder",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T03:48:33.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T03:48:33.000Z",
+      "labels": [],
+      "author": "lurui1997"
+    },
+    {
+      "number": 3087,
+      "title": "qoder 0.2.115: a QwenWork model that says nothing about thinking is published with its levels (#3037)",
+      "url": "https://github.com/magpie-community/plugins/pull/3087",
+      "draft": false,
+      "package": "@magpie-community/opencode-qoder-auth",
+      "packageDirectory": "qoder",
+      "titlePrefix": "qoder",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T02:04:10.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T02:04:10.000Z",
+      "labels": [],
+      "author": "facron2004"
+    },
+    {
+      "number": 3085,
+      "title": "agent-office 0.3.24: the page loads live.js from one address, not a new one every second (#3032)",
+      "url": "https://github.com/magpie-community/plugins/pull/3085",
+      "draft": false,
+      "package": "@magpie-community/page-agent-office",
+      "packageDirectory": "agent-office",
+      "titlePrefix": "agent-office",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T01:09:16.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T01:09:16.000Z",
+      "labels": [],
+      "author": "facron2004"
+    },
+    {
+      "number": 3084,
+      "title": "raccoon 0.1.47: a tool whose schema recurses is cut, and the request asked once more (#3066)",
+      "url": "https://github.com/magpie-community/plugins/pull/3084",
+      "draft": false,
+      "package": "@magpie-community/opencode-raccoon-auth",
+      "packageDirectory": "raccoon",
+      "titlePrefix": "raccoon",
+      "priority": "P3",
+      "prioritySource": "default",
+      "comments": 0,
+      "commentBucket": "none",
+      "updatedAt": "2026-12-29T01:04:21.000Z",
+      "updatedBucket": "24h",
+      "createdAt": "2026-12-29T01:04:21.000Z",
+      "labels": [],
+      "author": "facron2004"
+    },
+    {
       "number": 3082,
       "title": "mistral-vibe 0.1.27: text and images beside a tool result reach Vibe as the user's next message (#3081)",
       "url": "https://github.com/magpie-community/plugins/pull/3082",
@@ -15822,24 +15982,6 @@
       "createdAt": "2026-12-28T15:15:12.000Z",
       "labels": [],
       "author": "tubo233"
-    },
-    {
-      "number": 3077,
-      "title": "workbuddy: keep CN and AI sign-ins separate when importing a provider map",
-      "url": "https://github.com/magpie-community/plugins/pull/3077",
-      "draft": false,
-      "package": "@magpie-community/opencode-workbuddy-auth",
-      "packageDirectory": "workbuddy",
-      "titlePrefix": "workbuddy",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-28T15:01:30.000Z",
-      "updatedBucket": "24h",
-      "createdAt": "2026-12-28T15:01:30.000Z",
-      "labels": [],
-      "author": "a1286743184"
     },
     {
       "number": 3014,
@@ -15980,7 +16122,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T06:48:56.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-21T09:51:23.000Z",
       "labels": [],
       "author": "saddddwjh"
@@ -15998,7 +16140,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T01:52:25.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T01:52:25.000Z",
       "labels": [],
       "author": "facron2004"
@@ -16016,7 +16158,7 @@
       "comments": 0,
       "commentBucket": "none",
       "updatedAt": "2026-12-28T01:48:22.000Z",
-      "updatedBucket": "24h",
+      "updatedBucket": "7d",
       "createdAt": "2026-12-28T01:48:22.000Z",
       "labels": [],
       "author": "facron2004"
@@ -16344,24 +16486,6 @@
       "createdAt": "2026-12-26T08:22:47.000Z",
       "labels": [],
       "author": "huangx3137-png"
-    },
-    {
-      "number": 2943,
-      "title": "Fingerprint 0.2.13 fixes the viewport, model catalog and routing-group selection",
-      "url": "https://github.com/magpie-community/plugins/pull/2943",
-      "draft": false,
-      "package": "@magpie-community/page-fingerprint",
-      "packageDirectory": "fingerprint",
-      "titlePrefix": "Fingerprint",
-      "priority": "P3",
-      "prioritySource": "default",
-      "comments": 0,
-      "commentBucket": "none",
-      "updatedAt": "2026-12-26T07:34:06.000Z",
-      "updatedBucket": "7d",
-      "createdAt": "2026-12-24T07:08:02.000Z",
-      "labels": [],
-      "author": "KaranocaVe"
     },
     {
       "number": 3006,
